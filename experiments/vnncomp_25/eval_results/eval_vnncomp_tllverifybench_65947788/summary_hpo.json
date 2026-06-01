@@ -1,0 +1,10 @@
+{
+  "hpo_config": {
+    "num_verified": 0,
+    "num_timeout": 0,
+    "num_unknown": 32,
+    "total_time": 87.89853835105896,
+    "avg_time": 2.7468293234705925,
+    "median_time": 1.9135572910308838
+  }
+}

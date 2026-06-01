@@ -1,0 +1,735 @@
+{
+  "hyperparameters": [
+    {
+      "name": "attack:attack_preset",
+      "type": "ordinal",
+      "sequence": [
+        "weak",
+        "strong",
+        "super_strong",
+        "extreme"
+      ],
+      "default": "strong"
+    },
+    {
+      "name": "attack:pgd_order",
+      "type": "categorical",
+      "choices": [
+        "before",
+        "after"
+      ],
+      "default": "before",
+      "weights": null
+    },
+    {
+      "name": "bab:cut:bab_cut",
+      "type": "categorical",
+      "choices": [
+        true
+      ],
+      "default": true,
+      "weights": null
+    },
+    {
+      "name": "bab:cut:cplex_cuts",
+      "type": "categorical",
+      "choices": [
+        false
+      ],
+      "default": false,
+      "weights": null
+    },
+    {
+      "name": "general:complete_verifier",
+      "type": "categorical",
+      "choices": [
+        "bab",
+        "mip"
+      ],
+      "default": "bab",
+      "weights": null
+    },
+    {
+      "name": "general:device",
+      "type": "constant",
+      "value": "cuda"
+    },
+    {
+      "name": "general:enable_incomplete_verification",
+      "type": "categorical",
+      "choices": [
+        true,
+        false
+      ],
+      "default": true,
+      "weights": null
+    },
+    {
+      "name": "solver:bound_prop_method",
+      "type": "categorical",
+      "choices": [
+        "alpha-crown",
+        "crown",
+        "forward+crown"
+      ],
+      "default": "alpha-crown",
+      "weights": null
+    },
+    {
+      "name": "bab:batched_domain_list",
+      "type": "categorical",
+      "choices": [
+        true
+      ],
+      "default": true,
+      "weights": null
+    },
+    {
+      "name": "bab:branching:candidates",
+      "type": "uniform_int",
+      "log": false,
+      "lower": 1,
+      "upper": 20,
+      "default": 3,
+      "q": null
+    },
+    {
+      "name": "bab:branching:enable_intermediate_bound_opt",
+      "type": "categorical",
+      "choices": [
+        false
+      ],
+      "default": false,
+      "weights": null
+    },
+    {
+      "name": "bab:branching:method",
+      "type": "categorical",
+      "choices": [
+        "kfsb",
+        "fsb",
+        "sb",
+        "kfsb-intercept-only",
+        "babsr",
+        "naive"
+      ],
+      "default": "kfsb",
+      "weights": null
+    },
+    {
+      "name": "bab:branching:reduceop",
+      "type": "categorical",
+      "choices": [
+        "min",
+        "max"
+      ],
+      "default": "min",
+      "weights": null
+    },
+    {
+      "name": "bab:clip_n_verify:clip_interm_domain:enabled",
+      "type": "categorical",
+      "choices": [
+        false,
+        true
+      ],
+      "default": false,
+      "weights": null
+    },
+    {
+      "name": "bab:cut:enabled",
+      "type": "categorical",
+      "choices": [
+        false,
+        true
+      ],
+      "default": false,
+      "weights": null
+    },
+    {
+      "name": "bab:interm_transfer",
+      "type": "categorical",
+      "choices": [
+        true,
+        false
+      ],
+      "default": true,
+      "weights": null
+    },
+    {
+      "name": "bab:pruning_in_iteration",
+      "type": "categorical",
+      "choices": [
+        true,
+        false
+      ],
+      "default": true,
+      "weights": null
+    },
+    {
+      "name": "bab:sort_targets",
+      "type": "categorical",
+      "choices": [
+        false
+      ],
+      "default": false,
+      "weights": null
+    },
+    {
+      "name": "bab:tree_traversal",
+      "type": "categorical",
+      "choices": [
+        "breadth_first",
+        "depth_first"
+      ],
+      "default": "depth_first",
+      "weights": null
+    },
+    {
+      "name": "bab:vanilla_crown",
+      "type": "categorical",
+      "choices": [
+        false
+      ],
+      "default": false,
+      "weights": null
+    },
+    {
+      "name": "general:conv_mode",
+      "type": "categorical",
+      "choices": [
+        "patches",
+        "matrix"
+      ],
+      "default": "patches",
+      "weights": null
+    },
+    {
+      "name": "solver:alpha-crown:alpha",
+      "type": "categorical",
+      "choices": [
+        true
+      ],
+      "default": true,
+      "weights": null
+    },
+    {
+      "name": "solver:alpha-crown:full_conv_alpha",
+      "type": "categorical",
+      "choices": [
+        true,
+        false
+      ],
+      "default": true,
+      "weights": null
+    },
+    {
+      "name": "solver:alpha-crown:iteration",
+      "type": "uniform_int",
+      "log": true,
+      "lower": 1,
+      "upper": 500,
+      "default": 100,
+      "q": null
+    },
+    {
+      "name": "solver:alpha-crown:lr_alpha",
+      "type": "uniform_float",
+      "log": true,
+      "lower": 0.001,
+      "upper": 0.5,
+      "default": 0.1,
+      "q": null
+    },
+    {
+      "name": "solver:alpha-crown:lr_decay",
+      "type": "uniform_float",
+      "log": true,
+      "lower": 0.8,
+      "upper": 1.0,
+      "default": 0.98,
+      "q": null
+    },
+    {
+      "name": "solver:alpha-crown:matmul_share_alphas",
+      "type": "categorical",
+      "choices": [
+        false
+      ],
+      "default": false,
+      "weights": null
+    },
+    {
+      "name": "solver:alpha-crown:share_alphas",
+      "type": "categorical",
+      "choices": [
+        false,
+        true
+      ],
+      "default": false,
+      "weights": null
+    },
+    {
+      "name": "solver:batch_size",
+      "type": "ordinal",
+      "sequence": [
+        1,
+        16,
+        64,
+        256,
+        1024,
+        4096,
+        16384,
+        65536
+      ],
+      "default": 64
+    },
+    {
+      "name": "solver:beta-crown:all_node_split_LP",
+      "type": "categorical",
+      "choices": [
+        false
+      ],
+      "default": false,
+      "weights": null
+    },
+    {
+      "name": "solver:beta-crown:enable_opt_interm_bounds",
+      "type": "categorical",
+      "choices": [
+        false
+      ],
+      "default": false,
+      "weights": null
+    },
+    {
+      "name": "solver:beta-crown:iteration",
+      "type": "uniform_int",
+      "log": true,
+      "lower": 1,
+      "upper": 100,
+      "default": 50,
+      "q": null
+    },
+    {
+      "name": "solver:beta-crown:lr_alpha",
+      "type": "uniform_float",
+      "log": true,
+      "lower": 0.001,
+      "upper": 0.25,
+      "default": 0.01,
+      "q": null
+    },
+    {
+      "name": "solver:beta-crown:lr_beta",
+      "type": "uniform_float",
+      "log": true,
+      "lower": 0.001,
+      "upper": 0.5,
+      "default": 0.05,
+      "q": null
+    },
+    {
+      "name": "solver:beta-crown:lr_decay",
+      "type": "uniform_float",
+      "log": true,
+      "lower": 0.8,
+      "upper": 1.0,
+      "default": 0.98,
+      "q": null
+    },
+    {
+      "name": "bab:clip_n_verify:clip_interm_domain:clip_in_alpha_crown",
+      "type": "categorical",
+      "choices": [
+        false,
+        true
+      ],
+      "default": false,
+      "weights": null
+    },
+    {
+      "name": "bab:cut:biccos:drop_ratio",
+      "type": "uniform_float",
+      "log": false,
+      "lower": 0.0,
+      "upper": 1.0,
+      "default": 0.5,
+      "q": null
+    },
+    {
+      "name": "bab:cut:biccos:enabled",
+      "type": "categorical",
+      "choices": [
+        true
+      ],
+      "default": true,
+      "weights": null
+    },
+    {
+      "name": "bab:cut:biccos:max_infer_iter",
+      "type": "uniform_int",
+      "log": false,
+      "lower": 1,
+      "upper": 100,
+      "default": 20,
+      "q": null
+    },
+    {
+      "name": "bab:cut:biccos:multi_tree_branching:enabled",
+      "type": "categorical",
+      "choices": [
+        true,
+        false
+      ],
+      "default": true,
+      "weights": null
+    },
+    {
+      "name": "bab:cut:biccos:multi_tree_branching:iterations",
+      "type": "uniform_int",
+      "log": false,
+      "lower": 1,
+      "upper": 10,
+      "default": 3,
+      "q": null
+    },
+    {
+      "name": "bab:cut:biccos:multi_tree_branching:restore_best_tree",
+      "type": "categorical",
+      "choices": [
+        true
+      ],
+      "default": true,
+      "weights": null
+    },
+    {
+      "name": "bab:pruning_in_iteration_ratio",
+      "type": "uniform_float",
+      "log": false,
+      "lower": 0.0,
+      "upper": 1.0,
+      "default": 0.2,
+      "q": null
+    }
+  ],
+  "conditions": [
+    {
+      "child": "bab:batched_domain_list",
+      "parent": "general:complete_verifier",
+      "type": "IN",
+      "values": [
+        "bab"
+      ]
+    },
+    {
+      "child": "bab:branching:candidates",
+      "parent": "general:complete_verifier",
+      "type": "IN",
+      "values": [
+        "bab"
+      ]
+    },
+    {
+      "child": "bab:branching:enable_intermediate_bound_opt",
+      "parent": "general:complete_verifier",
+      "type": "IN",
+      "values": [
+        "bab"
+      ]
+    },
+    {
+      "child": "bab:branching:method",
+      "parent": "general:complete_verifier",
+      "type": "IN",
+      "values": [
+        "bab"
+      ]
+    },
+    {
+      "child": "bab:branching:reduceop",
+      "parent": "general:complete_verifier",
+      "type": "IN",
+      "values": [
+        "bab"
+      ]
+    },
+    {
+      "child": "bab:clip_n_verify:clip_interm_domain:enabled",
+      "parent": "general:complete_verifier",
+      "type": "IN",
+      "values": [
+        "bab"
+      ]
+    },
+    {
+      "child": "bab:cut:enabled",
+      "parent": "general:complete_verifier",
+      "type": "EQ",
+      "value": "bab"
+    },
+    {
+      "child": "bab:interm_transfer",
+      "parent": "general:complete_verifier",
+      "type": "IN",
+      "values": [
+        "bab"
+      ]
+    },
+    {
+      "child": "bab:pruning_in_iteration",
+      "parent": "general:complete_verifier",
+      "type": "IN",
+      "values": [
+        "bab"
+      ]
+    },
+    {
+      "child": "bab:sort_targets",
+      "parent": "general:complete_verifier",
+      "type": "IN",
+      "values": [
+        "bab"
+      ]
+    },
+    {
+      "child": "bab:tree_traversal",
+      "parent": "general:complete_verifier",
+      "type": "IN",
+      "values": [
+        "bab"
+      ]
+    },
+    {
+      "child": "bab:vanilla_crown",
+      "parent": "general:complete_verifier",
+      "type": "IN",
+      "values": [
+        "bab"
+      ]
+    },
+    {
+      "child": "general:conv_mode",
+      "parent": "general:complete_verifier",
+      "type": "IN",
+      "values": [
+        "bab"
+      ]
+    },
+    {
+      "child": "solver:batch_size",
+      "parent": "general:complete_verifier",
+      "type": "IN",
+      "values": [
+        "bab"
+      ]
+    },
+    {
+      "child": "solver:beta-crown:all_node_split_LP",
+      "parent": "general:complete_verifier",
+      "type": "IN",
+      "values": [
+        "bab"
+      ]
+    },
+    {
+      "child": "solver:beta-crown:enable_opt_interm_bounds",
+      "parent": "general:complete_verifier",
+      "type": "IN",
+      "values": [
+        "bab"
+      ]
+    },
+    {
+      "child": "solver:beta-crown:iteration",
+      "parent": "general:complete_verifier",
+      "type": "IN",
+      "values": [
+        "bab"
+      ]
+    },
+    {
+      "child": "solver:beta-crown:lr_alpha",
+      "parent": "general:complete_verifier",
+      "type": "IN",
+      "values": [
+        "bab"
+      ]
+    },
+    {
+      "child": "solver:beta-crown:lr_beta",
+      "parent": "general:complete_verifier",
+      "type": "IN",
+      "values": [
+        "bab"
+      ]
+    },
+    {
+      "child": "solver:beta-crown:lr_decay",
+      "parent": "general:complete_verifier",
+      "type": "IN",
+      "values": [
+        "bab"
+      ]
+    },
+    {
+      "child": "solver:alpha-crown:alpha",
+      "parent": "solver:bound_prop_method",
+      "type": "EQ",
+      "value": "alpha-crown"
+    },
+    {
+      "child": "solver:alpha-crown:full_conv_alpha",
+      "parent": "solver:bound_prop_method",
+      "type": "EQ",
+      "value": "alpha-crown"
+    },
+    {
+      "child": "solver:alpha-crown:iteration",
+      "parent": "solver:bound_prop_method",
+      "type": "EQ",
+      "value": "alpha-crown"
+    },
+    {
+      "child": "solver:alpha-crown:lr_alpha",
+      "parent": "solver:bound_prop_method",
+      "type": "EQ",
+      "value": "alpha-crown"
+    },
+    {
+      "child": "solver:alpha-crown:lr_decay",
+      "parent": "solver:bound_prop_method",
+      "type": "EQ",
+      "value": "alpha-crown"
+    },
+    {
+      "child": "solver:alpha-crown:matmul_share_alphas",
+      "parent": "solver:bound_prop_method",
+      "type": "EQ",
+      "value": "alpha-crown"
+    },
+    {
+      "child": "solver:alpha-crown:share_alphas",
+      "parent": "solver:bound_prop_method",
+      "type": "EQ",
+      "value": "alpha-crown"
+    },
+    {
+      "child": "bab:clip_n_verify:clip_interm_domain:clip_in_alpha_crown",
+      "parent": "bab:clip_n_verify:clip_interm_domain:enabled",
+      "type": "EQ",
+      "value": true
+    },
+    {
+      "child": "bab:cut:biccos:drop_ratio",
+      "parent": "bab:cut:enabled",
+      "type": "EQ",
+      "value": true
+    },
+    {
+      "child": "bab:cut:biccos:enabled",
+      "parent": "bab:cut:enabled",
+      "type": "EQ",
+      "value": true
+    },
+    {
+      "child": "bab:cut:biccos:max_infer_iter",
+      "parent": "bab:cut:enabled",
+      "type": "EQ",
+      "value": true
+    },
+    {
+      "child": "bab:cut:biccos:multi_tree_branching:enabled",
+      "parent": "bab:cut:enabled",
+      "type": "EQ",
+      "value": true
+    },
+    {
+      "child": "bab:cut:biccos:multi_tree_branching:iterations",
+      "parent": "bab:cut:enabled",
+      "type": "EQ",
+      "value": true
+    },
+    {
+      "child": "bab:cut:biccos:multi_tree_branching:restore_best_tree",
+      "parent": "bab:cut:enabled",
+      "type": "EQ",
+      "value": true
+    },
+    {
+      "child": "bab:pruning_in_iteration_ratio",
+      "parent": "bab:pruning_in_iteration",
+      "type": "EQ",
+      "value": true
+    }
+  ],
+  "forbiddens": [
+    {
+      "name": "bab:interm_transfer",
+      "type": "AND",
+      "clauses": [
+        {
+          "name": "bab:interm_transfer",
+          "type": "EQUALS",
+          "value": false
+        },
+        {
+          "name": "general:complete_verifier",
+          "type": "IN",
+          "values": [
+            "mip"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "general:enable_incomplete_verification",
+      "type": "AND",
+      "clauses": [
+        {
+          "name": "general:enable_incomplete_verification",
+          "type": "EQUALS",
+          "value": false
+        },
+        {
+          "name": "general:complete_verifier",
+          "type": "IN",
+          "values": [
+            "mip"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "bab:cut:enabled",
+      "type": "AND",
+      "clauses": [
+        {
+          "name": "bab:cut:enabled",
+          "type": "EQUALS",
+          "value": true
+        },
+        {
+          "name": "bab:branching:method",
+          "type": "IN",
+          "values": [
+            "fsb",
+            "sb",
+            "naive",
+            "babsr"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "bab:branching:method",
+      "type": "IN",
+      "values": [
+        "sb",
+        "naive"
+      ]
+    }
+  ],
+  "python_module_version": "0.6.1",
+  "json_format_version": 0.4
+}

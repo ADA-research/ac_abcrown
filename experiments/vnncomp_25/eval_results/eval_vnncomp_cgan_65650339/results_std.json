@@ -1,0 +1,190 @@
+{
+  "instances": [
+    "onnx/cGAN_imgSz32_nCh_1.onnx|vnnlib/cGAN_imgSz32_nCh_1_prop_0_input_eps_0.010_output_eps_0.015.vnnlib|900",
+    "onnx/cGAN_imgSz32_nCh_1.onnx|vnnlib/cGAN_imgSz32_nCh_1_prop_1_input_eps_0.010_output_eps_0.015.vnnlib|900",
+    "onnx/cGAN_imgSz32_nCh_1.onnx|vnnlib/cGAN_imgSz32_nCh_1_prop_2_input_eps_0.020_output_eps_0.025.vnnlib|900",
+    "onnx/cGAN_imgSz32_nCh_1.onnx|vnnlib/cGAN_imgSz32_nCh_1_prop_3_input_eps_0.010_output_eps_0.015.vnnlib|900",
+    "onnx/cGAN_imgSz32_nCh_3.onnx|vnnlib/cGAN_imgSz32_nCh_3_prop_0_input_eps_0.015_output_eps_0.020.vnnlib|900",
+    "onnx/cGAN_imgSz32_nCh_3.onnx|vnnlib/cGAN_imgSz32_nCh_3_prop_1_input_eps_0.015_output_eps_0.020.vnnlib|900",
+    "onnx/cGAN_imgSz32_nCh_3.onnx|vnnlib/cGAN_imgSz32_nCh_3_prop_2_input_eps_0.015_output_eps_0.020.vnnlib|900",
+    "onnx/cGAN_imgSz32_nCh_3.onnx|vnnlib/cGAN_imgSz32_nCh_3_prop_3_input_eps_0.015_output_eps_0.020.vnnlib|900",
+    "onnx/cGAN_imgSz64_nCh_1.onnx|vnnlib/cGAN_imgSz64_nCh_1_prop_0_input_eps_0.010_output_eps_0.015.vnnlib|900",
+    "onnx/cGAN_imgSz64_nCh_1.onnx|vnnlib/cGAN_imgSz64_nCh_1_prop_1_input_eps_0.010_output_eps_0.015.vnnlib|900",
+    "onnx/cGAN_imgSz64_nCh_1.onnx|vnnlib/cGAN_imgSz64_nCh_1_prop_2_input_eps_0.005_output_eps_0.010.vnnlib|900",
+    "onnx/cGAN_imgSz64_nCh_1.onnx|vnnlib/cGAN_imgSz64_nCh_1_prop_3_input_eps_0.010_output_eps_0.015.vnnlib|900",
+    "onnx/cGAN_imgSz64_nCh_3.onnx|vnnlib/cGAN_imgSz64_nCh_3_prop_0_input_eps_0.005_output_eps_0.010.vnnlib|900",
+    "onnx/cGAN_imgSz64_nCh_3.onnx|vnnlib/cGAN_imgSz64_nCh_3_prop_1_input_eps_0.010_output_eps_0.015.vnnlib|900",
+    "onnx/cGAN_imgSz64_nCh_3.onnx|vnnlib/cGAN_imgSz64_nCh_3_prop_2_input_eps_0.005_output_eps_0.010.vnnlib|900",
+    "onnx/cGAN_imgSz64_nCh_3.onnx|vnnlib/cGAN_imgSz64_nCh_3_prop_3_input_eps_0.010_output_eps_0.015.vnnlib|900",
+    "onnx/cGAN_imgSz32_nCh_3_nonlinear_activations.onnx|vnnlib/cGAN_imgSz32_nCh_3_nonlinear_activations_prop_0_input_eps_0.015_output_eps_0.020.vnnlib|1200",
+    "onnx/cGAN_imgSz32_nCh_1_transposedConvPadding_1.onnx|vnnlib/cGAN_imgSz32_nCh_1_transposedConvPadding_1_prop_0_input_eps_0.015_output_eps_0.020.vnnlib|1200",
+    "onnx/cGAN_imgSz32_nCh_3_upsample.onnx|vnnlib/cGAN_imgSz32_nCh_3_upsample_prop_0_input_eps_0.015_output_eps_0.020.vnnlib|1200",
+    "onnx/cGAN_imgSz32_nCh_3_small_transformer.onnx|vnnlib/cGAN_imgSz32_nCh_3_small_transformer_prop_0_input_eps_0.005_output_eps_0.010.vnnlib|1800",
+    "onnx/cGAN_imgSz32_nCh_3_small_transformer.onnx|vnnlib/cGAN_imgSz32_nCh_3_small_transformer_prop_1_input_eps_0.010_output_eps_0.015.vnnlib|1800"
+  ],
+  "std_config": {
+    "onnx/cGAN_imgSz32_nCh_1.onnx|vnnlib/cGAN_imgSz32_nCh_1_prop_0_input_eps_0.010_output_eps_0.015.vnnlib|900": {
+      "time": 26.81432294845581,
+      "result": {
+        "running_time": 26.81432294845581,
+        "result": "sat",
+        "config_hash": 9167827513777993033
+      }
+    },
+    "onnx/cGAN_imgSz32_nCh_1.onnx|vnnlib/cGAN_imgSz32_nCh_1_prop_1_input_eps_0.010_output_eps_0.015.vnnlib|900": {
+      "time": 9000.0,
+      "result": {
+        "running_time": 9000.0,
+        "result": "timeout",
+        "config_hash": 9167827513777993033
+      }
+    },
+    "onnx/cGAN_imgSz32_nCh_1.onnx|vnnlib/cGAN_imgSz32_nCh_1_prop_2_input_eps_0.020_output_eps_0.025.vnnlib|900": {
+      "time": 22.80692481994629,
+      "result": {
+        "running_time": 22.80692481994629,
+        "result": "sat",
+        "config_hash": 9167827513777993033
+      }
+    },
+    "onnx/cGAN_imgSz32_nCh_1.onnx|vnnlib/cGAN_imgSz32_nCh_1_prop_3_input_eps_0.010_output_eps_0.015.vnnlib|900": {
+      "time": 9000.0,
+      "result": {
+        "running_time": 9000.0,
+        "result": "timeout",
+        "config_hash": 9167827513777993033
+      }
+    },
+    "onnx/cGAN_imgSz32_nCh_3.onnx|vnnlib/cGAN_imgSz32_nCh_3_prop_0_input_eps_0.015_output_eps_0.020.vnnlib|900": {
+      "time": 1073741824,
+      "result": {
+        "result": "unknown",
+        "config_hash": 9167827513777993033
+      }
+    },
+    "onnx/cGAN_imgSz32_nCh_3.onnx|vnnlib/cGAN_imgSz32_nCh_3_prop_1_input_eps_0.015_output_eps_0.020.vnnlib|900": {
+      "time": 1073741824,
+      "result": {
+        "result": "unknown",
+        "config_hash": 9167827513777993033
+      }
+    },
+    "onnx/cGAN_imgSz32_nCh_3.onnx|vnnlib/cGAN_imgSz32_nCh_3_prop_2_input_eps_0.015_output_eps_0.020.vnnlib|900": {
+      "time": 1073741824,
+      "result": {
+        "result": "unknown",
+        "config_hash": 9167827513777993033
+      }
+    },
+    "onnx/cGAN_imgSz32_nCh_3.onnx|vnnlib/cGAN_imgSz32_nCh_3_prop_3_input_eps_0.015_output_eps_0.020.vnnlib|900": {
+      "time": 16.052711248397827,
+      "result": {
+        "running_time": 16.052711248397827,
+        "result": "sat",
+        "config_hash": 9167827513777993033
+      }
+    },
+    "onnx/cGAN_imgSz64_nCh_1.onnx|vnnlib/cGAN_imgSz64_nCh_1_prop_0_input_eps_0.010_output_eps_0.015.vnnlib|900": {
+      "time": 23.16301989555359,
+      "result": {
+        "running_time": 23.16301989555359,
+        "result": "sat",
+        "config_hash": 9167827513777993033
+      }
+    },
+    "onnx/cGAN_imgSz64_nCh_1.onnx|vnnlib/cGAN_imgSz64_nCh_1_prop_1_input_eps_0.010_output_eps_0.015.vnnlib|900": {
+      "time": 16.293875455856323,
+      "result": {
+        "running_time": 16.293875455856323,
+        "result": "sat",
+        "config_hash": 9167827513777993033
+      }
+    },
+    "onnx/cGAN_imgSz64_nCh_1.onnx|vnnlib/cGAN_imgSz64_nCh_1_prop_2_input_eps_0.005_output_eps_0.010.vnnlib|900": {
+      "time": 13.909597635269165,
+      "result": {
+        "running_time": 13.909597635269165,
+        "result": "sat",
+        "config_hash": 9167827513777993033
+      }
+    },
+    "onnx/cGAN_imgSz64_nCh_1.onnx|vnnlib/cGAN_imgSz64_nCh_1_prop_3_input_eps_0.010_output_eps_0.015.vnnlib|900": {
+      "time": 12.267414093017578,
+      "result": {
+        "running_time": 12.267414093017578,
+        "result": "sat",
+        "config_hash": 9167827513777993033
+      }
+    },
+    "onnx/cGAN_imgSz64_nCh_3.onnx|vnnlib/cGAN_imgSz64_nCh_3_prop_0_input_eps_0.005_output_eps_0.010.vnnlib|900": {
+      "time": 13.87036919593811,
+      "result": {
+        "running_time": 13.87036919593811,
+        "result": "sat",
+        "config_hash": 9167827513777993033
+      }
+    },
+    "onnx/cGAN_imgSz64_nCh_3.onnx|vnnlib/cGAN_imgSz64_nCh_3_prop_1_input_eps_0.010_output_eps_0.015.vnnlib|900": {
+      "time": 1073741824,
+      "result": {
+        "result": "unknown",
+        "config_hash": 9167827513777993033
+      }
+    },
+    "onnx/cGAN_imgSz64_nCh_3.onnx|vnnlib/cGAN_imgSz64_nCh_3_prop_2_input_eps_0.005_output_eps_0.010.vnnlib|900": {
+      "time": 23.64362668991089,
+      "result": {
+        "running_time": 23.64362668991089,
+        "result": "sat",
+        "config_hash": 9167827513777993033
+      }
+    },
+    "onnx/cGAN_imgSz64_nCh_3.onnx|vnnlib/cGAN_imgSz64_nCh_3_prop_3_input_eps_0.010_output_eps_0.015.vnnlib|900": {
+      "time": 1073741824,
+      "result": {
+        "result": "unknown",
+        "config_hash": 9167827513777993033
+      }
+    },
+    "onnx/cGAN_imgSz32_nCh_3_nonlinear_activations.onnx|vnnlib/cGAN_imgSz32_nCh_3_nonlinear_activations_prop_0_input_eps_0.015_output_eps_0.020.vnnlib|1200": {
+      "time": 1073741824,
+      "result": {
+        "result": "unknown",
+        "config_hash": 9167827513777993033
+      }
+    },
+    "onnx/cGAN_imgSz32_nCh_1_transposedConvPadding_1.onnx|vnnlib/cGAN_imgSz32_nCh_1_transposedConvPadding_1_prop_0_input_eps_0.015_output_eps_0.020.vnnlib|1200": {
+      "time": 22.228090047836304,
+      "result": {
+        "running_time": 22.228090047836304,
+        "result": "sat",
+        "config_hash": 9167827513777993033
+      }
+    },
+    "onnx/cGAN_imgSz32_nCh_3_upsample.onnx|vnnlib/cGAN_imgSz32_nCh_3_upsample_prop_0_input_eps_0.015_output_eps_0.020.vnnlib|1200": {
+      "time": 1073741824,
+      "result": {
+        "result": "unknown",
+        "config_hash": 9167827513777993033
+      }
+    },
+    "onnx/cGAN_imgSz32_nCh_3_small_transformer.onnx|vnnlib/cGAN_imgSz32_nCh_3_small_transformer_prop_0_input_eps_0.005_output_eps_0.010.vnnlib|1800": {
+      "time": 29.70383930206299,
+      "result": {
+        "running_time": 29.70383930206299,
+        "result": "sat",
+        "config_hash": 9167827513777993033
+      }
+    },
+    "onnx/cGAN_imgSz32_nCh_3_small_transformer.onnx|vnnlib/cGAN_imgSz32_nCh_3_small_transformer_prop_1_input_eps_0.010_output_eps_0.015.vnnlib|1800": {
+      "time": 25.341211318969727,
+      "result": {
+        "running_time": 25.341211318969727,
+        "result": "sat",
+        "config_hash": 9167827513777993033
+      }
+    }
+  },
+  "hpo_config": {},
+  "author_config": {}
+}

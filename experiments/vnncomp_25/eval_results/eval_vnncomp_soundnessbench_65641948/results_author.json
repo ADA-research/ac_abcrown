@@ -1,0 +1,458 @@
+{
+  "instances": [
+    "onnx/model.onnx|vnnlib/model_0.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_1.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_2.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_3.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_4.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_5.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_6.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_7.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_8.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_9.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_10.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_11.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_12.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_13.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_14.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_15.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_16.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_17.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_18.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_19.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_20.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_21.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_22.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_23.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_24.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_25.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_26.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_27.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_28.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_29.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_30.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_31.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_32.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_33.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_34.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_35.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_36.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_37.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_38.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_39.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_40.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_41.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_42.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_43.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_44.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_45.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_46.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_47.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_48.vnnlib|150",
+    "onnx/model.onnx|vnnlib/model_49.vnnlib|150"
+  ],
+  "std_config": {},
+  "hpo_config": {},
+  "author_config": {
+    "onnx/model.onnx|vnnlib/model_0.vnnlib|150": {
+      "time": 8.447285413742065,
+      "result": {
+        "running_time": 8.447285413742065,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_1.vnnlib|150": {
+      "time": 8.023562669754028,
+      "result": {
+        "running_time": 8.023562669754028,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_2.vnnlib|150": {
+      "time": 4.257049322128296,
+      "result": {
+        "running_time": 4.257049322128296,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_3.vnnlib|150": {
+      "time": 4.22692084312439,
+      "result": {
+        "running_time": 4.22692084312439,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_4.vnnlib|150": {
+      "time": 5.5915422439575195,
+      "result": {
+        "running_time": 5.5915422439575195,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_5.vnnlib|150": {
+      "time": 8.498049020767212,
+      "result": {
+        "running_time": 8.498049020767212,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_6.vnnlib|150": {
+      "time": 8.516102075576782,
+      "result": {
+        "running_time": 8.516102075576782,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_7.vnnlib|150": {
+      "time": 3.1484434604644775,
+      "result": {
+        "running_time": 3.1484434604644775,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_8.vnnlib|150": {
+      "time": 9.383537769317627,
+      "result": {
+        "running_time": 9.383537769317627,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_9.vnnlib|150": {
+      "time": 8.462208271026611,
+      "result": {
+        "running_time": 8.462208271026611,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_10.vnnlib|150": {
+      "time": 9.39128589630127,
+      "result": {
+        "running_time": 9.39128589630127,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_11.vnnlib|150": {
+      "time": 4.124765396118164,
+      "result": {
+        "running_time": 4.124765396118164,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_12.vnnlib|150": {
+      "time": 8.934762477874756,
+      "result": {
+        "running_time": 8.934762477874756,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_13.vnnlib|150": {
+      "time": 9.79734492301941,
+      "result": {
+        "running_time": 9.79734492301941,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_14.vnnlib|150": {
+      "time": 7.996891260147095,
+      "result": {
+        "running_time": 7.996891260147095,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_15.vnnlib|150": {
+      "time": 7.8630690574646,
+      "result": {
+        "running_time": 7.8630690574646,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_16.vnnlib|150": {
+      "time": 4.969727039337158,
+      "result": {
+        "running_time": 4.969727039337158,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_17.vnnlib|150": {
+      "time": 8.193691968917847,
+      "result": {
+        "running_time": 8.193691968917847,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_18.vnnlib|150": {
+      "time": 2.618410348892212,
+      "result": {
+        "running_time": 2.618410348892212,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_19.vnnlib|150": {
+      "time": 2.9774608612060547,
+      "result": {
+        "running_time": 2.9774608612060547,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_20.vnnlib|150": {
+      "time": 4.94228458404541,
+      "result": {
+        "running_time": 4.94228458404541,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_21.vnnlib|150": {
+      "time": 5.673981666564941,
+      "result": {
+        "running_time": 5.673981666564941,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_22.vnnlib|150": {
+      "time": 10.069488525390625,
+      "result": {
+        "running_time": 10.069488525390625,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_23.vnnlib|150": {
+      "time": 3.228253126144409,
+      "result": {
+        "running_time": 3.228253126144409,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_24.vnnlib|150": {
+      "time": 8.585297584533691,
+      "result": {
+        "running_time": 8.585297584533691,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_25.vnnlib|150": {
+      "time": 2.7969064712524414,
+      "result": {
+        "running_time": 2.7969064712524414,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_26.vnnlib|150": {
+      "time": 8.634549379348755,
+      "result": {
+        "running_time": 8.634549379348755,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_27.vnnlib|150": {
+      "time": 6.362602233886719,
+      "result": {
+        "running_time": 6.362602233886719,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_28.vnnlib|150": {
+      "time": 4.925296783447266,
+      "result": {
+        "running_time": 4.925296783447266,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_29.vnnlib|150": {
+      "time": 6.528001546859741,
+      "result": {
+        "running_time": 6.528001546859741,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_30.vnnlib|150": {
+      "time": 9.48870062828064,
+      "result": {
+        "running_time": 9.48870062828064,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_31.vnnlib|150": {
+      "time": 4.385598182678223,
+      "result": {
+        "running_time": 4.385598182678223,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_32.vnnlib|150": {
+      "time": 2.527859687805176,
+      "result": {
+        "running_time": 2.527859687805176,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_33.vnnlib|150": {
+      "time": 2.8086495399475098,
+      "result": {
+        "running_time": 2.8086495399475098,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_34.vnnlib|150": {
+      "time": 3.5077552795410156,
+      "result": {
+        "running_time": 3.5077552795410156,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_35.vnnlib|150": {
+      "time": 7.429675579071045,
+      "result": {
+        "running_time": 7.429675579071045,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_36.vnnlib|150": {
+      "time": 3.8131237030029297,
+      "result": {
+        "running_time": 3.8131237030029297,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_37.vnnlib|150": {
+      "time": 7.747968435287476,
+      "result": {
+        "running_time": 7.747968435287476,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_38.vnnlib|150": {
+      "time": 9.450496196746826,
+      "result": {
+        "running_time": 9.450496196746826,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_39.vnnlib|150": {
+      "time": 5.798131465911865,
+      "result": {
+        "running_time": 5.798131465911865,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_40.vnnlib|150": {
+      "time": 5.993015289306641,
+      "result": {
+        "running_time": 5.993015289306641,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_41.vnnlib|150": {
+      "time": 3.2784671783447266,
+      "result": {
+        "running_time": 3.2784671783447266,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_42.vnnlib|150": {
+      "time": 9.506469964981079,
+      "result": {
+        "running_time": 9.506469964981079,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_43.vnnlib|150": {
+      "time": 4.553937911987305,
+      "result": {
+        "running_time": 4.553937911987305,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_44.vnnlib|150": {
+      "time": 9.772467136383057,
+      "result": {
+        "running_time": 9.772467136383057,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_45.vnnlib|150": {
+      "time": 7.839397430419922,
+      "result": {
+        "running_time": 7.839397430419922,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_46.vnnlib|150": {
+      "time": 8.065553665161133,
+      "result": {
+        "running_time": 8.065553665161133,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_47.vnnlib|150": {
+      "time": 3.965729236602783,
+      "result": {
+        "running_time": 3.965729236602783,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_48.vnnlib|150": {
+      "time": 6.775653839111328,
+      "result": {
+        "running_time": 6.775653839111328,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    },
+    "onnx/model.onnx|vnnlib/model_49.vnnlib|150": {
+      "time": 8.318468809127808,
+      "result": {
+        "running_time": 8.318468809127808,
+        "result": "sat",
+        "config_hash": -2229730385321819096
+      }
+    }
+  }
+}

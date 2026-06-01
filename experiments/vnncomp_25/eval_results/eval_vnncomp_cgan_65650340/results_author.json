@@ -1,0 +1,197 @@
+{
+  "instances": [
+    "onnx/cGAN_imgSz32_nCh_1.onnx|vnnlib/cGAN_imgSz32_nCh_1_prop_0_input_eps_0.010_output_eps_0.015.vnnlib|900",
+    "onnx/cGAN_imgSz32_nCh_1.onnx|vnnlib/cGAN_imgSz32_nCh_1_prop_1_input_eps_0.010_output_eps_0.015.vnnlib|900",
+    "onnx/cGAN_imgSz32_nCh_1.onnx|vnnlib/cGAN_imgSz32_nCh_1_prop_2_input_eps_0.020_output_eps_0.025.vnnlib|900",
+    "onnx/cGAN_imgSz32_nCh_1.onnx|vnnlib/cGAN_imgSz32_nCh_1_prop_3_input_eps_0.010_output_eps_0.015.vnnlib|900",
+    "onnx/cGAN_imgSz32_nCh_3.onnx|vnnlib/cGAN_imgSz32_nCh_3_prop_0_input_eps_0.015_output_eps_0.020.vnnlib|900",
+    "onnx/cGAN_imgSz32_nCh_3.onnx|vnnlib/cGAN_imgSz32_nCh_3_prop_1_input_eps_0.015_output_eps_0.020.vnnlib|900",
+    "onnx/cGAN_imgSz32_nCh_3.onnx|vnnlib/cGAN_imgSz32_nCh_3_prop_2_input_eps_0.015_output_eps_0.020.vnnlib|900",
+    "onnx/cGAN_imgSz32_nCh_3.onnx|vnnlib/cGAN_imgSz32_nCh_3_prop_3_input_eps_0.015_output_eps_0.020.vnnlib|900",
+    "onnx/cGAN_imgSz64_nCh_1.onnx|vnnlib/cGAN_imgSz64_nCh_1_prop_0_input_eps_0.010_output_eps_0.015.vnnlib|900",
+    "onnx/cGAN_imgSz64_nCh_1.onnx|vnnlib/cGAN_imgSz64_nCh_1_prop_1_input_eps_0.010_output_eps_0.015.vnnlib|900",
+    "onnx/cGAN_imgSz64_nCh_1.onnx|vnnlib/cGAN_imgSz64_nCh_1_prop_2_input_eps_0.005_output_eps_0.010.vnnlib|900",
+    "onnx/cGAN_imgSz64_nCh_1.onnx|vnnlib/cGAN_imgSz64_nCh_1_prop_3_input_eps_0.010_output_eps_0.015.vnnlib|900",
+    "onnx/cGAN_imgSz64_nCh_3.onnx|vnnlib/cGAN_imgSz64_nCh_3_prop_0_input_eps_0.005_output_eps_0.010.vnnlib|900",
+    "onnx/cGAN_imgSz64_nCh_3.onnx|vnnlib/cGAN_imgSz64_nCh_3_prop_1_input_eps_0.010_output_eps_0.015.vnnlib|900",
+    "onnx/cGAN_imgSz64_nCh_3.onnx|vnnlib/cGAN_imgSz64_nCh_3_prop_2_input_eps_0.005_output_eps_0.010.vnnlib|900",
+    "onnx/cGAN_imgSz64_nCh_3.onnx|vnnlib/cGAN_imgSz64_nCh_3_prop_3_input_eps_0.010_output_eps_0.015.vnnlib|900",
+    "onnx/cGAN_imgSz32_nCh_3_nonlinear_activations.onnx|vnnlib/cGAN_imgSz32_nCh_3_nonlinear_activations_prop_0_input_eps_0.015_output_eps_0.020.vnnlib|1200",
+    "onnx/cGAN_imgSz32_nCh_1_transposedConvPadding_1.onnx|vnnlib/cGAN_imgSz32_nCh_1_transposedConvPadding_1_prop_0_input_eps_0.015_output_eps_0.020.vnnlib|1200",
+    "onnx/cGAN_imgSz32_nCh_3_upsample.onnx|vnnlib/cGAN_imgSz32_nCh_3_upsample_prop_0_input_eps_0.015_output_eps_0.020.vnnlib|1200",
+    "onnx/cGAN_imgSz32_nCh_3_small_transformer.onnx|vnnlib/cGAN_imgSz32_nCh_3_small_transformer_prop_0_input_eps_0.005_output_eps_0.010.vnnlib|1800",
+    "onnx/cGAN_imgSz32_nCh_3_small_transformer.onnx|vnnlib/cGAN_imgSz32_nCh_3_small_transformer_prop_1_input_eps_0.010_output_eps_0.015.vnnlib|1800"
+  ],
+  "std_config": {},
+  "hpo_config": {},
+  "author_config": {
+    "onnx/cGAN_imgSz32_nCh_1.onnx|vnnlib/cGAN_imgSz32_nCh_1_prop_0_input_eps_0.010_output_eps_0.015.vnnlib|900": {
+      "time": 1.0118658542633057,
+      "result": {
+        "running_time": 1.0118658542633057,
+        "result": "sat",
+        "config_hash": -193339537152018274
+      }
+    },
+    "onnx/cGAN_imgSz32_nCh_1.onnx|vnnlib/cGAN_imgSz32_nCh_1_prop_1_input_eps_0.010_output_eps_0.015.vnnlib|900": {
+      "time": 3.5672309398651123,
+      "result": {
+        "running_time": 3.5672309398651123,
+        "result": "unsat",
+        "config_hash": -193339537152018274
+      }
+    },
+    "onnx/cGAN_imgSz32_nCh_1.onnx|vnnlib/cGAN_imgSz32_nCh_1_prop_2_input_eps_0.020_output_eps_0.025.vnnlib|900": {
+      "time": 0.5811729431152344,
+      "result": {
+        "running_time": 0.5811729431152344,
+        "result": "sat",
+        "config_hash": -193339537152018274
+      }
+    },
+    "onnx/cGAN_imgSz32_nCh_1.onnx|vnnlib/cGAN_imgSz32_nCh_1_prop_3_input_eps_0.010_output_eps_0.015.vnnlib|900": {
+      "time": 1.836055040359497,
+      "result": {
+        "running_time": 1.836055040359497,
+        "result": "unsat",
+        "config_hash": -193339537152018274
+      }
+    },
+    "onnx/cGAN_imgSz32_nCh_3.onnx|vnnlib/cGAN_imgSz32_nCh_3_prop_0_input_eps_0.015_output_eps_0.020.vnnlib|900": {
+      "time": 3.3679065704345703,
+      "result": {
+        "running_time": 3.3679065704345703,
+        "result": "unsat",
+        "config_hash": -193339537152018274
+      }
+    },
+    "onnx/cGAN_imgSz32_nCh_3.onnx|vnnlib/cGAN_imgSz32_nCh_3_prop_1_input_eps_0.015_output_eps_0.020.vnnlib|900": {
+      "time": 2.229440689086914,
+      "result": {
+        "running_time": 2.229440689086914,
+        "result": "unsat",
+        "config_hash": -193339537152018274
+      }
+    },
+    "onnx/cGAN_imgSz32_nCh_3.onnx|vnnlib/cGAN_imgSz32_nCh_3_prop_2_input_eps_0.015_output_eps_0.020.vnnlib|900": {
+      "time": 2.727367877960205,
+      "result": {
+        "running_time": 2.727367877960205,
+        "result": "unsat",
+        "config_hash": -193339537152018274
+      }
+    },
+    "onnx/cGAN_imgSz32_nCh_3.onnx|vnnlib/cGAN_imgSz32_nCh_3_prop_3_input_eps_0.015_output_eps_0.020.vnnlib|900": {
+      "time": 0.5751950740814209,
+      "result": {
+        "running_time": 0.5751950740814209,
+        "result": "sat",
+        "config_hash": -193339537152018274
+      }
+    },
+    "onnx/cGAN_imgSz64_nCh_1.onnx|vnnlib/cGAN_imgSz64_nCh_1_prop_0_input_eps_0.010_output_eps_0.015.vnnlib|900": {
+      "time": 2.2325825691223145,
+      "result": {
+        "running_time": 2.2325825691223145,
+        "result": "sat",
+        "config_hash": -193339537152018274
+      }
+    },
+    "onnx/cGAN_imgSz64_nCh_1.onnx|vnnlib/cGAN_imgSz64_nCh_1_prop_1_input_eps_0.010_output_eps_0.015.vnnlib|900": {
+      "time": 0.5897259712219238,
+      "result": {
+        "running_time": 0.5897259712219238,
+        "result": "sat",
+        "config_hash": -193339537152018274
+      }
+    },
+    "onnx/cGAN_imgSz64_nCh_1.onnx|vnnlib/cGAN_imgSz64_nCh_1_prop_2_input_eps_0.005_output_eps_0.010.vnnlib|900": {
+      "time": 0.592695951461792,
+      "result": {
+        "running_time": 0.592695951461792,
+        "result": "sat",
+        "config_hash": -193339537152018274
+      }
+    },
+    "onnx/cGAN_imgSz64_nCh_1.onnx|vnnlib/cGAN_imgSz64_nCh_1_prop_3_input_eps_0.010_output_eps_0.015.vnnlib|900": {
+      "time": 0.5849108695983887,
+      "result": {
+        "running_time": 0.5849108695983887,
+        "result": "sat",
+        "config_hash": -193339537152018274
+      }
+    },
+    "onnx/cGAN_imgSz64_nCh_3.onnx|vnnlib/cGAN_imgSz64_nCh_3_prop_0_input_eps_0.005_output_eps_0.010.vnnlib|900": {
+      "time": 2.9138898849487305,
+      "result": {
+        "running_time": 2.9138898849487305,
+        "result": "sat",
+        "config_hash": -193339537152018274
+      }
+    },
+    "onnx/cGAN_imgSz64_nCh_3.onnx|vnnlib/cGAN_imgSz64_nCh_3_prop_1_input_eps_0.010_output_eps_0.015.vnnlib|900": {
+      "time": 5.218304395675659,
+      "result": {
+        "running_time": 5.218304395675659,
+        "result": "unsat",
+        "config_hash": -193339537152018274
+      }
+    },
+    "onnx/cGAN_imgSz64_nCh_3.onnx|vnnlib/cGAN_imgSz64_nCh_3_prop_2_input_eps_0.005_output_eps_0.010.vnnlib|900": {
+      "time": 0.6852800846099854,
+      "result": {
+        "running_time": 0.6852800846099854,
+        "result": "sat",
+        "config_hash": -193339537152018274
+      }
+    },
+    "onnx/cGAN_imgSz64_nCh_3.onnx|vnnlib/cGAN_imgSz64_nCh_3_prop_3_input_eps_0.010_output_eps_0.015.vnnlib|900": {
+      "time": 3.3962364196777344,
+      "result": {
+        "running_time": 3.3962364196777344,
+        "result": "unsat",
+        "config_hash": -193339537152018274
+      }
+    },
+    "onnx/cGAN_imgSz32_nCh_3_nonlinear_activations.onnx|vnnlib/cGAN_imgSz32_nCh_3_nonlinear_activations_prop_0_input_eps_0.015_output_eps_0.020.vnnlib|1200": {
+      "time": 3.987212657928467,
+      "result": {
+        "running_time": 3.987212657928467,
+        "result": "unsat",
+        "config_hash": -193339537152018274
+      }
+    },
+    "onnx/cGAN_imgSz32_nCh_1_transposedConvPadding_1.onnx|vnnlib/cGAN_imgSz32_nCh_1_transposedConvPadding_1_prop_0_input_eps_0.015_output_eps_0.020.vnnlib|1200": {
+      "time": 2.1289398670196533,
+      "result": {
+        "running_time": 2.1289398670196533,
+        "result": "sat",
+        "config_hash": -193339537152018274
+      }
+    },
+    "onnx/cGAN_imgSz32_nCh_3_upsample.onnx|vnnlib/cGAN_imgSz32_nCh_3_upsample_prop_0_input_eps_0.015_output_eps_0.020.vnnlib|1200": {
+      "time": 5.892343521118164,
+      "result": {
+        "running_time": 5.892343521118164,
+        "result": "unsat",
+        "config_hash": -193339537152018274
+      }
+    },
+    "onnx/cGAN_imgSz32_nCh_3_small_transformer.onnx|vnnlib/cGAN_imgSz32_nCh_3_small_transformer_prop_0_input_eps_0.005_output_eps_0.010.vnnlib|1800": {
+      "time": 2.3673791885375977,
+      "result": {
+        "running_time": 2.3673791885375977,
+        "result": "sat",
+        "config_hash": -193339537152018274
+      }
+    },
+    "onnx/cGAN_imgSz32_nCh_3_small_transformer.onnx|vnnlib/cGAN_imgSz32_nCh_3_small_transformer_prop_1_input_eps_0.010_output_eps_0.015.vnnlib|1800": {
+      "time": 5.636594295501709,
+      "result": {
+        "running_time": 5.636594295501709,
+        "result": "sat",
+        "config_hash": -193339537152018274
+      }
+    }
+  }
+}

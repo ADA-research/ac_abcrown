@@ -1,0 +1,18 @@
+{
+    "experiment_name": "eval_vnncomp_cifar100",
+    "benchmark_dir": "/hpcwork/ck934405/vnncomp2025_benchmarks/benchmarks/cifar100_2024",
+    "train_instances": "instances.csv",
+    "test_instances": "instances.csv",
+    "hpo_config_path": "experiments/vnncomp_25/results/vnncomp_cifar100_65887021/vnncomp_hpo_conf.json",
+    "author_config_path": "./abCROWN/complete_verifier/exp_configs/vnncomp25/cifar100.yaml",
+    "results_path": "experiments/vnncomp_25/eval_results",
+    "no_cores": 28,
+    "no_eval_instances": null,
+    "tune_on_test": true,
+    "seed": 42,
+    "fixed_config_keys": {
+        "model:onnx_optimization_flags": [
+            "merge_bn"
+        ]
+    }
+}

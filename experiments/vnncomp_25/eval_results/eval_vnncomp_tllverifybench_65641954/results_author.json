@@ -1,0 +1,296 @@
+{
+  "instances": [
+    "onnx/tllBench_n=2_N=M=8_m=1_instance_0_0.onnx|vnnlib/property_N=8_0.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=8_m=1_instance_0_1.onnx|vnnlib/property_N=8_1.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=8_m=1_instance_0_2.onnx|vnnlib/property_N=8_2.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=8_m=1_instance_0_3.onnx|vnnlib/property_N=8_3.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=16_m=1_instance_1_0.onnx|vnnlib/property_N=16_0.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=16_m=1_instance_1_1.onnx|vnnlib/property_N=16_1.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=16_m=1_instance_1_2.onnx|vnnlib/property_N=16_2.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=16_m=1_instance_1_3.onnx|vnnlib/property_N=16_3.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=24_m=1_instance_2_0.onnx|vnnlib/property_N=24_0.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=24_m=1_instance_2_1.onnx|vnnlib/property_N=24_1.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=24_m=1_instance_2_2.onnx|vnnlib/property_N=24_2.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=24_m=1_instance_2_3.onnx|vnnlib/property_N=24_3.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=32_m=1_instance_3_0.onnx|vnnlib/property_N=32_0.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=32_m=1_instance_3_1.onnx|vnnlib/property_N=32_1.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=32_m=1_instance_3_2.onnx|vnnlib/property_N=32_2.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=32_m=1_instance_3_3.onnx|vnnlib/property_N=32_3.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=40_m=1_instance_4_0.onnx|vnnlib/property_N=40_0.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=40_m=1_instance_4_1.onnx|vnnlib/property_N=40_1.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=40_m=1_instance_4_2.onnx|vnnlib/property_N=40_2.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=40_m=1_instance_4_3.onnx|vnnlib/property_N=40_3.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=48_m=1_instance_5_0.onnx|vnnlib/property_N=48_0.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=48_m=1_instance_5_1.onnx|vnnlib/property_N=48_1.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=48_m=1_instance_5_2.onnx|vnnlib/property_N=48_2.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=48_m=1_instance_5_3.onnx|vnnlib/property_N=48_3.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=56_m=1_instance_6_0.onnx|vnnlib/property_N=56_0.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=56_m=1_instance_6_1.onnx|vnnlib/property_N=56_1.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=56_m=1_instance_6_2.onnx|vnnlib/property_N=56_2.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=56_m=1_instance_6_3.onnx|vnnlib/property_N=56_3.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=64_m=1_instance_7_0.onnx|vnnlib/property_N=64_0.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=64_m=1_instance_7_1.onnx|vnnlib/property_N=64_1.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=64_m=1_instance_7_2.onnx|vnnlib/property_N=64_2.vnnlib|600",
+    "onnx/tllBench_n=2_N=M=64_m=1_instance_7_3.onnx|vnnlib/property_N=64_3.vnnlib|600"
+  ],
+  "std_config": {},
+  "hpo_config": {},
+  "author_config": {
+    "onnx/tllBench_n=2_N=M=8_m=1_instance_0_0.onnx|vnnlib/property_N=8_0.vnnlib|600": {
+      "time": 22.812605381011963,
+      "result": {
+        "running_time": 22.812605381011963,
+        "result": "unsat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=8_m=1_instance_0_1.onnx|vnnlib/property_N=8_1.vnnlib|600": {
+      "time": 19.160892724990845,
+      "result": {
+        "running_time": 19.160892724990845,
+        "result": "unsat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=8_m=1_instance_0_2.onnx|vnnlib/property_N=8_2.vnnlib|600": {
+      "time": 19.7037832736969,
+      "result": {
+        "running_time": 19.7037832736969,
+        "result": "unsat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=8_m=1_instance_0_3.onnx|vnnlib/property_N=8_3.vnnlib|600": {
+      "time": 11.464143753051758,
+      "result": {
+        "running_time": 11.464143753051758,
+        "result": "sat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=16_m=1_instance_1_0.onnx|vnnlib/property_N=16_0.vnnlib|600": {
+      "time": 14.463404417037964,
+      "result": {
+        "running_time": 14.463404417037964,
+        "result": "unsat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=16_m=1_instance_1_1.onnx|vnnlib/property_N=16_1.vnnlib|600": {
+      "time": 4.801295757293701,
+      "result": {
+        "running_time": 4.801295757293701,
+        "result": "sat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=16_m=1_instance_1_2.onnx|vnnlib/property_N=16_2.vnnlib|600": {
+      "time": 31.681028604507446,
+      "result": {
+        "running_time": 31.681028604507446,
+        "result": "unsat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=16_m=1_instance_1_3.onnx|vnnlib/property_N=16_3.vnnlib|600": {
+      "time": 28.333572149276733,
+      "result": {
+        "running_time": 28.333572149276733,
+        "result": "unsat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=24_m=1_instance_2_0.onnx|vnnlib/property_N=24_0.vnnlib|600": {
+      "time": 19.678756713867188,
+      "result": {
+        "running_time": 19.678756713867188,
+        "result": "unsat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=24_m=1_instance_2_1.onnx|vnnlib/property_N=24_1.vnnlib|600": {
+      "time": 23.195823907852173,
+      "result": {
+        "running_time": 23.195823907852173,
+        "result": "unsat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=24_m=1_instance_2_2.onnx|vnnlib/property_N=24_2.vnnlib|600": {
+      "time": 12.587636709213257,
+      "result": {
+        "running_time": 12.587636709213257,
+        "result": "sat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=24_m=1_instance_2_3.onnx|vnnlib/property_N=24_3.vnnlib|600": {
+      "time": 16.415016651153564,
+      "result": {
+        "running_time": 16.415016651153564,
+        "result": "sat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=32_m=1_instance_3_0.onnx|vnnlib/property_N=32_0.vnnlib|600": {
+      "time": 20.115795373916626,
+      "result": {
+        "running_time": 20.115795373916626,
+        "result": "unsat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=32_m=1_instance_3_1.onnx|vnnlib/property_N=32_1.vnnlib|600": {
+      "time": 18.123342275619507,
+      "result": {
+        "running_time": 18.123342275619507,
+        "result": "sat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=32_m=1_instance_3_2.onnx|vnnlib/property_N=32_2.vnnlib|600": {
+      "time": 29.80340027809143,
+      "result": {
+        "running_time": 29.80340027809143,
+        "result": "unsat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=32_m=1_instance_3_3.onnx|vnnlib/property_N=32_3.vnnlib|600": {
+      "time": 19.26486873626709,
+      "result": {
+        "running_time": 19.26486873626709,
+        "result": "unsat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=40_m=1_instance_4_0.onnx|vnnlib/property_N=40_0.vnnlib|600": {
+      "time": 15.041024446487427,
+      "result": {
+        "running_time": 15.041024446487427,
+        "result": "unsat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=40_m=1_instance_4_1.onnx|vnnlib/property_N=40_1.vnnlib|600": {
+      "time": 17.26072120666504,
+      "result": {
+        "running_time": 17.26072120666504,
+        "result": "sat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=40_m=1_instance_4_2.onnx|vnnlib/property_N=40_2.vnnlib|600": {
+      "time": 31.717801809310913,
+      "result": {
+        "running_time": 31.717801809310913,
+        "result": "unsat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=40_m=1_instance_4_3.onnx|vnnlib/property_N=40_3.vnnlib|600": {
+      "time": 8.618415117263794,
+      "result": {
+        "running_time": 8.618415117263794,
+        "result": "sat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=48_m=1_instance_5_0.onnx|vnnlib/property_N=48_0.vnnlib|600": {
+      "time": 1.3505706787109375,
+      "result": {
+        "running_time": 1.3505706787109375,
+        "result": "sat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=48_m=1_instance_5_1.onnx|vnnlib/property_N=48_1.vnnlib|600": {
+      "time": 3.9430854320526123,
+      "result": {
+        "running_time": 3.9430854320526123,
+        "result": "sat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=48_m=1_instance_5_2.onnx|vnnlib/property_N=48_2.vnnlib|600": {
+      "time": 21.01889967918396,
+      "result": {
+        "running_time": 21.01889967918396,
+        "result": "unsat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=48_m=1_instance_5_3.onnx|vnnlib/property_N=48_3.vnnlib|600": {
+      "time": 1.8241310119628906,
+      "result": {
+        "running_time": 1.8241310119628906,
+        "result": "sat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=56_m=1_instance_6_0.onnx|vnnlib/property_N=56_0.vnnlib|600": {
+      "time": 5.5784995555877686,
+      "result": {
+        "running_time": 5.5784995555877686,
+        "result": "unsat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=56_m=1_instance_6_1.onnx|vnnlib/property_N=56_1.vnnlib|600": {
+      "time": 1.2717854976654053,
+      "result": {
+        "running_time": 1.2717854976654053,
+        "result": "sat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=56_m=1_instance_6_2.onnx|vnnlib/property_N=56_2.vnnlib|600": {
+      "time": 1.2400484085083008,
+      "result": {
+        "running_time": 1.2400484085083008,
+        "result": "sat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=56_m=1_instance_6_3.onnx|vnnlib/property_N=56_3.vnnlib|600": {
+      "time": 1.4079952239990234,
+      "result": {
+        "running_time": 1.4079952239990234,
+        "result": "sat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=64_m=1_instance_7_0.onnx|vnnlib/property_N=64_0.vnnlib|600": {
+      "time": 1.5566437244415283,
+      "result": {
+        "running_time": 1.5566437244415283,
+        "result": "sat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=64_m=1_instance_7_1.onnx|vnnlib/property_N=64_1.vnnlib|600": {
+      "time": 1.9529931545257568,
+      "result": {
+        "running_time": 1.9529931545257568,
+        "result": "sat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=64_m=1_instance_7_2.onnx|vnnlib/property_N=64_2.vnnlib|600": {
+      "time": 1.5766308307647705,
+      "result": {
+        "running_time": 1.5766308307647705,
+        "result": "sat",
+        "config_hash": -6451134236031970844
+      }
+    },
+    "onnx/tllBench_n=2_N=M=64_m=1_instance_7_3.onnx|vnnlib/property_N=64_3.vnnlib|600": {
+      "time": 1.6769459247589111,
+      "result": {
+        "running_time": 1.6769459247589111,
+        "result": "sat",
+        "config_hash": -6451134236031970844
+      }
+    }
+  }
+}

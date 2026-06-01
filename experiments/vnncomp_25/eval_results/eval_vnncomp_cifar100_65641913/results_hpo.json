@@ -1,0 +1,1808 @@
+{
+  "instances": [
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_7641_sidx_1041_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_2132_sidx_6868_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6232_sidx_3020_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_9694_sidx_2810_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_4760_sidx_4651_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6135_sidx_4586_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_4921_sidx_3617_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_5242_sidx_1208_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_2176_sidx_3285_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8762_sidx_3374_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_7704_sidx_3701_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_4752_sidx_1800_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6415_sidx_4543_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_2477_sidx_388_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6553_sidx_7265_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8600_sidx_2721_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_7258_sidx_3539_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6659_sidx_4583_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_885_sidx_7654_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_3006_sidx_928_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_1588_sidx_6654_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8594_sidx_5815_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_9658_sidx_1660_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8505_sidx_1690_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8945_sidx_3584_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6585_sidx_533_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6573_sidx_5525_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8619_sidx_4461_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_54_sidx_9735_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_4429_sidx_1471_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_1190_sidx_8846_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_7569_sidx_2906_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_9897_sidx_9124_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_5831_sidx_5506_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_4169_sidx_9758_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8196_sidx_3864_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6583_sidx_8860_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8523_sidx_9936_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_3418_sidx_4225_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_7431_sidx_7329_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6010_sidx_5369_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_5127_sidx_993_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6263_sidx_7644_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_5001_sidx_1154_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_4597_sidx_282_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_3184_sidx_9092_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_3343_sidx_1406_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8330_sidx_7593_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_5634_sidx_9441_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_7478_sidx_6593_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_913_sidx_2404_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_1761_sidx_3933_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_1798_sidx_1061_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8450_sidx_9332_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_1592_sidx_3741_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_230_sidx_1968_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_5791_sidx_5659_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_4475_sidx_752_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_3247_sidx_1605_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_2557_sidx_6196_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_4191_sidx_3301_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_2697_sidx_4836_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_9665_sidx_9074_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_9518_sidx_9183_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_5973_sidx_7841_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_9845_sidx_200_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_2779_sidx_6416_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6292_sidx_5430_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8642_sidx_9095_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6049_sidx_4719_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8739_sidx_1540_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_7034_sidx_4129_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_1498_sidx_792_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_3898_sidx_9109_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_854_sidx_6893_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_9502_sidx_7197_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_2551_sidx_9941_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_7658_sidx_1537_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_9726_sidx_4400_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_9313_sidx_6462_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_815_sidx_1902_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6491_sidx_3620_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_4605_sidx_6225_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_2352_sidx_2704_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_1642_sidx_7494_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8502_sidx_2893_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_4964_sidx_5266_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6369_sidx_8824_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_966_sidx_2330_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_9162_sidx_4337_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_425_sidx_9099_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_4898_sidx_6695_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_7500_sidx_40_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_7176_sidx_1522_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_2050_sidx_8228_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_7470_sidx_4555_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_5797_sidx_6343_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_5894_sidx_5577_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_3852_sidx_2848_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_2925_sidx_8815_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_496_sidx_1194_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_4385_sidx_9116_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_5308_sidx_1650_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_4757_sidx_803_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_4227_sidx_5883_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_8589_sidx_3105_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_8476_sidx_3906_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1456_sidx_5797_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_998_sidx_7605_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_9778_sidx_7516_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1063_sidx_7948_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1426_sidx_3855_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_3355_sidx_212_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1439_sidx_8354_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_3585_sidx_3469_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_2636_sidx_1992_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_6101_sidx_3593_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1059_sidx_6596_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_9773_sidx_3718_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_7890_sidx_4421_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_2993_sidx_2485_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1105_sidx_9000_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_383_sidx_3388_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_6341_sidx_3142_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_2132_sidx_6868_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_3443_sidx_918_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_8119_sidx_972_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_484_sidx_161_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_62_sidx_313_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_6269_sidx_6873_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_3703_sidx_3842_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_2998_sidx_6947_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_7926_sidx_589_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_3681_sidx_4987_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_5410_sidx_2762_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1280_sidx_5310_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_7233_sidx_4318_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_2724_sidx_6459_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_3894_sidx_5803_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_3858_sidx_134_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_8005_sidx_2582_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1298_sidx_33_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_9935_sidx_75_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_276_sidx_476_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1913_sidx_2767_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1309_sidx_8525_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_4862_sidx_9853_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_7554_sidx_8201_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_4571_sidx_3801_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_5769_sidx_1524_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_8748_sidx_4804_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_3950_sidx_4217_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_7886_sidx_7064_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_4652_sidx_1371_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1938_sidx_6556_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_8332_sidx_4482_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_2302_sidx_3657_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_7104_sidx_9469_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_2783_sidx_8903_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_6491_sidx_3620_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_5162_sidx_8126_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_8502_sidx_2893_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_3143_sidx_9413_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_656_sidx_2209_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_4322_sidx_9995_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_5804_sidx_1885_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_2630_sidx_1753_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_2461_sidx_2912_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_4486_sidx_8828_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_5810_sidx_7106_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_6343_sidx_1886_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_9640_sidx_7273_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_5522_sidx_5863_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_9460_sidx_4347_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_8865_sidx_700_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_8395_sidx_8915_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_9883_sidx_7162_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_3573_sidx_2903_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_6418_sidx_7923_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_2668_sidx_2652_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1216_sidx_6431_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_6583_sidx_8860_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_5546_sidx_4338_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_9845_sidx_200_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_8012_sidx_5910_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_7884_sidx_6926_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_8381_sidx_4474_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_483_sidx_7371_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_7640_sidx_9025_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_5230_sidx_242_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_9476_sidx_5602_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_7866_sidx_7980_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_7436_sidx_5742_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_2624_sidx_917_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1241_sidx_5679_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_3812_sidx_8477_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_9372_sidx_3515_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1590_sidx_2858_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_6337_sidx_2381_eps_0.0039.vnnlib|100",
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_6757_sidx_2400_eps_0.0039.vnnlib|100"
+  ],
+  "std_config": {},
+  "hpo_config": {
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_7641_sidx_1041_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_2132_sidx_6868_eps_0.0039.vnnlib|100": {
+      "time": 22.832706928253174,
+      "result": {
+        "running_time": 22.832706928253174,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6232_sidx_3020_eps_0.0039.vnnlib|100": {
+      "time": 0.8572835922241211,
+      "result": {
+        "running_time": 0.8572835922241211,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_9694_sidx_2810_eps_0.0039.vnnlib|100": {
+      "time": 9.315170049667358,
+      "result": {
+        "running_time": 9.315170049667358,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_4760_sidx_4651_eps_0.0039.vnnlib|100": {
+      "time": 8.92302131652832,
+      "result": {
+        "running_time": 8.92302131652832,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6135_sidx_4586_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_4921_sidx_3617_eps_0.0039.vnnlib|100": {
+      "time": 12.64009141921997,
+      "result": {
+        "running_time": 12.64009141921997,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_5242_sidx_1208_eps_0.0039.vnnlib|100": {
+      "time": 11.221873998641968,
+      "result": {
+        "running_time": 11.221873998641968,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_2176_sidx_3285_eps_0.0039.vnnlib|100": {
+      "time": 9.811689615249634,
+      "result": {
+        "running_time": 9.811689615249634,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8762_sidx_3374_eps_0.0039.vnnlib|100": {
+      "time": 10.98981499671936,
+      "result": {
+        "running_time": 10.98981499671936,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_7704_sidx_3701_eps_0.0039.vnnlib|100": {
+      "time": 9.908024787902832,
+      "result": {
+        "running_time": 9.908024787902832,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_4752_sidx_1800_eps_0.0039.vnnlib|100": {
+      "time": 1.1256349086761475,
+      "result": {
+        "running_time": 1.1256349086761475,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6415_sidx_4543_eps_0.0039.vnnlib|100": {
+      "time": 8.7556893825531,
+      "result": {
+        "running_time": 8.7556893825531,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_2477_sidx_388_eps_0.0039.vnnlib|100": {
+      "time": 10.481606006622314,
+      "result": {
+        "running_time": 10.481606006622314,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6553_sidx_7265_eps_0.0039.vnnlib|100": {
+      "time": 9.351272106170654,
+      "result": {
+        "running_time": 9.351272106170654,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8600_sidx_2721_eps_0.0039.vnnlib|100": {
+      "time": 8.794095993041992,
+      "result": {
+        "running_time": 8.794095993041992,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_7258_sidx_3539_eps_0.0039.vnnlib|100": {
+      "time": 8.74968957901001,
+      "result": {
+        "running_time": 8.74968957901001,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6659_sidx_4583_eps_0.0039.vnnlib|100": {
+      "time": 10.561441659927368,
+      "result": {
+        "running_time": 10.561441659927368,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_885_sidx_7654_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_3006_sidx_928_eps_0.0039.vnnlib|100": {
+      "time": 14.625483751296997,
+      "result": {
+        "running_time": 14.625483751296997,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_1588_sidx_6654_eps_0.0039.vnnlib|100": {
+      "time": 9.246747970581055,
+      "result": {
+        "running_time": 9.246747970581055,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8594_sidx_5815_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_9658_sidx_1660_eps_0.0039.vnnlib|100": {
+      "time": 9.278460264205933,
+      "result": {
+        "running_time": 9.278460264205933,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8505_sidx_1690_eps_0.0039.vnnlib|100": {
+      "time": 9.19867491722107,
+      "result": {
+        "running_time": 9.19867491722107,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8945_sidx_3584_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6585_sidx_533_eps_0.0039.vnnlib|100": {
+      "time": 9.25545883178711,
+      "result": {
+        "running_time": 9.25545883178711,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6573_sidx_5525_eps_0.0039.vnnlib|100": {
+      "time": 0.8106198310852051,
+      "result": {
+        "running_time": 0.8106198310852051,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8619_sidx_4461_eps_0.0039.vnnlib|100": {
+      "time": 9.271579027175903,
+      "result": {
+        "running_time": 9.271579027175903,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_54_sidx_9735_eps_0.0039.vnnlib|100": {
+      "time": 8.708935022354126,
+      "result": {
+        "running_time": 8.708935022354126,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_4429_sidx_1471_eps_0.0039.vnnlib|100": {
+      "time": 9.107693433761597,
+      "result": {
+        "running_time": 9.107693433761597,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_1190_sidx_8846_eps_0.0039.vnnlib|100": {
+      "time": 26.70467710494995,
+      "result": {
+        "running_time": 26.70467710494995,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_7569_sidx_2906_eps_0.0039.vnnlib|100": {
+      "time": 0.8522348403930664,
+      "result": {
+        "running_time": 0.8522348403930664,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_9897_sidx_9124_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_5831_sidx_5506_eps_0.0039.vnnlib|100": {
+      "time": 9.146999597549438,
+      "result": {
+        "running_time": 9.146999597549438,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_4169_sidx_9758_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8196_sidx_3864_eps_0.0039.vnnlib|100": {
+      "time": 9.083571910858154,
+      "result": {
+        "running_time": 9.083571910858154,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6583_sidx_8860_eps_0.0039.vnnlib|100": {
+      "time": 8.72936487197876,
+      "result": {
+        "running_time": 8.72936487197876,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8523_sidx_9936_eps_0.0039.vnnlib|100": {
+      "time": 23.34378933906555,
+      "result": {
+        "running_time": 23.34378933906555,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_3418_sidx_4225_eps_0.0039.vnnlib|100": {
+      "time": 8.777869701385498,
+      "result": {
+        "running_time": 8.777869701385498,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_7431_sidx_7329_eps_0.0039.vnnlib|100": {
+      "time": 0.9803280830383301,
+      "result": {
+        "running_time": 0.9803280830383301,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6010_sidx_5369_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_5127_sidx_993_eps_0.0039.vnnlib|100": {
+      "time": 8.677262306213379,
+      "result": {
+        "running_time": 8.677262306213379,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6263_sidx_7644_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_5001_sidx_1154_eps_0.0039.vnnlib|100": {
+      "time": 0.9997398853302002,
+      "result": {
+        "running_time": 0.9997398853302002,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_4597_sidx_282_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_3184_sidx_9092_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_3343_sidx_1406_eps_0.0039.vnnlib|100": {
+      "time": 9.250110864639282,
+      "result": {
+        "running_time": 9.250110864639282,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8330_sidx_7593_eps_0.0039.vnnlib|100": {
+      "time": 17.681836366653442,
+      "result": {
+        "running_time": 17.681836366653442,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_5634_sidx_9441_eps_0.0039.vnnlib|100": {
+      "time": 0.9296743869781494,
+      "result": {
+        "running_time": 0.9296743869781494,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_7478_sidx_6593_eps_0.0039.vnnlib|100": {
+      "time": 8.698718309402466,
+      "result": {
+        "running_time": 8.698718309402466,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_913_sidx_2404_eps_0.0039.vnnlib|100": {
+      "time": 8.787597417831421,
+      "result": {
+        "running_time": 8.787597417831421,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_1761_sidx_3933_eps_0.0039.vnnlib|100": {
+      "time": 32.32813477516174,
+      "result": {
+        "running_time": 32.32813477516174,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_1798_sidx_1061_eps_0.0039.vnnlib|100": {
+      "time": 9.59127426147461,
+      "result": {
+        "running_time": 9.59127426147461,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8450_sidx_9332_eps_0.0039.vnnlib|100": {
+      "time": 8.736247539520264,
+      "result": {
+        "running_time": 8.736247539520264,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_1592_sidx_3741_eps_0.0039.vnnlib|100": {
+      "time": 1.6629726886749268,
+      "result": {
+        "running_time": 1.6629726886749268,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_230_sidx_1968_eps_0.0039.vnnlib|100": {
+      "time": 9.415752172470093,
+      "result": {
+        "running_time": 9.415752172470093,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_5791_sidx_5659_eps_0.0039.vnnlib|100": {
+      "time": 76.12616539001465,
+      "result": {
+        "running_time": 76.12616539001465,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_4475_sidx_752_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_3247_sidx_1605_eps_0.0039.vnnlib|100": {
+      "time": 8.963818788528442,
+      "result": {
+        "running_time": 8.963818788528442,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_2557_sidx_6196_eps_0.0039.vnnlib|100": {
+      "time": 8.849781274795532,
+      "result": {
+        "running_time": 8.849781274795532,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_4191_sidx_3301_eps_0.0039.vnnlib|100": {
+      "time": 9.185688495635986,
+      "result": {
+        "running_time": 9.185688495635986,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_2697_sidx_4836_eps_0.0039.vnnlib|100": {
+      "time": 0.9278647899627686,
+      "result": {
+        "running_time": 0.9278647899627686,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_9665_sidx_9074_eps_0.0039.vnnlib|100": {
+      "time": 9.196477174758911,
+      "result": {
+        "running_time": 9.196477174758911,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_9518_sidx_9183_eps_0.0039.vnnlib|100": {
+      "time": 8.85331106185913,
+      "result": {
+        "running_time": 8.85331106185913,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_5973_sidx_7841_eps_0.0039.vnnlib|100": {
+      "time": 0.945967435836792,
+      "result": {
+        "running_time": 0.945967435836792,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_9845_sidx_200_eps_0.0039.vnnlib|100": {
+      "time": 0.904109001159668,
+      "result": {
+        "running_time": 0.904109001159668,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_2779_sidx_6416_eps_0.0039.vnnlib|100": {
+      "time": 9.026761293411255,
+      "result": {
+        "running_time": 9.026761293411255,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6292_sidx_5430_eps_0.0039.vnnlib|100": {
+      "time": 8.801987886428833,
+      "result": {
+        "running_time": 8.801987886428833,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8642_sidx_9095_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6049_sidx_4719_eps_0.0039.vnnlib|100": {
+      "time": 0.9358186721801758,
+      "result": {
+        "running_time": 0.9358186721801758,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8739_sidx_1540_eps_0.0039.vnnlib|100": {
+      "time": 9.077454805374146,
+      "result": {
+        "running_time": 9.077454805374146,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_7034_sidx_4129_eps_0.0039.vnnlib|100": {
+      "time": 13.592440366744995,
+      "result": {
+        "running_time": 13.592440366744995,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_1498_sidx_792_eps_0.0039.vnnlib|100": {
+      "time": 8.889525413513184,
+      "result": {
+        "running_time": 8.889525413513184,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_3898_sidx_9109_eps_0.0039.vnnlib|100": {
+      "time": 8.702913045883179,
+      "result": {
+        "running_time": 8.702913045883179,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_854_sidx_6893_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_9502_sidx_7197_eps_0.0039.vnnlib|100": {
+      "time": 9.067156076431274,
+      "result": {
+        "running_time": 9.067156076431274,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_2551_sidx_9941_eps_0.0039.vnnlib|100": {
+      "time": 8.864803314208984,
+      "result": {
+        "running_time": 8.864803314208984,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_7658_sidx_1537_eps_0.0039.vnnlib|100": {
+      "time": 8.74614429473877,
+      "result": {
+        "running_time": 8.74614429473877,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_9726_sidx_4400_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_9313_sidx_6462_eps_0.0039.vnnlib|100": {
+      "time": 8.790820121765137,
+      "result": {
+        "running_time": 8.790820121765137,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_815_sidx_1902_eps_0.0039.vnnlib|100": {
+      "time": 9.046927690505981,
+      "result": {
+        "running_time": 9.046927690505981,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6491_sidx_3620_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_4605_sidx_6225_eps_0.0039.vnnlib|100": {
+      "time": 9.643909215927124,
+      "result": {
+        "running_time": 9.643909215927124,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_2352_sidx_2704_eps_0.0039.vnnlib|100": {
+      "time": 0.8664743900299072,
+      "result": {
+        "running_time": 0.8664743900299072,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_1642_sidx_7494_eps_0.0039.vnnlib|100": {
+      "time": 8.748565673828125,
+      "result": {
+        "running_time": 8.748565673828125,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_8502_sidx_2893_eps_0.0039.vnnlib|100": {
+      "time": 8.703377723693848,
+      "result": {
+        "running_time": 8.703377723693848,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_4964_sidx_5266_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_6369_sidx_8824_eps_0.0039.vnnlib|100": {
+      "time": 8.604692459106445,
+      "result": {
+        "running_time": 8.604692459106445,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_966_sidx_2330_eps_0.0039.vnnlib|100": {
+      "time": 9.125224828720093,
+      "result": {
+        "running_time": 9.125224828720093,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_9162_sidx_4337_eps_0.0039.vnnlib|100": {
+      "time": 23.088396787643433,
+      "result": {
+        "running_time": 23.088396787643433,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_425_sidx_9099_eps_0.0039.vnnlib|100": {
+      "time": 9.266497373580933,
+      "result": {
+        "running_time": 9.266497373580933,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_4898_sidx_6695_eps_0.0039.vnnlib|100": {
+      "time": 14.132707118988037,
+      "result": {
+        "running_time": 14.132707118988037,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_7500_sidx_40_eps_0.0039.vnnlib|100": {
+      "time": 12.73703670501709,
+      "result": {
+        "running_time": 12.73703670501709,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_7176_sidx_1522_eps_0.0039.vnnlib|100": {
+      "time": 8.97071361541748,
+      "result": {
+        "running_time": 8.97071361541748,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_2050_sidx_8228_eps_0.0039.vnnlib|100": {
+      "time": 22.634827136993408,
+      "result": {
+        "running_time": 22.634827136993408,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_7470_sidx_4555_eps_0.0039.vnnlib|100": {
+      "time": 8.809265375137329,
+      "result": {
+        "running_time": 8.809265375137329,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_5797_sidx_6343_eps_0.0039.vnnlib|100": {
+      "time": 9.381935596466064,
+      "result": {
+        "running_time": 9.381935596466064,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_5894_sidx_5577_eps_0.0039.vnnlib|100": {
+      "time": 1.306232213973999,
+      "result": {
+        "running_time": 1.306232213973999,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_3852_sidx_2848_eps_0.0039.vnnlib|100": {
+      "time": 8.80440378189087,
+      "result": {
+        "running_time": 8.80440378189087,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_medium.onnx|vnnlib/CIFAR100_resnet_medium_prop_idx_2925_sidx_8815_eps_0.0039.vnnlib|100": {
+      "time": 9.269027709960938,
+      "result": {
+        "running_time": 9.269027709960938,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_496_sidx_1194_eps_0.0039.vnnlib|100": {
+      "time": 22.673205375671387,
+      "result": {
+        "running_time": 22.673205375671387,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_4385_sidx_9116_eps_0.0039.vnnlib|100": {
+      "time": 22.143065929412842,
+      "result": {
+        "running_time": 22.143065929412842,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_5308_sidx_1650_eps_0.0039.vnnlib|100": {
+      "time": 22.388719081878662,
+      "result": {
+        "running_time": 22.388719081878662,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_4757_sidx_803_eps_0.0039.vnnlib|100": {
+      "time": 22.36875343322754,
+      "result": {
+        "running_time": 22.36875343322754,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_4227_sidx_5883_eps_0.0039.vnnlib|100": {
+      "time": 22.935319662094116,
+      "result": {
+        "running_time": 22.935319662094116,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_8589_sidx_3105_eps_0.0039.vnnlib|100": {
+      "time": 28.748006105422974,
+      "result": {
+        "running_time": 28.748006105422974,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_8476_sidx_3906_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1456_sidx_5797_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_998_sidx_7605_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_9778_sidx_7516_eps_0.0039.vnnlib|100": {
+      "time": 22.79871654510498,
+      "result": {
+        "running_time": 22.79871654510498,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1063_sidx_7948_eps_0.0039.vnnlib|100": {
+      "time": 5.570867538452148,
+      "result": {
+        "running_time": 5.570867538452148,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1426_sidx_3855_eps_0.0039.vnnlib|100": {
+      "time": 22.425767183303833,
+      "result": {
+        "running_time": 22.425767183303833,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_3355_sidx_212_eps_0.0039.vnnlib|100": {
+      "time": 21.87943434715271,
+      "result": {
+        "running_time": 21.87943434715271,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1439_sidx_8354_eps_0.0039.vnnlib|100": {
+      "time": 21.996256828308105,
+      "result": {
+        "running_time": 21.996256828308105,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_3585_sidx_3469_eps_0.0039.vnnlib|100": {
+      "time": 1.3614532947540283,
+      "result": {
+        "running_time": 1.3614532947540283,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_2636_sidx_1992_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_6101_sidx_3593_eps_0.0039.vnnlib|100": {
+      "time": 22.640342473983765,
+      "result": {
+        "running_time": 22.640342473983765,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1059_sidx_6596_eps_0.0039.vnnlib|100": {
+      "time": 22.684232473373413,
+      "result": {
+        "running_time": 22.684232473373413,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_9773_sidx_3718_eps_0.0039.vnnlib|100": {
+      "time": 6.61281418800354,
+      "result": {
+        "running_time": 6.61281418800354,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_7890_sidx_4421_eps_0.0039.vnnlib|100": {
+      "time": 2.029841661453247,
+      "result": {
+        "running_time": 2.029841661453247,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_2993_sidx_2485_eps_0.0039.vnnlib|100": {
+      "time": 23.043512105941772,
+      "result": {
+        "running_time": 23.043512105941772,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1105_sidx_9000_eps_0.0039.vnnlib|100": {
+      "time": 22.194745302200317,
+      "result": {
+        "running_time": 22.194745302200317,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_383_sidx_3388_eps_0.0039.vnnlib|100": {
+      "time": 22.655838012695312,
+      "result": {
+        "running_time": 22.655838012695312,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_6341_sidx_3142_eps_0.0039.vnnlib|100": {
+      "time": 79.89860534667969,
+      "result": {
+        "running_time": 79.89860534667969,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_2132_sidx_6868_eps_0.0039.vnnlib|100": {
+      "time": 1.181636095046997,
+      "result": {
+        "running_time": 1.181636095046997,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_3443_sidx_918_eps_0.0039.vnnlib|100": {
+      "time": 25.5599205493927,
+      "result": {
+        "running_time": 25.5599205493927,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_8119_sidx_972_eps_0.0039.vnnlib|100": {
+      "time": 22.25387668609619,
+      "result": {
+        "running_time": 22.25387668609619,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_484_sidx_161_eps_0.0039.vnnlib|100": {
+      "time": 23.155132293701172,
+      "result": {
+        "running_time": 23.155132293701172,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_62_sidx_313_eps_0.0039.vnnlib|100": {
+      "time": 22.660889387130737,
+      "result": {
+        "running_time": 22.660889387130737,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_6269_sidx_6873_eps_0.0039.vnnlib|100": {
+      "time": 23.138275861740112,
+      "result": {
+        "running_time": 23.138275861740112,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_3703_sidx_3842_eps_0.0039.vnnlib|100": {
+      "time": 22.441601991653442,
+      "result": {
+        "running_time": 22.441601991653442,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_2998_sidx_6947_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_7926_sidx_589_eps_0.0039.vnnlib|100": {
+      "time": 22.639126300811768,
+      "result": {
+        "running_time": 22.639126300811768,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_3681_sidx_4987_eps_0.0039.vnnlib|100": {
+      "time": 39.619373083114624,
+      "result": {
+        "running_time": 39.619373083114624,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_5410_sidx_2762_eps_0.0039.vnnlib|100": {
+      "time": 23.136738300323486,
+      "result": {
+        "running_time": 23.136738300323486,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1280_sidx_5310_eps_0.0039.vnnlib|100": {
+      "time": 22.47172999382019,
+      "result": {
+        "running_time": 22.47172999382019,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_7233_sidx_4318_eps_0.0039.vnnlib|100": {
+      "time": 22.030959844589233,
+      "result": {
+        "running_time": 22.030959844589233,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_2724_sidx_6459_eps_0.0039.vnnlib|100": {
+      "time": 22.701244592666626,
+      "result": {
+        "running_time": 22.701244592666626,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_3894_sidx_5803_eps_0.0039.vnnlib|100": {
+      "time": 23.05220937728882,
+      "result": {
+        "running_time": 23.05220937728882,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_3858_sidx_134_eps_0.0039.vnnlib|100": {
+      "time": 22.235273599624634,
+      "result": {
+        "running_time": 22.235273599624634,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_8005_sidx_2582_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1298_sidx_33_eps_0.0039.vnnlib|100": {
+      "time": 24.30995488166809,
+      "result": {
+        "running_time": 24.30995488166809,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_9935_sidx_75_eps_0.0039.vnnlib|100": {
+      "time": 21.905210733413696,
+      "result": {
+        "running_time": 21.905210733413696,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_276_sidx_476_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1913_sidx_2767_eps_0.0039.vnnlib|100": {
+      "time": 22.670799493789673,
+      "result": {
+        "running_time": 22.670799493789673,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1309_sidx_8525_eps_0.0039.vnnlib|100": {
+      "time": 22.470701456069946,
+      "result": {
+        "running_time": 22.470701456069946,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_4862_sidx_9853_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_7554_sidx_8201_eps_0.0039.vnnlib|100": {
+      "time": 23.410123109817505,
+      "result": {
+        "running_time": 23.410123109817505,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_4571_sidx_3801_eps_0.0039.vnnlib|100": {
+      "time": 1.4523835182189941,
+      "result": {
+        "running_time": 1.4523835182189941,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_5769_sidx_1524_eps_0.0039.vnnlib|100": {
+      "time": 21.96003031730652,
+      "result": {
+        "running_time": 21.96003031730652,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_8748_sidx_4804_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_3950_sidx_4217_eps_0.0039.vnnlib|100": {
+      "time": 22.90774178504944,
+      "result": {
+        "running_time": 22.90774178504944,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_7886_sidx_7064_eps_0.0039.vnnlib|100": {
+      "time": 22.116958379745483,
+      "result": {
+        "running_time": 22.116958379745483,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_4652_sidx_1371_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1938_sidx_6556_eps_0.0039.vnnlib|100": {
+      "time": 22.096013069152832,
+      "result": {
+        "running_time": 22.096013069152832,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_8332_sidx_4482_eps_0.0039.vnnlib|100": {
+      "time": 1.2492036819458008,
+      "result": {
+        "running_time": 1.2492036819458008,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_2302_sidx_3657_eps_0.0039.vnnlib|100": {
+      "time": 23.508877515792847,
+      "result": {
+        "running_time": 23.508877515792847,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_7104_sidx_9469_eps_0.0039.vnnlib|100": {
+      "time": 28.59235429763794,
+      "result": {
+        "running_time": 28.59235429763794,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_2783_sidx_8903_eps_0.0039.vnnlib|100": {
+      "time": 23.407365083694458,
+      "result": {
+        "running_time": 23.407365083694458,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_6491_sidx_3620_eps_0.0039.vnnlib|100": {
+      "time": 21.937358140945435,
+      "result": {
+        "running_time": 21.937358140945435,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_5162_sidx_8126_eps_0.0039.vnnlib|100": {
+      "time": 3.6866743564605713,
+      "result": {
+        "running_time": 3.6866743564605713,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_8502_sidx_2893_eps_0.0039.vnnlib|100": {
+      "time": 2.763733386993408,
+      "result": {
+        "running_time": 2.763733386993408,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_3143_sidx_9413_eps_0.0039.vnnlib|100": {
+      "time": 22.012980699539185,
+      "result": {
+        "running_time": 22.012980699539185,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_656_sidx_2209_eps_0.0039.vnnlib|100": {
+      "time": 22.549635648727417,
+      "result": {
+        "running_time": 22.549635648727417,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_4322_sidx_9995_eps_0.0039.vnnlib|100": {
+      "time": 1.1421234607696533,
+      "result": {
+        "running_time": 1.1421234607696533,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_5804_sidx_1885_eps_0.0039.vnnlib|100": {
+      "time": 22.321576356887817,
+      "result": {
+        "running_time": 22.321576356887817,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_2630_sidx_1753_eps_0.0039.vnnlib|100": {
+      "time": 1.794600009918213,
+      "result": {
+        "running_time": 1.794600009918213,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_2461_sidx_2912_eps_0.0039.vnnlib|100": {
+      "time": 22.54722309112549,
+      "result": {
+        "running_time": 22.54722309112549,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_4486_sidx_8828_eps_0.0039.vnnlib|100": {
+      "time": 23.111854553222656,
+      "result": {
+        "running_time": 23.111854553222656,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_5810_sidx_7106_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_6343_sidx_1886_eps_0.0039.vnnlib|100": {
+      "time": 21.988940238952637,
+      "result": {
+        "running_time": 21.988940238952637,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_9640_sidx_7273_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_5522_sidx_5863_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_9460_sidx_4347_eps_0.0039.vnnlib|100": {
+      "time": 22.152881860733032,
+      "result": {
+        "running_time": 22.152881860733032,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_8865_sidx_700_eps_0.0039.vnnlib|100": {
+      "time": 22.596237182617188,
+      "result": {
+        "running_time": 22.596237182617188,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_8395_sidx_8915_eps_0.0039.vnnlib|100": {
+      "time": 22.602803230285645,
+      "result": {
+        "running_time": 22.602803230285645,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_9883_sidx_7162_eps_0.0039.vnnlib|100": {
+      "time": 23.32476043701172,
+      "result": {
+        "running_time": 23.32476043701172,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_3573_sidx_2903_eps_0.0039.vnnlib|100": {
+      "time": 22.190248727798462,
+      "result": {
+        "running_time": 22.190248727798462,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_6418_sidx_7923_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_2668_sidx_2652_eps_0.0039.vnnlib|100": {
+      "time": 22.331626653671265,
+      "result": {
+        "running_time": 22.331626653671265,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1216_sidx_6431_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_6583_sidx_8860_eps_0.0039.vnnlib|100": {
+      "time": 1.1437206268310547,
+      "result": {
+        "running_time": 1.1437206268310547,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_5546_sidx_4338_eps_0.0039.vnnlib|100": {
+      "time": 24.73742437362671,
+      "result": {
+        "running_time": 24.73742437362671,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_9845_sidx_200_eps_0.0039.vnnlib|100": {
+      "time": 1.621760368347168,
+      "result": {
+        "running_time": 1.621760368347168,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_8012_sidx_5910_eps_0.0039.vnnlib|100": {
+      "time": 22.148186206817627,
+      "result": {
+        "running_time": 22.148186206817627,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_7884_sidx_6926_eps_0.0039.vnnlib|100": {
+      "time": 22.09598445892334,
+      "result": {
+        "running_time": 22.09598445892334,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_8381_sidx_4474_eps_0.0039.vnnlib|100": {
+      "time": 22.838014364242554,
+      "result": {
+        "running_time": 22.838014364242554,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_483_sidx_7371_eps_0.0039.vnnlib|100": {
+      "time": 22.077534437179565,
+      "result": {
+        "running_time": 22.077534437179565,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_7640_sidx_9025_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_5230_sidx_242_eps_0.0039.vnnlib|100": {
+      "time": 22.572428703308105,
+      "result": {
+        "running_time": 22.572428703308105,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_9476_sidx_5602_eps_0.0039.vnnlib|100": {
+      "time": 29.576675415039062,
+      "result": {
+        "running_time": 29.576675415039062,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_7866_sidx_7980_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_7436_sidx_5742_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_2624_sidx_917_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1241_sidx_5679_eps_0.0039.vnnlib|100": {
+      "time": 1.1449179649353027,
+      "result": {
+        "running_time": 1.1449179649353027,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_3812_sidx_8477_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_9372_sidx_3515_eps_0.0039.vnnlib|100": {
+      "time": 22.385156393051147,
+      "result": {
+        "running_time": 22.385156393051147,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_1590_sidx_2858_eps_0.0039.vnnlib|100": {
+      "time": 21.972296714782715,
+      "result": {
+        "running_time": 21.972296714782715,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_6337_sidx_2381_eps_0.0039.vnnlib|100": {
+      "time": 22.347570419311523,
+      "result": {
+        "running_time": 22.347570419311523,
+        "result": "unsat",
+        "config_hash": -5373768788603613350
+      }
+    },
+    "onnx/CIFAR100_resnet_large.onnx|vnnlib/CIFAR100_resnet_large_prop_idx_6757_sidx_2400_eps_0.0039.vnnlib|100": {
+      "time": 1.3228650093078613,
+      "result": {
+        "running_time": 1.3228650093078613,
+        "result": "sat",
+        "config_hash": -5373768788603613350
+      }
+    }
+  },
+  "author_config": {}
+}

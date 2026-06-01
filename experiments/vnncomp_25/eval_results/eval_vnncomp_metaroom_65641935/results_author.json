@@ -1,0 +1,908 @@
+{
+  "instances": [
+    "./onnx/6cnn_tz_35_5_no_custom_OP.onnx|./vnnlib/spec_idx_176_eps_0.00001000.vnnlib|210.0",
+    "./onnx/4cnn_tz_65_10_no_custom_OP.onnx|./vnnlib/spec_idx_79_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_tz_65_10_no_custom_OP.onnx|./vnnlib/spec_idx_196_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_ry_30_5_no_custom_OP.onnx|./vnnlib/spec_idx_114_eps_0.00000436.vnnlib|210.0",
+    "./onnx/4cnn_ry_47_7_no_custom_OP.onnx|./vnnlib/spec_idx_23_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_ry_5_0_no_custom_OP.onnx|./vnnlib/spec_idx_130_eps_0.00000436.vnnlib|210.0",
+    "./onnx/4cnn_ry_65_10_no_custom_OP.onnx|./vnnlib/spec_idx_33_eps_0.00000436.vnnlib|210.0",
+    "./onnx/4cnn_tz_8_1_no_custom_OP.onnx|./vnnlib/spec_idx_88_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_ry_38_6_no_custom_OP.onnx|./vnnlib/spec_idx_118_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_ry_49_8_no_custom_OP.onnx|./vnnlib/spec_idx_124_eps_0.00000436.vnnlib|210.0",
+    "./onnx/4cnn_ry_34_5_no_custom_OP.onnx|./vnnlib/spec_idx_12_eps_0.00000436.vnnlib|210.0",
+    "./onnx/4cnn_tz_37_6_no_custom_OP.onnx|./vnnlib/spec_idx_61_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_tz_114_19_no_custom_OP.onnx|./vnnlib/spec_idx_160_eps_0.00001000.vnnlib|210.0",
+    "./onnx/4cnn_tz_31_5_no_custom_OP.onnx|./vnnlib/spec_idx_57_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_ry_93_15_no_custom_OP.onnx|./vnnlib/spec_idx_148_eps_0.00000436.vnnlib|210.0",
+    "./onnx/4cnn_ry_56_9_no_custom_OP.onnx|./vnnlib/spec_idx_27_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_tz_91_15_no_custom_OP.onnx|./vnnlib/spec_idx_207_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_ry_48_8_no_custom_OP.onnx|./vnnlib/spec_idx_123_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_tz_62_10_no_custom_OP.onnx|./vnnlib/spec_idx_193_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_tz_75_12_no_custom_OP.onnx|./vnnlib/spec_idx_203_eps_0.00001000.vnnlib|210.0",
+    "./onnx/4cnn_ry_6_1_no_custom_OP.onnx|./vnnlib/spec_idx_35_eps_0.00000436.vnnlib|210.0",
+    "./onnx/4cnn_tz_70_11_no_custom_OP.onnx|./vnnlib/spec_idx_82_eps_0.00001000.vnnlib|210.0",
+    "./onnx/4cnn_ry_117_19_no_custom_OP.onnx|./vnnlib/spec_idx_3_eps_0.00000436.vnnlib|210.0",
+    "./onnx/4cnn_tz_117_19_no_custom_OP.onnx|./vnnlib/spec_idx_49_eps_0.00001000.vnnlib|210.0",
+    "./onnx/4cnn_ry_68_11_no_custom_OP.onnx|./vnnlib/spec_idx_34_eps_0.00000436.vnnlib|210.0",
+    "./onnx/4cnn_tz_33_5_no_custom_OP.onnx|./vnnlib/spec_idx_58_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_ry_57_9_no_custom_OP.onnx|./vnnlib/spec_idx_129_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_ry_1_0_no_custom_OP.onnx|./vnnlib/spec_idx_108_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_tz_52_8_no_custom_OP.onnx|./vnnlib/spec_idx_187_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_ry_64_10_no_custom_OP.onnx|./vnnlib/spec_idx_132_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_tz_49_8_no_custom_OP.onnx|./vnnlib/spec_idx_185_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_ry_66_11_no_custom_OP.onnx|./vnnlib/spec_idx_134_eps_0.00000436.vnnlib|210.0",
+    "./onnx/4cnn_ry_20_3_no_custom_OP.onnx|./vnnlib/spec_idx_7_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_tz_103_17_no_custom_OP.onnx|./vnnlib/spec_idx_154_eps_0.00001000.vnnlib|210.0",
+    "./onnx/4cnn_ry_44_7_no_custom_OP.onnx|./vnnlib/spec_idx_21_eps_0.00000436.vnnlib|210.0",
+    "./onnx/4cnn_ry_99_16_no_custom_OP.onnx|./vnnlib/spec_idx_43_eps_0.00000436.vnnlib|210.0",
+    "./onnx/4cnn_tz_19_3_no_custom_OP.onnx|./vnnlib/spec_idx_51_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_tz_66_11_no_custom_OP.onnx|./vnnlib/spec_idx_197_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_tz_0_0_no_custom_OP.onnx|./vnnlib/spec_idx_152_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_tz_118_19_no_custom_OP.onnx|./vnnlib/spec_idx_162_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_tz_67_11_no_custom_OP.onnx|./vnnlib/spec_idx_198_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_tz_21_3_no_custom_OP.onnx|./vnnlib/spec_idx_170_eps_0.00001000.vnnlib|210.0",
+    "./onnx/4cnn_tz_1_0_no_custom_OP.onnx|./vnnlib/spec_idx_52_eps_0.00001000.vnnlib|210.0",
+    "./onnx/4cnn_ry_48_8_no_custom_OP.onnx|./vnnlib/spec_idx_24_eps_0.00000436.vnnlib|210.0",
+    "./onnx/4cnn_ry_61_10_no_custom_OP.onnx|./vnnlib/spec_idx_31_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_ry_81_13_no_custom_OP.onnx|./vnnlib/spec_idx_144_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_tz_38_6_no_custom_OP.onnx|./vnnlib/spec_idx_179_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_ry_53_8_no_custom_OP.onnx|./vnnlib/spec_idx_127_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_tz_94_15_no_custom_OP.onnx|./vnnlib/spec_idx_209_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_ry_68_11_no_custom_OP.onnx|./vnnlib/spec_idx_136_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_ry_54_9_no_custom_OP.onnx|./vnnlib/spec_idx_128_eps_0.00000436.vnnlib|210.0",
+    "./onnx/4cnn_ry_30_5_no_custom_OP.onnx|./vnnlib/spec_idx_9_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_ry_18_3_no_custom_OP.onnx|./vnnlib/spec_idx_107_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_tz_54_9_no_custom_OP.onnx|./vnnlib/spec_idx_189_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_tz_113_18_no_custom_OP.onnx|./vnnlib/spec_idx_159_eps_0.00001000.vnnlib|210.0",
+    "./onnx/4cnn_ry_79_13_no_custom_OP.onnx|./vnnlib/spec_idx_38_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_tz_22_3_no_custom_OP.onnx|./vnnlib/spec_idx_171_eps_0.00001000.vnnlib|210.0",
+    "./onnx/4cnn_ry_19_3_no_custom_OP.onnx|./vnnlib/spec_idx_5_eps_0.00000436.vnnlib|210.0",
+    "./onnx/4cnn_tz_94_15_no_custom_OP.onnx|./vnnlib/spec_idx_90_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_tz_10_1_no_custom_OP.onnx|./vnnlib/spec_idx_158_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_ry_35_5_no_custom_OP.onnx|./vnnlib/spec_idx_115_eps_0.00000436.vnnlib|210.0",
+    "./onnx/4cnn_ry_58_9_no_custom_OP.onnx|./vnnlib/spec_idx_29_eps_0.00000436.vnnlib|210.0",
+    "./onnx/4cnn_tz_103_17_no_custom_OP.onnx|./vnnlib/spec_idx_47_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_tz_78_13_no_custom_OP.onnx|./vnnlib/spec_idx_204_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_tz_6_1_no_custom_OP.onnx|./vnnlib/spec_idx_200_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_tz_3_0_no_custom_OP.onnx|./vnnlib/spec_idx_181_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_ry_4_0_no_custom_OP.onnx|./vnnlib/spec_idx_125_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_ry_95_15_no_custom_OP.onnx|./vnnlib/spec_idx_150_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_tz_37_6_no_custom_OP.onnx|./vnnlib/spec_idx_178_eps_0.00001000.vnnlib|210.0",
+    "./onnx/4cnn_ry_71_11_no_custom_OP.onnx|./vnnlib/spec_idx_37_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_ry_114_19_no_custom_OP.onnx|./vnnlib/spec_idx_100_eps_0.00000436.vnnlib|210.0",
+    "./onnx/4cnn_ry_70_11_no_custom_OP.onnx|./vnnlib/spec_idx_36_eps_0.00000436.vnnlib|210.0",
+    "./onnx/4cnn_tz_20_3_no_custom_OP.onnx|./vnnlib/spec_idx_53_eps_0.00001000.vnnlib|210.0",
+    "./onnx/4cnn_ry_52_8_no_custom_OP.onnx|./vnnlib/spec_idx_25_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_tz_4_0_no_custom_OP.onnx|./vnnlib/spec_idx_186_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_ry_91_15_no_custom_OP.onnx|./vnnlib/spec_idx_146_eps_0.00000436.vnnlib|210.0",
+    "./onnx/4cnn_tz_4_0_no_custom_OP.onnx|./vnnlib/spec_idx_71_eps_0.00001000.vnnlib|210.0",
+    "./onnx/4cnn_tz_47_7_no_custom_OP.onnx|./vnnlib/spec_idx_69_eps_0.00001000.vnnlib|210.0",
+    "./onnx/4cnn_ry_57_9_no_custom_OP.onnx|./vnnlib/spec_idx_28_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_ry_67_11_no_custom_OP.onnx|./vnnlib/spec_idx_135_eps_0.00000436.vnnlib|210.0",
+    "./onnx/4cnn_tz_34_5_no_custom_OP.onnx|./vnnlib/spec_idx_59_eps_0.00001000.vnnlib|210.0",
+    "./onnx/4cnn_tz_41_6_no_custom_OP.onnx|./vnnlib/spec_idx_66_eps_0.00001000.vnnlib|210.0",
+    "./onnx/4cnn_tz_99_16_no_custom_OP.onnx|./vnnlib/spec_idx_91_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_ry_12_2_no_custom_OP.onnx|./vnnlib/spec_idx_105_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_tz_93_15_no_custom_OP.onnx|./vnnlib/spec_idx_208_eps_0.00001000.vnnlib|210.0",
+    "./onnx/4cnn_tz_44_7_no_custom_OP.onnx|./vnnlib/spec_idx_68_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_tz_79_13_no_custom_OP.onnx|./vnnlib/spec_idx_205_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_ry_6_1_no_custom_OP.onnx|./vnnlib/spec_idx_137_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_ry_52_8_no_custom_OP.onnx|./vnnlib/spec_idx_126_eps_0.00000436.vnnlib|210.0",
+    "./onnx/4cnn_tz_82_13_no_custom_OP.onnx|./vnnlib/spec_idx_87_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_ry_28_4_no_custom_OP.onnx|./vnnlib/spec_idx_113_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_tz_28_4_no_custom_OP.onnx|./vnnlib/spec_idx_173_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_tz_104_17_no_custom_OP.onnx|./vnnlib/spec_idx_155_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_tz_18_3_no_custom_OP.onnx|./vnnlib/spec_idx_166_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_ry_36_6_no_custom_OP.onnx|./vnnlib/spec_idx_116_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_ry_117_19_no_custom_OP.onnx|./vnnlib/spec_idx_101_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_ry_92_15_no_custom_OP.onnx|./vnnlib/spec_idx_147_eps_0.00000436.vnnlib|210.0",
+    "./onnx/6cnn_ry_39_6_no_custom_OP.onnx|./vnnlib/spec_idx_119_eps_0.00000436.vnnlib|210.0",
+    "./onnx/4cnn_tz_39_6_no_custom_OP.onnx|./vnnlib/spec_idx_63_eps_0.00001000.vnnlib|210.0",
+    "./onnx/6cnn_tz_23_3_no_custom_OP.onnx|./vnnlib/spec_idx_172_eps_0.00001000.vnnlib|210.0"
+  ],
+  "std_config": {},
+  "hpo_config": {},
+  "author_config": {
+    "./onnx/6cnn_tz_35_5_no_custom_OP.onnx|./vnnlib/spec_idx_176_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.5061860084533691,
+      "result": {
+        "running_time": 1.5061860084533691,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_tz_65_10_no_custom_OP.onnx|./vnnlib/spec_idx_79_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.0389392375946045,
+      "result": {
+        "running_time": 1.0389392375946045,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_65_10_no_custom_OP.onnx|./vnnlib/spec_idx_196_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.3936612606048584,
+      "result": {
+        "running_time": 1.3936612606048584,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_30_5_no_custom_OP.onnx|./vnnlib/spec_idx_114_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.7029757499694824,
+      "result": {
+        "running_time": 1.7029757499694824,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_ry_47_7_no_custom_OP.onnx|./vnnlib/spec_idx_23_eps_0.00000436.vnnlib|210.0": {
+      "time": 0.9642612934112549,
+      "result": {
+        "running_time": 0.9642612934112549,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_5_0_no_custom_OP.onnx|./vnnlib/spec_idx_130_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.1378183364868164,
+      "result": {
+        "running_time": 1.1378183364868164,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_ry_65_10_no_custom_OP.onnx|./vnnlib/spec_idx_33_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.0167536735534668,
+      "result": {
+        "running_time": 1.0167536735534668,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_tz_8_1_no_custom_OP.onnx|./vnnlib/spec_idx_88_eps_0.00001000.vnnlib|210.0": {
+      "time": 0.9951632022857666,
+      "result": {
+        "running_time": 0.9951632022857666,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_38_6_no_custom_OP.onnx|./vnnlib/spec_idx_118_eps_0.00000436.vnnlib|210.0": {
+      "time": 2.23382568359375,
+      "result": {
+        "running_time": 2.23382568359375,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_49_8_no_custom_OP.onnx|./vnnlib/spec_idx_124_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.816406488418579,
+      "result": {
+        "running_time": 1.816406488418579,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_ry_34_5_no_custom_OP.onnx|./vnnlib/spec_idx_12_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.8708069324493408,
+      "result": {
+        "running_time": 1.8708069324493408,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_tz_37_6_no_custom_OP.onnx|./vnnlib/spec_idx_61_eps_0.00001000.vnnlib|210.0": {
+      "time": 2.0171687602996826,
+      "result": {
+        "running_time": 2.0171687602996826,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_114_19_no_custom_OP.onnx|./vnnlib/spec_idx_160_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.2208948135375977,
+      "result": {
+        "running_time": 1.2208948135375977,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_tz_31_5_no_custom_OP.onnx|./vnnlib/spec_idx_57_eps_0.00001000.vnnlib|210.0": {
+      "time": 0.9528450965881348,
+      "result": {
+        "running_time": 0.9528450965881348,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_93_15_no_custom_OP.onnx|./vnnlib/spec_idx_148_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.5361015796661377,
+      "result": {
+        "running_time": 1.5361015796661377,
+        "result": "sat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_ry_56_9_no_custom_OP.onnx|./vnnlib/spec_idx_27_eps_0.00000436.vnnlib|210.0": {
+      "time": 0.9994163513183594,
+      "result": {
+        "running_time": 0.9994163513183594,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_91_15_no_custom_OP.onnx|./vnnlib/spec_idx_207_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.303706169128418,
+      "result": {
+        "running_time": 1.303706169128418,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_48_8_no_custom_OP.onnx|./vnnlib/spec_idx_123_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.2389473915100098,
+      "result": {
+        "running_time": 1.2389473915100098,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_62_10_no_custom_OP.onnx|./vnnlib/spec_idx_193_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.1498498916625977,
+      "result": {
+        "running_time": 1.1498498916625977,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_75_12_no_custom_OP.onnx|./vnnlib/spec_idx_203_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.3809826374053955,
+      "result": {
+        "running_time": 1.3809826374053955,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_ry_6_1_no_custom_OP.onnx|./vnnlib/spec_idx_35_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.0202829837799072,
+      "result": {
+        "running_time": 1.0202829837799072,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_tz_70_11_no_custom_OP.onnx|./vnnlib/spec_idx_82_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.0522229671478271,
+      "result": {
+        "running_time": 1.0522229671478271,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_ry_117_19_no_custom_OP.onnx|./vnnlib/spec_idx_3_eps_0.00000436.vnnlib|210.0": {
+      "time": 3.1204679012298584,
+      "result": {
+        "running_time": 3.1204679012298584,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_tz_117_19_no_custom_OP.onnx|./vnnlib/spec_idx_49_eps_0.00001000.vnnlib|210.0": {
+      "time": 0.9918966293334961,
+      "result": {
+        "running_time": 0.9918966293334961,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_ry_68_11_no_custom_OP.onnx|./vnnlib/spec_idx_34_eps_0.00000436.vnnlib|210.0": {
+      "time": 0.9604649543762207,
+      "result": {
+        "running_time": 0.9604649543762207,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_tz_33_5_no_custom_OP.onnx|./vnnlib/spec_idx_58_eps_0.00001000.vnnlib|210.0": {
+      "time": 0.978193998336792,
+      "result": {
+        "running_time": 0.978193998336792,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_57_9_no_custom_OP.onnx|./vnnlib/spec_idx_129_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.765392780303955,
+      "result": {
+        "running_time": 1.765392780303955,
+        "result": "sat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_1_0_no_custom_OP.onnx|./vnnlib/spec_idx_108_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.2224371433258057,
+      "result": {
+        "running_time": 1.2224371433258057,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_52_8_no_custom_OP.onnx|./vnnlib/spec_idx_187_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.2349669933319092,
+      "result": {
+        "running_time": 1.2349669933319092,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_64_10_no_custom_OP.onnx|./vnnlib/spec_idx_132_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.401848554611206,
+      "result": {
+        "running_time": 1.401848554611206,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_49_8_no_custom_OP.onnx|./vnnlib/spec_idx_185_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.1207544803619385,
+      "result": {
+        "running_time": 1.1207544803619385,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_66_11_no_custom_OP.onnx|./vnnlib/spec_idx_134_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.392057180404663,
+      "result": {
+        "running_time": 1.392057180404663,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_ry_20_3_no_custom_OP.onnx|./vnnlib/spec_idx_7_eps_0.00000436.vnnlib|210.0": {
+      "time": 0.9761111736297607,
+      "result": {
+        "running_time": 0.9761111736297607,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_103_17_no_custom_OP.onnx|./vnnlib/spec_idx_154_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.607086181640625,
+      "result": {
+        "running_time": 1.607086181640625,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_ry_44_7_no_custom_OP.onnx|./vnnlib/spec_idx_21_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.0043175220489502,
+      "result": {
+        "running_time": 1.0043175220489502,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_ry_99_16_no_custom_OP.onnx|./vnnlib/spec_idx_43_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.163750171661377,
+      "result": {
+        "running_time": 1.163750171661377,
+        "result": "sat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_tz_19_3_no_custom_OP.onnx|./vnnlib/spec_idx_51_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.554795265197754,
+      "result": {
+        "running_time": 1.554795265197754,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_66_11_no_custom_OP.onnx|./vnnlib/spec_idx_197_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.7480394840240479,
+      "result": {
+        "running_time": 1.7480394840240479,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_0_0_no_custom_OP.onnx|./vnnlib/spec_idx_152_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.461216688156128,
+      "result": {
+        "running_time": 1.461216688156128,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_118_19_no_custom_OP.onnx|./vnnlib/spec_idx_162_eps_0.00001000.vnnlib|210.0": {
+      "time": 2.447239875793457,
+      "result": {
+        "running_time": 2.447239875793457,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_67_11_no_custom_OP.onnx|./vnnlib/spec_idx_198_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.5552959442138672,
+      "result": {
+        "running_time": 1.5552959442138672,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_21_3_no_custom_OP.onnx|./vnnlib/spec_idx_170_eps_0.00001000.vnnlib|210.0": {
+      "time": 2.1839475631713867,
+      "result": {
+        "running_time": 2.1839475631713867,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_tz_1_0_no_custom_OP.onnx|./vnnlib/spec_idx_52_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.8346872329711914,
+      "result": {
+        "running_time": 1.8346872329711914,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_ry_48_8_no_custom_OP.onnx|./vnnlib/spec_idx_24_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.5127842426300049,
+      "result": {
+        "running_time": 1.5127842426300049,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_ry_61_10_no_custom_OP.onnx|./vnnlib/spec_idx_31_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.0303313732147217,
+      "result": {
+        "running_time": 1.0303313732147217,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_81_13_no_custom_OP.onnx|./vnnlib/spec_idx_144_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.4716143608093262,
+      "result": {
+        "running_time": 1.4716143608093262,
+        "result": "sat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_38_6_no_custom_OP.onnx|./vnnlib/spec_idx_179_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.5406925678253174,
+      "result": {
+        "running_time": 1.5406925678253174,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_53_8_no_custom_OP.onnx|./vnnlib/spec_idx_127_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.5753273963928223,
+      "result": {
+        "running_time": 1.5753273963928223,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_94_15_no_custom_OP.onnx|./vnnlib/spec_idx_209_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.2034695148468018,
+      "result": {
+        "running_time": 1.2034695148468018,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_68_11_no_custom_OP.onnx|./vnnlib/spec_idx_136_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.3270936012268066,
+      "result": {
+        "running_time": 1.3270936012268066,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_54_9_no_custom_OP.onnx|./vnnlib/spec_idx_128_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.521592140197754,
+      "result": {
+        "running_time": 1.521592140197754,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_ry_30_5_no_custom_OP.onnx|./vnnlib/spec_idx_9_eps_0.00000436.vnnlib|210.0": {
+      "time": 0.9926278591156006,
+      "result": {
+        "running_time": 0.9926278591156006,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_18_3_no_custom_OP.onnx|./vnnlib/spec_idx_107_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.459439754486084,
+      "result": {
+        "running_time": 1.459439754486084,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_54_9_no_custom_OP.onnx|./vnnlib/spec_idx_189_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.5564167499542236,
+      "result": {
+        "running_time": 1.5564167499542236,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_113_18_no_custom_OP.onnx|./vnnlib/spec_idx_159_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.8798394203186035,
+      "result": {
+        "running_time": 1.8798394203186035,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_ry_79_13_no_custom_OP.onnx|./vnnlib/spec_idx_38_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.1128628253936768,
+      "result": {
+        "running_time": 1.1128628253936768,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_22_3_no_custom_OP.onnx|./vnnlib/spec_idx_171_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.2043125629425049,
+      "result": {
+        "running_time": 1.2043125629425049,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_ry_19_3_no_custom_OP.onnx|./vnnlib/spec_idx_5_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.368492603302002,
+      "result": {
+        "running_time": 1.368492603302002,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_tz_94_15_no_custom_OP.onnx|./vnnlib/spec_idx_90_eps_0.00001000.vnnlib|210.0": {
+      "time": 0.9793045520782471,
+      "result": {
+        "running_time": 0.9793045520782471,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_10_1_no_custom_OP.onnx|./vnnlib/spec_idx_158_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.2697422504425049,
+      "result": {
+        "running_time": 1.2697422504425049,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_35_5_no_custom_OP.onnx|./vnnlib/spec_idx_115_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.2098512649536133,
+      "result": {
+        "running_time": 1.2098512649536133,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_ry_58_9_no_custom_OP.onnx|./vnnlib/spec_idx_29_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.656975507736206,
+      "result": {
+        "running_time": 1.656975507736206,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_tz_103_17_no_custom_OP.onnx|./vnnlib/spec_idx_47_eps_0.00001000.vnnlib|210.0": {
+      "time": 0.9924602508544922,
+      "result": {
+        "running_time": 0.9924602508544922,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_78_13_no_custom_OP.onnx|./vnnlib/spec_idx_204_eps_0.00001000.vnnlib|210.0": {
+      "time": 2.8029890060424805,
+      "result": {
+        "running_time": 2.8029890060424805,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_6_1_no_custom_OP.onnx|./vnnlib/spec_idx_200_eps_0.00001000.vnnlib|210.0": {
+      "time": 3.2940480709075928,
+      "result": {
+        "running_time": 3.2940480709075928,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_3_0_no_custom_OP.onnx|./vnnlib/spec_idx_181_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.7031753063201904,
+      "result": {
+        "running_time": 1.7031753063201904,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_4_0_no_custom_OP.onnx|./vnnlib/spec_idx_125_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.606006383895874,
+      "result": {
+        "running_time": 1.606006383895874,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_95_15_no_custom_OP.onnx|./vnnlib/spec_idx_150_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.5312511920928955,
+      "result": {
+        "running_time": 1.5312511920928955,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_37_6_no_custom_OP.onnx|./vnnlib/spec_idx_178_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.135326862335205,
+      "result": {
+        "running_time": 1.135326862335205,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_ry_71_11_no_custom_OP.onnx|./vnnlib/spec_idx_37_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.6435043811798096,
+      "result": {
+        "running_time": 1.6435043811798096,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_114_19_no_custom_OP.onnx|./vnnlib/spec_idx_100_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.5975847244262695,
+      "result": {
+        "running_time": 1.5975847244262695,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_ry_70_11_no_custom_OP.onnx|./vnnlib/spec_idx_36_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.127316951751709,
+      "result": {
+        "running_time": 1.127316951751709,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_tz_20_3_no_custom_OP.onnx|./vnnlib/spec_idx_53_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.014061689376831,
+      "result": {
+        "running_time": 1.014061689376831,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_ry_52_8_no_custom_OP.onnx|./vnnlib/spec_idx_25_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.1063880920410156,
+      "result": {
+        "running_time": 1.1063880920410156,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_4_0_no_custom_OP.onnx|./vnnlib/spec_idx_186_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.4196593761444092,
+      "result": {
+        "running_time": 1.4196593761444092,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_91_15_no_custom_OP.onnx|./vnnlib/spec_idx_146_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.3494746685028076,
+      "result": {
+        "running_time": 1.3494746685028076,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_tz_4_0_no_custom_OP.onnx|./vnnlib/spec_idx_71_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.0153615474700928,
+      "result": {
+        "running_time": 1.0153615474700928,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_tz_47_7_no_custom_OP.onnx|./vnnlib/spec_idx_69_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.2290418148040771,
+      "result": {
+        "running_time": 1.2290418148040771,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_ry_57_9_no_custom_OP.onnx|./vnnlib/spec_idx_28_eps_0.00000436.vnnlib|210.0": {
+      "time": 3.8491158485412598,
+      "result": {
+        "running_time": 3.8491158485412598,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_67_11_no_custom_OP.onnx|./vnnlib/spec_idx_135_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.529141902923584,
+      "result": {
+        "running_time": 1.529141902923584,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_tz_34_5_no_custom_OP.onnx|./vnnlib/spec_idx_59_eps_0.00001000.vnnlib|210.0": {
+      "time": 0.9682068824768066,
+      "result": {
+        "running_time": 0.9682068824768066,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_tz_41_6_no_custom_OP.onnx|./vnnlib/spec_idx_66_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.0363543033599854,
+      "result": {
+        "running_time": 1.0363543033599854,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_tz_99_16_no_custom_OP.onnx|./vnnlib/spec_idx_91_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.0525715351104736,
+      "result": {
+        "running_time": 1.0525715351104736,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_12_2_no_custom_OP.onnx|./vnnlib/spec_idx_105_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.5045158863067627,
+      "result": {
+        "running_time": 1.5045158863067627,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_93_15_no_custom_OP.onnx|./vnnlib/spec_idx_208_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.2984583377838135,
+      "result": {
+        "running_time": 1.2984583377838135,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_tz_44_7_no_custom_OP.onnx|./vnnlib/spec_idx_68_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.1348791122436523,
+      "result": {
+        "running_time": 1.1348791122436523,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_79_13_no_custom_OP.onnx|./vnnlib/spec_idx_205_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.4211671352386475,
+      "result": {
+        "running_time": 1.4211671352386475,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_6_1_no_custom_OP.onnx|./vnnlib/spec_idx_137_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.4284851551055908,
+      "result": {
+        "running_time": 1.4284851551055908,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_52_8_no_custom_OP.onnx|./vnnlib/spec_idx_126_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.3683185577392578,
+      "result": {
+        "running_time": 1.3683185577392578,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_tz_82_13_no_custom_OP.onnx|./vnnlib/spec_idx_87_eps_0.00001000.vnnlib|210.0": {
+      "time": 0.9950456619262695,
+      "result": {
+        "running_time": 0.9950456619262695,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_28_4_no_custom_OP.onnx|./vnnlib/spec_idx_113_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.8088624477386475,
+      "result": {
+        "running_time": 1.8088624477386475,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_28_4_no_custom_OP.onnx|./vnnlib/spec_idx_173_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.2367308139801025,
+      "result": {
+        "running_time": 1.2367308139801025,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_104_17_no_custom_OP.onnx|./vnnlib/spec_idx_155_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.0893571376800537,
+      "result": {
+        "running_time": 1.0893571376800537,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_18_3_no_custom_OP.onnx|./vnnlib/spec_idx_166_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.2609493732452393,
+      "result": {
+        "running_time": 1.2609493732452393,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_36_6_no_custom_OP.onnx|./vnnlib/spec_idx_116_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.4432423114776611,
+      "result": {
+        "running_time": 1.4432423114776611,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_117_19_no_custom_OP.onnx|./vnnlib/spec_idx_101_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.4735631942749023,
+      "result": {
+        "running_time": 1.4735631942749023,
+        "result": "sat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_92_15_no_custom_OP.onnx|./vnnlib/spec_idx_147_eps_0.00000436.vnnlib|210.0": {
+      "time": 1.2428326606750488,
+      "result": {
+        "running_time": 1.2428326606750488,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_ry_39_6_no_custom_OP.onnx|./vnnlib/spec_idx_119_eps_0.00000436.vnnlib|210.0": {
+      "time": 2100.0,
+      "result": {
+        "running_time": 2100.0,
+        "result": "timeout",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/4cnn_tz_39_6_no_custom_OP.onnx|./vnnlib/spec_idx_63_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.0095946788787842,
+      "result": {
+        "running_time": 1.0095946788787842,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    },
+    "./onnx/6cnn_tz_23_3_no_custom_OP.onnx|./vnnlib/spec_idx_172_eps_0.00001000.vnnlib|210.0": {
+      "time": 1.3155992031097412,
+      "result": {
+        "running_time": 1.3155992031097412,
+        "result": "unsat",
+        "config_hash": -6473657004397156330
+      }
+    }
+  }
+}

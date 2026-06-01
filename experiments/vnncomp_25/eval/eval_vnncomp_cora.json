@@ -1,0 +1,13 @@
+{
+    "experiment_name": "eval_vnncomp_cora",
+    "benchmark_dir": "/hpcwork/ck934405/vnncomp2025_benchmarks/benchmarks/cora_2024",
+    "train_instances": "instances.csv",
+    "test_instances": "instances.csv",
+    "hpo_config_path": "experiments/vnncomp_25/results/vnncomp_cora_65887023/vnncomp_hpo_conf.json",
+    "author_config_path": "./abCROWN/complete_verifier/exp_configs/vnncomp25/cora.yaml",
+    "results_path": "experiments/vnncomp_25/eval_results",
+    "no_cores": 28,
+    "no_eval_instances": null,
+    "tune_on_test": true,
+    "seed": 42
+}

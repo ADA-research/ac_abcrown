@@ -1,0 +1,17 @@
+{
+    "experiment_name": "eval_vnncomp_tllverifybench",
+    "benchmark_dir": "/hpcwork/ck934405/vnncomp2025_benchmarks/benchmarks/tllverifybench_2023",
+    "train_instances": "instances.csv",
+    "test_instances": "instances.csv",
+    "hpo_config_path": "experiments/vnncomp_25/results/vnncomp_tllverifybench_65892919/vnncomp_hpo_conf.json",
+    "author_config_path": "./abCROWN/complete_verifier/exp_configs/vnncomp23/tllVerifyBench.yaml",
+    "results_path": "experiments/vnncomp_25/eval_results",
+    "no_cores": 28,
+    "no_eval_instances": null,
+    "tune_on_test": true,
+    "seed": 42,
+    "fixed_config_keys": {
+        "model:onnx_optimization_flags": "merge_linear",
+        "model:cache_onnx_conversion": true
+    }
+}

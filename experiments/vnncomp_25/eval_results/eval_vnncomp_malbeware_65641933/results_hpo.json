@@ -1,0 +1,1358 @@
+{
+  "instances": [
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Obfuscator.AD_label-17_eps-1_idx-89.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-VB.AT_label-22_eps-3_idx-112.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Allaple.A_label-2_eps-3_idx-11.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Skintrim.N_label-19_eps-3_idx-96.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Lolyda.AA1_label-12_eps-3_idx-64.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Agent.FYI_label-1_eps-2_idx-8.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Alueron.gen!J_label-4_eps-3_idx-21.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Rbotigen_label-18_eps-2_idx-92.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Yuner.A_label-24_eps-3_idx-120.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Swizzor.gen!E_label-20_eps-3_idx-102.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Lolyda.AA1_label-12_eps-3_idx-60.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Skintrim.N_label-19_eps-1_idx-96.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Fakerean_label-10_eps-3_idx-54.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Allaple.L_label-3_eps-2_idx-16.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Adialer.C_label-0_eps-1_idx-4.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Wintrim.BX_label-23_eps-3_idx-119.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Rbotigen_label-18_eps-2_idx-94.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Obfuscator.AD_label-17_eps-2_idx-87.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Lolyda.AA3_label-14_eps-1_idx-71.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Malex.gen!J_label-16_eps-1_idx-84.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Dontovo.A_label-9_eps-1_idx-48.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Swizzor.gen!E_label-20_eps-3_idx-100.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Wintrim.BX_label-23_eps-2_idx-117.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Autorun.K_label-5_eps-1_idx-25.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Lolyda.AA3_label-14_eps-3_idx-71.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Agent.FYI_label-1_eps-3_idx-8.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Allaple.A_label-2_eps-3_idx-12.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Lolyda.AA2_label-13_eps-2_idx-68.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Lolyda.AA2_label-13_eps-1_idx-66.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Autorun.K_label-5_eps-2_idx-29.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Lolyda.AT_label-15_eps-1_idx-79.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-VB.AT_label-22_eps-2_idx-112.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-C2LOP.P_label-6_eps-2_idx-30.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Instantaccess_label-11_eps-2_idx-57.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Dialplatform.B_label-8_eps-1_idx-40.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Malex.gen!J_label-16_eps-3_idx-82.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Autorun.K_label-5_eps-1_idx-27.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Allaple.L_label-3_eps-3_idx-16.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Allaple.L_label-3_eps-1_idx-18.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Swizzor.gen!E_label-20_eps-2_idx-104.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-VB.AT_label-22_eps-3_idx-111.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Rbotigen_label-18_eps-2_idx-93.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Lolyda.AT_label-15_eps-2_idx-76.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-C2LOP.P_label-6_eps-2_idx-31.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Allaple.L_label-3_eps-2_idx-18.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Autorun.K_label-5_eps-1_idx-28.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Allaple.A_label-2_eps-2_idx-13.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Alueron.gen!J_label-4_eps-1_idx-23.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Dialplatform.B_label-8_eps-2_idx-43.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Instantaccess_label-11_eps-2_idx-55.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Obfuscator.AD_label-17_eps-1_idx-89.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-VB.AT_label-22_eps-3_idx-112.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Allaple.A_label-2_eps-3_idx-11.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Skintrim.N_label-19_eps-3_idx-96.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Lolyda.AA1_label-12_eps-3_idx-64.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Agent.FYI_label-1_eps-2_idx-8.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Alueron.gen!J_label-4_eps-3_idx-21.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Rbotigen_label-18_eps-2_idx-92.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Yuner.A_label-24_eps-3_idx-120.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Swizzor.gen!E_label-20_eps-3_idx-102.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Lolyda.AA1_label-12_eps-3_idx-60.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Skintrim.N_label-19_eps-1_idx-96.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Fakerean_label-10_eps-3_idx-54.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Allaple.L_label-3_eps-2_idx-16.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Adialer.C_label-0_eps-1_idx-4.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Wintrim.BX_label-23_eps-3_idx-119.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Rbotigen_label-18_eps-2_idx-94.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Obfuscator.AD_label-17_eps-2_idx-87.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Lolyda.AA3_label-14_eps-1_idx-71.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Malex.gen!J_label-16_eps-1_idx-84.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Dontovo.A_label-9_eps-1_idx-48.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Swizzor.gen!E_label-20_eps-3_idx-100.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Wintrim.BX_label-23_eps-2_idx-117.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Autorun.K_label-5_eps-1_idx-25.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Lolyda.AA3_label-14_eps-3_idx-71.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Agent.FYI_label-1_eps-3_idx-8.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Allaple.A_label-2_eps-3_idx-12.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Lolyda.AA2_label-13_eps-2_idx-68.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Lolyda.AA2_label-13_eps-1_idx-66.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Autorun.K_label-5_eps-2_idx-29.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Lolyda.AT_label-15_eps-1_idx-79.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-VB.AT_label-22_eps-2_idx-112.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-C2LOP.P_label-6_eps-2_idx-30.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Instantaccess_label-11_eps-2_idx-57.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Dialplatform.B_label-8_eps-1_idx-40.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Malex.gen!J_label-16_eps-3_idx-82.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Autorun.K_label-5_eps-1_idx-27.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Allaple.L_label-3_eps-3_idx-16.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Allaple.L_label-3_eps-1_idx-18.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Swizzor.gen!E_label-20_eps-2_idx-104.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-VB.AT_label-22_eps-3_idx-111.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Rbotigen_label-18_eps-2_idx-93.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Lolyda.AT_label-15_eps-2_idx-76.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-C2LOP.P_label-6_eps-2_idx-31.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Allaple.L_label-3_eps-2_idx-18.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Autorun.K_label-5_eps-1_idx-28.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Allaple.A_label-2_eps-2_idx-13.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Alueron.gen!J_label-4_eps-1_idx-23.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Dialplatform.B_label-8_eps-2_idx-43.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Instantaccess_label-11_eps-2_idx-55.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Obfuscator.AD_label-17_eps-1_idx-89.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-VB.AT_label-22_eps-3_idx-112.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Allaple.A_label-2_eps-3_idx-11.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Skintrim.N_label-19_eps-3_idx-96.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Lolyda.AA1_label-12_eps-3_idx-64.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Agent.FYI_label-1_eps-2_idx-8.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Alueron.gen!J_label-4_eps-3_idx-21.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Rbotigen_label-18_eps-2_idx-92.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Yuner.A_label-24_eps-3_idx-120.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Swizzor.gen!E_label-20_eps-3_idx-102.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Lolyda.AA1_label-12_eps-3_idx-60.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Skintrim.N_label-19_eps-1_idx-96.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Fakerean_label-10_eps-3_idx-54.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Allaple.L_label-3_eps-2_idx-16.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Adialer.C_label-0_eps-1_idx-4.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Wintrim.BX_label-23_eps-3_idx-119.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Rbotigen_label-18_eps-2_idx-94.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Obfuscator.AD_label-17_eps-2_idx-87.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Lolyda.AA3_label-14_eps-1_idx-71.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Malex.gen!J_label-16_eps-1_idx-84.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Dontovo.A_label-9_eps-1_idx-48.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Swizzor.gen!E_label-20_eps-3_idx-100.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Wintrim.BX_label-23_eps-2_idx-117.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Autorun.K_label-5_eps-1_idx-25.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Lolyda.AA3_label-14_eps-3_idx-71.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Agent.FYI_label-1_eps-3_idx-8.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Allaple.A_label-2_eps-3_idx-12.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Lolyda.AA2_label-13_eps-2_idx-68.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Lolyda.AA2_label-13_eps-1_idx-66.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Autorun.K_label-5_eps-2_idx-29.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Lolyda.AT_label-15_eps-1_idx-79.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-VB.AT_label-22_eps-2_idx-112.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-C2LOP.P_label-6_eps-2_idx-30.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Instantaccess_label-11_eps-2_idx-57.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Dialplatform.B_label-8_eps-1_idx-40.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Malex.gen!J_label-16_eps-3_idx-82.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Autorun.K_label-5_eps-1_idx-27.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Allaple.L_label-3_eps-3_idx-16.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Allaple.L_label-3_eps-1_idx-18.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Swizzor.gen!E_label-20_eps-2_idx-104.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-VB.AT_label-22_eps-3_idx-111.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Rbotigen_label-18_eps-2_idx-93.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Lolyda.AT_label-15_eps-2_idx-76.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-C2LOP.P_label-6_eps-2_idx-31.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Allaple.L_label-3_eps-2_idx-18.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Autorun.K_label-5_eps-1_idx-28.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Allaple.A_label-2_eps-2_idx-13.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Alueron.gen!J_label-4_eps-1_idx-23.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Dialplatform.B_label-8_eps-2_idx-43.vnnlib|100",
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Instantaccess_label-11_eps-2_idx-55.vnnlib|100"
+  ],
+  "std_config": {},
+  "hpo_config": {
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Obfuscator.AD_label-17_eps-1_idx-89.vnnlib|100": {
+      "time": 1.534757375717163,
+      "result": {
+        "running_time": 1.534757375717163,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-VB.AT_label-22_eps-3_idx-112.vnnlib|100": {
+      "time": 1.521599292755127,
+      "result": {
+        "running_time": 1.521599292755127,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Allaple.A_label-2_eps-3_idx-11.vnnlib|100": {
+      "time": 1.502671718597412,
+      "result": {
+        "running_time": 1.502671718597412,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Skintrim.N_label-19_eps-3_idx-96.vnnlib|100": {
+      "time": 2.703005790710449,
+      "result": {
+        "running_time": 2.703005790710449,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Lolyda.AA1_label-12_eps-3_idx-64.vnnlib|100": {
+      "time": 1.327357292175293,
+      "result": {
+        "running_time": 1.327357292175293,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Agent.FYI_label-1_eps-2_idx-8.vnnlib|100": {
+      "time": 1.1477088928222656,
+      "result": {
+        "running_time": 1.1477088928222656,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Alueron.gen!J_label-4_eps-3_idx-21.vnnlib|100": {
+      "time": 1.5398192405700684,
+      "result": {
+        "running_time": 1.5398192405700684,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Rbotigen_label-18_eps-2_idx-92.vnnlib|100": {
+      "time": 1.5763747692108154,
+      "result": {
+        "running_time": 1.5763747692108154,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Yuner.A_label-24_eps-3_idx-120.vnnlib|100": {
+      "time": 1.577197790145874,
+      "result": {
+        "running_time": 1.577197790145874,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Swizzor.gen!E_label-20_eps-3_idx-102.vnnlib|100": {
+      "time": 0.7704875469207764,
+      "result": {
+        "running_time": 0.7704875469207764,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Lolyda.AA1_label-12_eps-3_idx-60.vnnlib|100": {
+      "time": 1.944535732269287,
+      "result": {
+        "running_time": 1.944535732269287,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Skintrim.N_label-19_eps-1_idx-96.vnnlib|100": {
+      "time": 2.151726007461548,
+      "result": {
+        "running_time": 2.151726007461548,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Fakerean_label-10_eps-3_idx-54.vnnlib|100": {
+      "time": 1.6953647136688232,
+      "result": {
+        "running_time": 1.6953647136688232,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Allaple.L_label-3_eps-2_idx-16.vnnlib|100": {
+      "time": 1.8761863708496094,
+      "result": {
+        "running_time": 1.8761863708496094,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Adialer.C_label-0_eps-1_idx-4.vnnlib|100": {
+      "time": 1.8573005199432373,
+      "result": {
+        "running_time": 1.8573005199432373,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Wintrim.BX_label-23_eps-3_idx-119.vnnlib|100": {
+      "time": 0.5924315452575684,
+      "result": {
+        "running_time": 0.5924315452575684,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Rbotigen_label-18_eps-2_idx-94.vnnlib|100": {
+      "time": 1.1627626419067383,
+      "result": {
+        "running_time": 1.1627626419067383,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Obfuscator.AD_label-17_eps-2_idx-87.vnnlib|100": {
+      "time": 1.5936284065246582,
+      "result": {
+        "running_time": 1.5936284065246582,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Lolyda.AA3_label-14_eps-1_idx-71.vnnlib|100": {
+      "time": 1.1777434349060059,
+      "result": {
+        "running_time": 1.1777434349060059,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Malex.gen!J_label-16_eps-1_idx-84.vnnlib|100": {
+      "time": 0.6555836200714111,
+      "result": {
+        "running_time": 0.6555836200714111,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Dontovo.A_label-9_eps-1_idx-48.vnnlib|100": {
+      "time": 0.6334953308105469,
+      "result": {
+        "running_time": 0.6334953308105469,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Swizzor.gen!E_label-20_eps-3_idx-100.vnnlib|100": {
+      "time": 2.039187431335449,
+      "result": {
+        "running_time": 2.039187431335449,
+        "result": "sat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Wintrim.BX_label-23_eps-2_idx-117.vnnlib|100": {
+      "time": 1.5025131702423096,
+      "result": {
+        "running_time": 1.5025131702423096,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Autorun.K_label-5_eps-1_idx-25.vnnlib|100": {
+      "time": 2.1458323001861572,
+      "result": {
+        "running_time": 2.1458323001861572,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Lolyda.AA3_label-14_eps-3_idx-71.vnnlib|100": {
+      "time": 2.12034010887146,
+      "result": {
+        "running_time": 2.12034010887146,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Agent.FYI_label-1_eps-3_idx-8.vnnlib|100": {
+      "time": 2.343902349472046,
+      "result": {
+        "running_time": 2.343902349472046,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Allaple.A_label-2_eps-3_idx-12.vnnlib|100": {
+      "time": 1.2179675102233887,
+      "result": {
+        "running_time": 1.2179675102233887,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Lolyda.AA2_label-13_eps-2_idx-68.vnnlib|100": {
+      "time": 1.6135387420654297,
+      "result": {
+        "running_time": 1.6135387420654297,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Lolyda.AA2_label-13_eps-1_idx-66.vnnlib|100": {
+      "time": 0.7533433437347412,
+      "result": {
+        "running_time": 0.7533433437347412,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Autorun.K_label-5_eps-2_idx-29.vnnlib|100": {
+      "time": 1.3498539924621582,
+      "result": {
+        "running_time": 1.3498539924621582,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Lolyda.AT_label-15_eps-1_idx-79.vnnlib|100": {
+      "time": 2.5121145248413086,
+      "result": {
+        "running_time": 2.5121145248413086,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-VB.AT_label-22_eps-2_idx-112.vnnlib|100": {
+      "time": 2.1148507595062256,
+      "result": {
+        "running_time": 2.1148507595062256,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-C2LOP.P_label-6_eps-2_idx-30.vnnlib|100": {
+      "time": 1.4428443908691406,
+      "result": {
+        "running_time": 1.4428443908691406,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Instantaccess_label-11_eps-2_idx-57.vnnlib|100": {
+      "time": 0.6296751499176025,
+      "result": {
+        "running_time": 0.6296751499176025,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Dialplatform.B_label-8_eps-1_idx-40.vnnlib|100": {
+      "time": 0.6725149154663086,
+      "result": {
+        "running_time": 0.6725149154663086,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Malex.gen!J_label-16_eps-3_idx-82.vnnlib|100": {
+      "time": 1.1262009143829346,
+      "result": {
+        "running_time": 1.1262009143829346,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Autorun.K_label-5_eps-1_idx-27.vnnlib|100": {
+      "time": 1.1199865341186523,
+      "result": {
+        "running_time": 1.1199865341186523,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Allaple.L_label-3_eps-3_idx-16.vnnlib|100": {
+      "time": 1.094388723373413,
+      "result": {
+        "running_time": 1.094388723373413,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Allaple.L_label-3_eps-1_idx-18.vnnlib|100": {
+      "time": 1.6315562725067139,
+      "result": {
+        "running_time": 1.6315562725067139,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Swizzor.gen!E_label-20_eps-2_idx-104.vnnlib|100": {
+      "time": 0.9770340919494629,
+      "result": {
+        "running_time": 0.9770340919494629,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-VB.AT_label-22_eps-3_idx-111.vnnlib|100": {
+      "time": 1.1962554454803467,
+      "result": {
+        "running_time": 1.1962554454803467,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Rbotigen_label-18_eps-2_idx-93.vnnlib|100": {
+      "time": 0.6463198661804199,
+      "result": {
+        "running_time": 0.6463198661804199,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Lolyda.AT_label-15_eps-2_idx-76.vnnlib|100": {
+      "time": 0.8412575721740723,
+      "result": {
+        "running_time": 0.8412575721740723,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-C2LOP.P_label-6_eps-2_idx-31.vnnlib|100": {
+      "time": 0.5954530239105225,
+      "result": {
+        "running_time": 0.5954530239105225,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Allaple.L_label-3_eps-2_idx-18.vnnlib|100": {
+      "time": 0.8494937419891357,
+      "result": {
+        "running_time": 0.8494937419891357,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Autorun.K_label-5_eps-1_idx-28.vnnlib|100": {
+      "time": 0.5987613201141357,
+      "result": {
+        "running_time": 0.5987613201141357,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Allaple.A_label-2_eps-2_idx-13.vnnlib|100": {
+      "time": 0.8257057666778564,
+      "result": {
+        "running_time": 0.8257057666778564,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Alueron.gen!J_label-4_eps-1_idx-23.vnnlib|100": {
+      "time": 3.015993356704712,
+      "result": {
+        "running_time": 3.015993356704712,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Dialplatform.B_label-8_eps-2_idx-43.vnnlib|100": {
+      "time": 1.3880085945129395,
+      "result": {
+        "running_time": 1.3880085945129395,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_linear-25.onnx|vnnlib/malbeware_family-Instantaccess_label-11_eps-2_idx-55.vnnlib|100": {
+      "time": 2.555645704269409,
+      "result": {
+        "running_time": 2.555645704269409,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Obfuscator.AD_label-17_eps-1_idx-89.vnnlib|100": {
+      "time": 2.7259087562561035,
+      "result": {
+        "running_time": 2.7259087562561035,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-VB.AT_label-22_eps-3_idx-112.vnnlib|100": {
+      "time": 2.6784002780914307,
+      "result": {
+        "running_time": 2.6784002780914307,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Allaple.A_label-2_eps-3_idx-11.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Skintrim.N_label-19_eps-3_idx-96.vnnlib|100": {
+      "time": 1.1468024253845215,
+      "result": {
+        "running_time": 1.1468024253845215,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Lolyda.AA1_label-12_eps-3_idx-64.vnnlib|100": {
+      "time": 1.451233148574829,
+      "result": {
+        "running_time": 1.451233148574829,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Agent.FYI_label-1_eps-2_idx-8.vnnlib|100": {
+      "time": 1.36765456199646,
+      "result": {
+        "running_time": 1.36765456199646,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Alueron.gen!J_label-4_eps-3_idx-21.vnnlib|100": {
+      "time": 0.6673455238342285,
+      "result": {
+        "running_time": 0.6673455238342285,
+        "result": "sat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Rbotigen_label-18_eps-2_idx-92.vnnlib|100": {
+      "time": 0.871528148651123,
+      "result": {
+        "running_time": 0.871528148651123,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Yuner.A_label-24_eps-3_idx-120.vnnlib|100": {
+      "time": 0.8747475147247314,
+      "result": {
+        "running_time": 0.8747475147247314,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Swizzor.gen!E_label-20_eps-3_idx-102.vnnlib|100": {
+      "time": 0.6644229888916016,
+      "result": {
+        "running_time": 0.6644229888916016,
+        "result": "sat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Lolyda.AA1_label-12_eps-3_idx-60.vnnlib|100": {
+      "time": 1.1252219676971436,
+      "result": {
+        "running_time": 1.1252219676971436,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Skintrim.N_label-19_eps-1_idx-96.vnnlib|100": {
+      "time": 0.844639778137207,
+      "result": {
+        "running_time": 0.844639778137207,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Fakerean_label-10_eps-3_idx-54.vnnlib|100": {
+      "time": 0.8679537773132324,
+      "result": {
+        "running_time": 0.8679537773132324,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Allaple.L_label-3_eps-2_idx-16.vnnlib|100": {
+      "time": 0.8638472557067871,
+      "result": {
+        "running_time": 0.8638472557067871,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Adialer.C_label-0_eps-1_idx-4.vnnlib|100": {
+      "time": 0.8868129253387451,
+      "result": {
+        "running_time": 0.8868129253387451,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Wintrim.BX_label-23_eps-3_idx-119.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Rbotigen_label-18_eps-2_idx-94.vnnlib|100": {
+      "time": 0.8755064010620117,
+      "result": {
+        "running_time": 0.8755064010620117,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Obfuscator.AD_label-17_eps-2_idx-87.vnnlib|100": {
+      "time": 0.8404839038848877,
+      "result": {
+        "running_time": 0.8404839038848877,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Lolyda.AA3_label-14_eps-1_idx-71.vnnlib|100": {
+      "time": 0.8836920261383057,
+      "result": {
+        "running_time": 0.8836920261383057,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Malex.gen!J_label-16_eps-1_idx-84.vnnlib|100": {
+      "time": 0.8556797504425049,
+      "result": {
+        "running_time": 0.8556797504425049,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Dontovo.A_label-9_eps-1_idx-48.vnnlib|100": {
+      "time": 0.895925760269165,
+      "result": {
+        "running_time": 0.895925760269165,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Swizzor.gen!E_label-20_eps-3_idx-100.vnnlib|100": {
+      "time": 0.6677873134613037,
+      "result": {
+        "running_time": 0.6677873134613037,
+        "result": "sat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Wintrim.BX_label-23_eps-2_idx-117.vnnlib|100": {
+      "time": 1.631962537765503,
+      "result": {
+        "running_time": 1.631962537765503,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Autorun.K_label-5_eps-1_idx-25.vnnlib|100": {
+      "time": 1.2029459476470947,
+      "result": {
+        "running_time": 1.2029459476470947,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Lolyda.AA3_label-14_eps-3_idx-71.vnnlib|100": {
+      "time": 0.8818507194519043,
+      "result": {
+        "running_time": 0.8818507194519043,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Agent.FYI_label-1_eps-3_idx-8.vnnlib|100": {
+      "time": 0.8979146480560303,
+      "result": {
+        "running_time": 0.8979146480560303,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Allaple.A_label-2_eps-3_idx-12.vnnlib|100": {
+      "time": 16.129409074783325,
+      "result": {
+        "running_time": 16.129409074783325,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Lolyda.AA2_label-13_eps-2_idx-68.vnnlib|100": {
+      "time": 0.8854756355285645,
+      "result": {
+        "running_time": 0.8854756355285645,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Lolyda.AA2_label-13_eps-1_idx-66.vnnlib|100": {
+      "time": 1.1381781101226807,
+      "result": {
+        "running_time": 1.1381781101226807,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Autorun.K_label-5_eps-2_idx-29.vnnlib|100": {
+      "time": 1.106776475906372,
+      "result": {
+        "running_time": 1.106776475906372,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Lolyda.AT_label-15_eps-1_idx-79.vnnlib|100": {
+      "time": 1.518068790435791,
+      "result": {
+        "running_time": 1.518068790435791,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-VB.AT_label-22_eps-2_idx-112.vnnlib|100": {
+      "time": 1.5157575607299805,
+      "result": {
+        "running_time": 1.5157575607299805,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-C2LOP.P_label-6_eps-2_idx-30.vnnlib|100": {
+      "time": 0.6781342029571533,
+      "result": {
+        "running_time": 0.6781342029571533,
+        "result": "sat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Instantaccess_label-11_eps-2_idx-57.vnnlib|100": {
+      "time": 1.116894006729126,
+      "result": {
+        "running_time": 1.116894006729126,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Dialplatform.B_label-8_eps-1_idx-40.vnnlib|100": {
+      "time": 0.8852031230926514,
+      "result": {
+        "running_time": 0.8852031230926514,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Malex.gen!J_label-16_eps-3_idx-82.vnnlib|100": {
+      "time": 0.6588404178619385,
+      "result": {
+        "running_time": 0.6588404178619385,
+        "result": "sat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Autorun.K_label-5_eps-1_idx-27.vnnlib|100": {
+      "time": 0.9064731597900391,
+      "result": {
+        "running_time": 0.9064731597900391,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Allaple.L_label-3_eps-3_idx-16.vnnlib|100": {
+      "time": 0.6583437919616699,
+      "result": {
+        "running_time": 0.6583437919616699,
+        "result": "sat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Allaple.L_label-3_eps-1_idx-18.vnnlib|100": {
+      "time": 1.3332409858703613,
+      "result": {
+        "running_time": 1.3332409858703613,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Swizzor.gen!E_label-20_eps-2_idx-104.vnnlib|100": {
+      "time": 1.1117494106292725,
+      "result": {
+        "running_time": 1.1117494106292725,
+        "result": "sat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-VB.AT_label-22_eps-3_idx-111.vnnlib|100": {
+      "time": 1.4129281044006348,
+      "result": {
+        "running_time": 1.4129281044006348,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Rbotigen_label-18_eps-2_idx-93.vnnlib|100": {
+      "time": 1.2354626655578613,
+      "result": {
+        "running_time": 1.2354626655578613,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Lolyda.AT_label-15_eps-2_idx-76.vnnlib|100": {
+      "time": 1.2723069190979004,
+      "result": {
+        "running_time": 1.2723069190979004,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-C2LOP.P_label-6_eps-2_idx-31.vnnlib|100": {
+      "time": 1.5170586109161377,
+      "result": {
+        "running_time": 1.5170586109161377,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Allaple.L_label-3_eps-2_idx-18.vnnlib|100": {
+      "time": 1.148273229598999,
+      "result": {
+        "running_time": 1.148273229598999,
+        "result": "sat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Autorun.K_label-5_eps-1_idx-28.vnnlib|100": {
+      "time": 1.2853608131408691,
+      "result": {
+        "running_time": 1.2853608131408691,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Allaple.A_label-2_eps-2_idx-13.vnnlib|100": {
+      "time": 1.3722310066223145,
+      "result": {
+        "running_time": 1.3722310066223145,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Alueron.gen!J_label-4_eps-1_idx-23.vnnlib|100": {
+      "time": 1.3159198760986328,
+      "result": {
+        "running_time": 1.3159198760986328,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Dialplatform.B_label-8_eps-2_idx-43.vnnlib|100": {
+      "time": 0.9037582874298096,
+      "result": {
+        "running_time": 0.9037582874298096,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_4-25.onnx|vnnlib/malbeware_family-Instantaccess_label-11_eps-2_idx-55.vnnlib|100": {
+      "time": 1.3356869220733643,
+      "result": {
+        "running_time": 1.3356869220733643,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Obfuscator.AD_label-17_eps-1_idx-89.vnnlib|100": {
+      "time": 0.866398811340332,
+      "result": {
+        "running_time": 0.866398811340332,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-VB.AT_label-22_eps-3_idx-112.vnnlib|100": {
+      "time": 0.9474236965179443,
+      "result": {
+        "running_time": 0.9474236965179443,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Allaple.A_label-2_eps-3_idx-11.vnnlib|100": {
+      "time": 0.7222435474395752,
+      "result": {
+        "running_time": 0.7222435474395752,
+        "result": "sat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Skintrim.N_label-19_eps-3_idx-96.vnnlib|100": {
+      "time": 1.3831205368041992,
+      "result": {
+        "running_time": 1.3831205368041992,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Lolyda.AA1_label-12_eps-3_idx-64.vnnlib|100": {
+      "time": 0.96303391456604,
+      "result": {
+        "running_time": 0.96303391456604,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Agent.FYI_label-1_eps-2_idx-8.vnnlib|100": {
+      "time": 0.9258718490600586,
+      "result": {
+        "running_time": 0.9258718490600586,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Alueron.gen!J_label-4_eps-3_idx-21.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Rbotigen_label-18_eps-2_idx-92.vnnlib|100": {
+      "time": 0.986990213394165,
+      "result": {
+        "running_time": 0.986990213394165,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Yuner.A_label-24_eps-3_idx-120.vnnlib|100": {
+      "time": 0.9187953472137451,
+      "result": {
+        "running_time": 0.9187953472137451,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Swizzor.gen!E_label-20_eps-3_idx-102.vnnlib|100": {
+      "time": 0.6362395286560059,
+      "result": {
+        "running_time": 0.6362395286560059,
+        "result": "sat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Lolyda.AA1_label-12_eps-3_idx-60.vnnlib|100": {
+      "time": 0.9192848205566406,
+      "result": {
+        "running_time": 0.9192848205566406,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Skintrim.N_label-19_eps-1_idx-96.vnnlib|100": {
+      "time": 1.0109097957611084,
+      "result": {
+        "running_time": 1.0109097957611084,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Fakerean_label-10_eps-3_idx-54.vnnlib|100": {
+      "time": 0.7697751522064209,
+      "result": {
+        "running_time": 0.7697751522064209,
+        "result": "sat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Allaple.L_label-3_eps-2_idx-16.vnnlib|100": {
+      "time": 1.008012056350708,
+      "result": {
+        "running_time": 1.008012056350708,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Adialer.C_label-0_eps-1_idx-4.vnnlib|100": {
+      "time": 1.0002613067626953,
+      "result": {
+        "running_time": 1.0002613067626953,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Wintrim.BX_label-23_eps-3_idx-119.vnnlib|100": {
+      "time": 0.6782498359680176,
+      "result": {
+        "running_time": 0.6782498359680176,
+        "result": "sat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Rbotigen_label-18_eps-2_idx-94.vnnlib|100": {
+      "time": 1.1494874954223633,
+      "result": {
+        "running_time": 1.1494874954223633,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Obfuscator.AD_label-17_eps-2_idx-87.vnnlib|100": {
+      "time": 1.1064627170562744,
+      "result": {
+        "running_time": 1.1064627170562744,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Lolyda.AA3_label-14_eps-1_idx-71.vnnlib|100": {
+      "time": 0.8920795917510986,
+      "result": {
+        "running_time": 0.8920795917510986,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Malex.gen!J_label-16_eps-1_idx-84.vnnlib|100": {
+      "time": 0.937462329864502,
+      "result": {
+        "running_time": 0.937462329864502,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Dontovo.A_label-9_eps-1_idx-48.vnnlib|100": {
+      "time": 0.8862690925598145,
+      "result": {
+        "running_time": 0.8862690925598145,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Swizzor.gen!E_label-20_eps-3_idx-100.vnnlib|100": {
+      "time": 0.7361657619476318,
+      "result": {
+        "running_time": 0.7361657619476318,
+        "result": "sat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Wintrim.BX_label-23_eps-2_idx-117.vnnlib|100": {
+      "time": 0.9509837627410889,
+      "result": {
+        "running_time": 0.9509837627410889,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Autorun.K_label-5_eps-1_idx-25.vnnlib|100": {
+      "time": 1.104757308959961,
+      "result": {
+        "running_time": 1.104757308959961,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Lolyda.AA3_label-14_eps-3_idx-71.vnnlib|100": {
+      "time": 1.0460946559906006,
+      "result": {
+        "running_time": 1.0460946559906006,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Agent.FYI_label-1_eps-3_idx-8.vnnlib|100": {
+      "time": 1.0254361629486084,
+      "result": {
+        "running_time": 1.0254361629486084,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Allaple.A_label-2_eps-3_idx-12.vnnlib|100": {
+      "time": 0.6867930889129639,
+      "result": {
+        "running_time": 0.6867930889129639,
+        "result": "sat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Lolyda.AA2_label-13_eps-2_idx-68.vnnlib|100": {
+      "time": 0.8500959873199463,
+      "result": {
+        "running_time": 0.8500959873199463,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Lolyda.AA2_label-13_eps-1_idx-66.vnnlib|100": {
+      "time": 1.1634712219238281,
+      "result": {
+        "running_time": 1.1634712219238281,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Autorun.K_label-5_eps-2_idx-29.vnnlib|100": {
+      "time": 1.144686222076416,
+      "result": {
+        "running_time": 1.144686222076416,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Lolyda.AT_label-15_eps-1_idx-79.vnnlib|100": {
+      "time": 1.2882657051086426,
+      "result": {
+        "running_time": 1.2882657051086426,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-VB.AT_label-22_eps-2_idx-112.vnnlib|100": {
+      "time": 1.177574872970581,
+      "result": {
+        "running_time": 1.177574872970581,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-C2LOP.P_label-6_eps-2_idx-30.vnnlib|100": {
+      "time": 0.9246926307678223,
+      "result": {
+        "running_time": 0.9246926307678223,
+        "result": "sat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Instantaccess_label-11_eps-2_idx-57.vnnlib|100": {
+      "time": 1.4367454051971436,
+      "result": {
+        "running_time": 1.4367454051971436,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Dialplatform.B_label-8_eps-1_idx-40.vnnlib|100": {
+      "time": 1.2105450630187988,
+      "result": {
+        "running_time": 1.2105450630187988,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Malex.gen!J_label-16_eps-3_idx-82.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Autorun.K_label-5_eps-1_idx-27.vnnlib|100": {
+      "time": 2.8611550331115723,
+      "result": {
+        "running_time": 2.8611550331115723,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Allaple.L_label-3_eps-3_idx-16.vnnlib|100": {
+      "time": 1.2978641986846924,
+      "result": {
+        "running_time": 1.2978641986846924,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Allaple.L_label-3_eps-1_idx-18.vnnlib|100": {
+      "time": 0.9748260974884033,
+      "result": {
+        "running_time": 0.9748260974884033,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Swizzor.gen!E_label-20_eps-2_idx-104.vnnlib|100": {
+      "time": 0.6133098602294922,
+      "result": {
+        "running_time": 0.6133098602294922,
+        "result": "sat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-VB.AT_label-22_eps-3_idx-111.vnnlib|100": {
+      "time": 0.9476735591888428,
+      "result": {
+        "running_time": 0.9476735591888428,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Rbotigen_label-18_eps-2_idx-93.vnnlib|100": {
+      "time": 0.9516277313232422,
+      "result": {
+        "running_time": 0.9516277313232422,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Lolyda.AT_label-15_eps-2_idx-76.vnnlib|100": {
+      "time": 0.8968689441680908,
+      "result": {
+        "running_time": 0.8968689441680908,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-C2LOP.P_label-6_eps-2_idx-31.vnnlib|100": {
+      "time": 0.6307477951049805,
+      "result": {
+        "running_time": 0.6307477951049805,
+        "result": "sat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Allaple.L_label-3_eps-2_idx-18.vnnlib|100": {
+      "time": 0.7334372997283936,
+      "result": {
+        "running_time": 0.7334372997283936,
+        "result": "sat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Autorun.K_label-5_eps-1_idx-28.vnnlib|100": {
+      "time": 0.9656875133514404,
+      "result": {
+        "running_time": 0.9656875133514404,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Allaple.A_label-2_eps-2_idx-13.vnnlib|100": {
+      "time": 0.9736237525939941,
+      "result": {
+        "running_time": 0.9736237525939941,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Alueron.gen!J_label-4_eps-1_idx-23.vnnlib|100": {
+      "time": 0.9865381717681885,
+      "result": {
+        "running_time": 0.9865381717681885,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Dialplatform.B_label-8_eps-2_idx-43.vnnlib|100": {
+      "time": 0.9561951160430908,
+      "result": {
+        "running_time": 0.9561951160430908,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    },
+    "onnx/malware_malimg_family_scaled_16-25.onnx|vnnlib/malbeware_family-Instantaccess_label-11_eps-2_idx-55.vnnlib|100": {
+      "time": 0.9721419811248779,
+      "result": {
+        "running_time": 0.9721419811248779,
+        "result": "unsat",
+        "config_hash": -4653346871856080694
+      }
+    }
+  },
+  "author_config": {}
+}

@@ -1,0 +1,1682 @@
+{
+  "instances": [
+    "onnx/ACASXU_run2a_1_1_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_1_2_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_1_3_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_1_4_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_1_5_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_1_6_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_1_7_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_1_8_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_1_9_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_2_1_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_2_2_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_2_3_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_2_4_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_2_5_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_2_6_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_2_7_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_2_8_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_2_9_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_3_1_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_3_2_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_3_3_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_3_4_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_3_5_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_3_6_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_3_7_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_3_8_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_3_9_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_4_1_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_4_2_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_4_3_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_4_4_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_4_5_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_4_6_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_4_7_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_4_8_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_4_9_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_5_1_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_5_2_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_5_3_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_5_4_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_5_5_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_5_6_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_5_7_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_5_8_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_5_9_batch_2000.onnx|vnnlib/prop_1.vnnlib|116",
+    "onnx/ACASXU_run2a_1_1_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_1_2_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_1_3_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_1_4_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_1_5_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_1_6_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_1_7_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_1_8_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_1_9_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_2_1_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_2_2_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_2_3_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_2_4_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_2_5_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_2_6_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_2_7_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_2_8_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_2_9_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_3_1_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_3_2_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_3_3_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_3_4_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_3_5_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_3_6_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_3_7_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_3_8_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_3_9_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_4_1_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_4_2_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_4_3_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_4_4_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_4_5_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_4_6_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_4_7_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_4_8_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_4_9_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_5_1_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_5_2_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_5_3_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_5_4_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_5_5_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_5_6_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_5_7_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_5_8_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_5_9_batch_2000.onnx|vnnlib/prop_2.vnnlib|116",
+    "onnx/ACASXU_run2a_1_1_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_1_2_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_1_3_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_1_4_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_1_5_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_1_6_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_1_7_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_1_8_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_1_9_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_2_1_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_2_2_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_2_3_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_2_4_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_2_5_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_2_6_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_2_7_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_2_8_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_2_9_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_3_1_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_3_2_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_3_3_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_3_4_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_3_5_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_3_6_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_3_7_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_3_8_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_3_9_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_4_1_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_4_2_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_4_3_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_4_4_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_4_5_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_4_6_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_4_7_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_4_8_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_4_9_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_5_1_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_5_2_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_5_3_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_5_4_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_5_5_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_5_6_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_5_7_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_5_8_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_5_9_batch_2000.onnx|vnnlib/prop_3.vnnlib|116",
+    "onnx/ACASXU_run2a_1_1_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_1_2_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_1_3_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_1_4_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_1_5_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_1_6_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_1_7_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_1_8_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_1_9_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_2_1_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_2_2_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_2_3_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_2_4_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_2_5_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_2_6_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_2_7_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_2_8_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_2_9_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_3_1_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_3_2_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_3_3_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_3_4_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_3_5_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_3_6_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_3_7_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_3_8_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_3_9_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_4_1_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_4_2_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_4_3_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_4_4_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_4_5_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_4_6_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_4_7_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_4_8_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_4_9_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_5_1_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_5_2_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_5_3_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_5_4_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_5_5_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_5_6_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_5_7_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_5_8_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_5_9_batch_2000.onnx|vnnlib/prop_4.vnnlib|116",
+    "onnx/ACASXU_run2a_1_1_batch_2000.onnx|vnnlib/prop_5.vnnlib|116",
+    "onnx/ACASXU_run2a_1_1_batch_2000.onnx|vnnlib/prop_6.vnnlib|116",
+    "onnx/ACASXU_run2a_1_9_batch_2000.onnx|vnnlib/prop_7.vnnlib|116",
+    "onnx/ACASXU_run2a_2_9_batch_2000.onnx|vnnlib/prop_8.vnnlib|116",
+    "onnx/ACASXU_run2a_3_3_batch_2000.onnx|vnnlib/prop_9.vnnlib|116",
+    "onnx/ACASXU_run2a_4_5_batch_2000.onnx|vnnlib/prop_10.vnnlib|116"
+  ],
+  "std_config": {},
+  "hpo_config": {},
+  "author_config": {
+    "onnx/ACASXU_run2a_1_1_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.7301397323608398,
+      "result": {
+        "running_time": 1.7301397323608398,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_2_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.9502184391021729,
+      "result": {
+        "running_time": 1.9502184391021729,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_3_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.8954265117645264,
+      "result": {
+        "running_time": 1.8954265117645264,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_4_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.8544154167175293,
+      "result": {
+        "running_time": 1.8544154167175293,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_5_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.8050580024719238,
+      "result": {
+        "running_time": 1.8050580024719238,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_6_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.7686092853546143,
+      "result": {
+        "running_time": 1.7686092853546143,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_7_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.6495747566223145,
+      "result": {
+        "running_time": 1.6495747566223145,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_8_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.6633586883544922,
+      "result": {
+        "running_time": 1.6633586883544922,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_9_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.6840333938598633,
+      "result": {
+        "running_time": 1.6840333938598633,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_1_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.7336814403533936,
+      "result": {
+        "running_time": 1.7336814403533936,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_2_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.8359861373901367,
+      "result": {
+        "running_time": 1.8359861373901367,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_3_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.8478367328643799,
+      "result": {
+        "running_time": 1.8478367328643799,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_4_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.7638421058654785,
+      "result": {
+        "running_time": 1.7638421058654785,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_5_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.8530371189117432,
+      "result": {
+        "running_time": 1.8530371189117432,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_6_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.9543275833129883,
+      "result": {
+        "running_time": 1.9543275833129883,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_7_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.9623386859893799,
+      "result": {
+        "running_time": 1.9623386859893799,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_8_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.981783151626587,
+      "result": {
+        "running_time": 1.981783151626587,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_9_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 2.072580575942993,
+      "result": {
+        "running_time": 2.072580575942993,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_1_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.7442340850830078,
+      "result": {
+        "running_time": 1.7442340850830078,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_2_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.829540729522705,
+      "result": {
+        "running_time": 1.829540729522705,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_3_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.8328168392181396,
+      "result": {
+        "running_time": 1.8328168392181396,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_4_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 2.675930976867676,
+      "result": {
+        "running_time": 2.675930976867676,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_5_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.8356897830963135,
+      "result": {
+        "running_time": 1.8356897830963135,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_6_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 2.0251779556274414,
+      "result": {
+        "running_time": 2.0251779556274414,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_7_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.9953093528747559,
+      "result": {
+        "running_time": 1.9953093528747559,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_8_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 2.211434841156006,
+      "result": {
+        "running_time": 2.211434841156006,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_9_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 2.145644187927246,
+      "result": {
+        "running_time": 2.145644187927246,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_1_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.962799310684204,
+      "result": {
+        "running_time": 1.962799310684204,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_2_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.7995095252990723,
+      "result": {
+        "running_time": 1.7995095252990723,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_3_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.8693187236785889,
+      "result": {
+        "running_time": 1.8693187236785889,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_4_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.7560806274414062,
+      "result": {
+        "running_time": 1.7560806274414062,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_5_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.936760663986206,
+      "result": {
+        "running_time": 1.936760663986206,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_6_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.9270226955413818,
+      "result": {
+        "running_time": 1.9270226955413818,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_7_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 3.4391374588012695,
+      "result": {
+        "running_time": 3.4391374588012695,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_8_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 3.630854606628418,
+      "result": {
+        "running_time": 3.630854606628418,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_9_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 2.124352216720581,
+      "result": {
+        "running_time": 2.124352216720581,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_1_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.7626299858093262,
+      "result": {
+        "running_time": 1.7626299858093262,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_2_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.8283040523529053,
+      "result": {
+        "running_time": 1.8283040523529053,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_3_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.7560009956359863,
+      "result": {
+        "running_time": 1.7560009956359863,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_4_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.7364232540130615,
+      "result": {
+        "running_time": 1.7364232540130615,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_5_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.8669698238372803,
+      "result": {
+        "running_time": 1.8669698238372803,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_6_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 1.923119306564331,
+      "result": {
+        "running_time": 1.923119306564331,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_7_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 2.010591506958008,
+      "result": {
+        "running_time": 2.010591506958008,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_8_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 2.021531581878662,
+      "result": {
+        "running_time": 2.021531581878662,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_9_batch_2000.onnx|vnnlib/prop_1.vnnlib|116": {
+      "time": 2.009983539581299,
+      "result": {
+        "running_time": 2.009983539581299,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_1_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 2.134011745452881,
+      "result": {
+        "running_time": 2.134011745452881,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_2_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7173032760620117,
+      "result": {
+        "running_time": 0.7173032760620117,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_3_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7292160987854004,
+      "result": {
+        "running_time": 0.7292160987854004,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_4_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7247915267944336,
+      "result": {
+        "running_time": 0.7247915267944336,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_5_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.792994499206543,
+      "result": {
+        "running_time": 0.792994499206543,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_6_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7158365249633789,
+      "result": {
+        "running_time": 0.7158365249633789,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_7_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 1.9408009052276611,
+      "result": {
+        "running_time": 1.9408009052276611,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_8_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 1.8887979984283447,
+      "result": {
+        "running_time": 1.8887979984283447,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_9_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 2.0076546669006348,
+      "result": {
+        "running_time": 2.0076546669006348,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_1_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7095942497253418,
+      "result": {
+        "running_time": 0.7095942497253418,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_2_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7041270732879639,
+      "result": {
+        "running_time": 0.7041270732879639,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_3_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7058184146881104,
+      "result": {
+        "running_time": 0.7058184146881104,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_4_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.717832088470459,
+      "result": {
+        "running_time": 0.717832088470459,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_5_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7048630714416504,
+      "result": {
+        "running_time": 0.7048630714416504,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_6_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7538743019104004,
+      "result": {
+        "running_time": 0.7538743019104004,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_7_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7249183654785156,
+      "result": {
+        "running_time": 0.7249183654785156,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_8_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.6961779594421387,
+      "result": {
+        "running_time": 0.6961779594421387,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_9_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7089626789093018,
+      "result": {
+        "running_time": 0.7089626789093018,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_1_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7097656726837158,
+      "result": {
+        "running_time": 0.7097656726837158,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_2_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7047717571258545,
+      "result": {
+        "running_time": 0.7047717571258545,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_3_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 6.085155248641968,
+      "result": {
+        "running_time": 6.085155248641968,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_4_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7119131088256836,
+      "result": {
+        "running_time": 0.7119131088256836,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_5_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7176034450531006,
+      "result": {
+        "running_time": 0.7176034450531006,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_6_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7064361572265625,
+      "result": {
+        "running_time": 0.7064361572265625,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_7_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7099230289459229,
+      "result": {
+        "running_time": 0.7099230289459229,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_8_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7065975666046143,
+      "result": {
+        "running_time": 0.7065975666046143,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_9_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 1.289241075515747,
+      "result": {
+        "running_time": 1.289241075515747,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_1_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7122459411621094,
+      "result": {
+        "running_time": 0.7122459411621094,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_2_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 8.768142938613892,
+      "result": {
+        "running_time": 8.768142938613892,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_3_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.719721794128418,
+      "result": {
+        "running_time": 0.719721794128418,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_4_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7038900852203369,
+      "result": {
+        "running_time": 0.7038900852203369,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_5_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7063226699829102,
+      "result": {
+        "running_time": 0.7063226699829102,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_6_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7074360847473145,
+      "result": {
+        "running_time": 0.7074360847473145,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_7_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7084336280822754,
+      "result": {
+        "running_time": 0.7084336280822754,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_8_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7139816284179688,
+      "result": {
+        "running_time": 0.7139816284179688,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_9_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7028810977935791,
+      "result": {
+        "running_time": 0.7028810977935791,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_1_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7144486904144287,
+      "result": {
+        "running_time": 0.7144486904144287,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_2_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7043025493621826,
+      "result": {
+        "running_time": 0.7043025493621826,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_3_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 3.946575880050659,
+      "result": {
+        "running_time": 3.946575880050659,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_4_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.70503830909729,
+      "result": {
+        "running_time": 0.70503830909729,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_5_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7201457023620605,
+      "result": {
+        "running_time": 0.7201457023620605,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_6_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7050468921661377,
+      "result": {
+        "running_time": 0.7050468921661377,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_7_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.6995406150817871,
+      "result": {
+        "running_time": 0.6995406150817871,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_8_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7046651840209961,
+      "result": {
+        "running_time": 0.7046651840209961,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_9_batch_2000.onnx|vnnlib/prop_2.vnnlib|116": {
+      "time": 0.7062628269195557,
+      "result": {
+        "running_time": 0.7062628269195557,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_1_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 2.198878288269043,
+      "result": {
+        "running_time": 2.198878288269043,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_2_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.5619499683380127,
+      "result": {
+        "running_time": 1.5619499683380127,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_3_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.6009867191314697,
+      "result": {
+        "running_time": 1.6009867191314697,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_4_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.4400315284729004,
+      "result": {
+        "running_time": 1.4400315284729004,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_5_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.4419474601745605,
+      "result": {
+        "running_time": 1.4419474601745605,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_6_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 0.6309001445770264,
+      "result": {
+        "running_time": 0.6309001445770264,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_7_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 0.6354913711547852,
+      "result": {
+        "running_time": 0.6354913711547852,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_8_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 0.6780164241790771,
+      "result": {
+        "running_time": 0.6780164241790771,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_9_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 0.6788194179534912,
+      "result": {
+        "running_time": 0.6788194179534912,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_1_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.6670351028442383,
+      "result": {
+        "running_time": 1.6670351028442383,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_2_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.6478891372680664,
+      "result": {
+        "running_time": 1.6478891372680664,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_3_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 4.561599254608154,
+      "result": {
+        "running_time": 4.561599254608154,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_4_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 0.9469823837280273,
+      "result": {
+        "running_time": 0.9469823837280273,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_5_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.635983943939209,
+      "result": {
+        "running_time": 1.635983943939209,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_6_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 0.8764533996582031,
+      "result": {
+        "running_time": 0.8764533996582031,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_7_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 0.6362495422363281,
+      "result": {
+        "running_time": 0.6362495422363281,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_8_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 0.644406795501709,
+      "result": {
+        "running_time": 0.644406795501709,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_9_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 0.6322908401489258,
+      "result": {
+        "running_time": 0.6322908401489258,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_1_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.4310870170593262,
+      "result": {
+        "running_time": 1.4310870170593262,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_2_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.5101163387298584,
+      "result": {
+        "running_time": 1.5101163387298584,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_3_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.5057780742645264,
+      "result": {
+        "running_time": 1.5057780742645264,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_4_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.5494415760040283,
+      "result": {
+        "running_time": 1.5494415760040283,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_5_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.424539566040039,
+      "result": {
+        "running_time": 1.424539566040039,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_6_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.5034749507904053,
+      "result": {
+        "running_time": 1.5034749507904053,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_7_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 0.6301021575927734,
+      "result": {
+        "running_time": 0.6301021575927734,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_8_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.4390759468078613,
+      "result": {
+        "running_time": 1.4390759468078613,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_9_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.4352107048034668,
+      "result": {
+        "running_time": 1.4352107048034668,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_1_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.8699586391448975,
+      "result": {
+        "running_time": 1.8699586391448975,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_2_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.4926214218139648,
+      "result": {
+        "running_time": 1.4926214218139648,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_3_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.749840497970581,
+      "result": {
+        "running_time": 1.749840497970581,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_4_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.4076964855194092,
+      "result": {
+        "running_time": 1.4076964855194092,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_5_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 0.6633224487304688,
+      "result": {
+        "running_time": 0.6633224487304688,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_6_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.4005184173583984,
+      "result": {
+        "running_time": 1.4005184173583984,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_7_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.4064135551452637,
+      "result": {
+        "running_time": 1.4064135551452637,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_8_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 0.633899450302124,
+      "result": {
+        "running_time": 0.633899450302124,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_9_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.7106022834777832,
+      "result": {
+        "running_time": 1.7106022834777832,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_1_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.6924211978912354,
+      "result": {
+        "running_time": 1.6924211978912354,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_2_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.6612582206726074,
+      "result": {
+        "running_time": 1.6612582206726074,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_3_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.4069416522979736,
+      "result": {
+        "running_time": 1.4069416522979736,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_4_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.4925291538238525,
+      "result": {
+        "running_time": 1.4925291538238525,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_5_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.7735998630523682,
+      "result": {
+        "running_time": 1.7735998630523682,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_6_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.4208810329437256,
+      "result": {
+        "running_time": 1.4208810329437256,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_7_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 0.6622920036315918,
+      "result": {
+        "running_time": 0.6622920036315918,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_8_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.3753066062927246,
+      "result": {
+        "running_time": 1.3753066062927246,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_9_batch_2000.onnx|vnnlib/prop_3.vnnlib|116": {
+      "time": 1.3857412338256836,
+      "result": {
+        "running_time": 1.3857412338256836,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_1_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.5559098720550537,
+      "result": {
+        "running_time": 1.5559098720550537,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_2_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.5369834899902344,
+      "result": {
+        "running_time": 1.5369834899902344,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_3_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.5299599170684814,
+      "result": {
+        "running_time": 1.5299599170684814,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_4_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.4967122077941895,
+      "result": {
+        "running_time": 1.4967122077941895,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_5_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.8663029670715332,
+      "result": {
+        "running_time": 1.8663029670715332,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_6_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.4219915866851807,
+      "result": {
+        "running_time": 1.4219915866851807,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_7_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 0.6362788677215576,
+      "result": {
+        "running_time": 0.6362788677215576,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_8_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 0.6382713317871094,
+      "result": {
+        "running_time": 0.6382713317871094,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_9_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 0.6342723369598389,
+      "result": {
+        "running_time": 0.6342723369598389,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_1_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.5480916500091553,
+      "result": {
+        "running_time": 1.5480916500091553,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_2_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.4203455448150635,
+      "result": {
+        "running_time": 1.4203455448150635,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_3_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.419057846069336,
+      "result": {
+        "running_time": 1.419057846069336,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_4_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.4371452331542969,
+      "result": {
+        "running_time": 1.4371452331542969,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_5_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.4024944305419922,
+      "result": {
+        "running_time": 1.4024944305419922,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_6_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.416815996170044,
+      "result": {
+        "running_time": 1.416815996170044,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_7_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.4764811992645264,
+      "result": {
+        "running_time": 1.4764811992645264,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_8_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.6730420589447021,
+      "result": {
+        "running_time": 1.6730420589447021,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_9_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 0.63075852394104,
+      "result": {
+        "running_time": 0.63075852394104,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_1_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.3922162055969238,
+      "result": {
+        "running_time": 1.3922162055969238,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_2_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.5761322975158691,
+      "result": {
+        "running_time": 1.5761322975158691,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_3_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 0.6684343814849854,
+      "result": {
+        "running_time": 0.6684343814849854,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_4_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.413555383682251,
+      "result": {
+        "running_time": 1.413555383682251,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_5_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.4876086711883545,
+      "result": {
+        "running_time": 1.4876086711883545,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_6_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.5697035789489746,
+      "result": {
+        "running_time": 1.5697035789489746,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_7_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.56437087059021,
+      "result": {
+        "running_time": 1.56437087059021,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_8_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 2.421434164047241,
+      "result": {
+        "running_time": 2.421434164047241,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_9_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.6123433113098145,
+      "result": {
+        "running_time": 1.6123433113098145,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_1_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 0.6296834945678711,
+      "result": {
+        "running_time": 0.6296834945678711,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_2_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.5933451652526855,
+      "result": {
+        "running_time": 1.5933451652526855,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_3_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.44130277633667,
+      "result": {
+        "running_time": 1.44130277633667,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_4_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.4267942905426025,
+      "result": {
+        "running_time": 1.4267942905426025,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_5_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.437373399734497,
+      "result": {
+        "running_time": 1.437373399734497,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_6_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.5282104015350342,
+      "result": {
+        "running_time": 1.5282104015350342,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_7_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.509324073791504,
+      "result": {
+        "running_time": 1.509324073791504,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_8_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.4515471458435059,
+      "result": {
+        "running_time": 1.4515471458435059,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_9_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.4128999710083008,
+      "result": {
+        "running_time": 1.4128999710083008,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_1_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.437098503112793,
+      "result": {
+        "running_time": 1.437098503112793,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_2_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.425079584121704,
+      "result": {
+        "running_time": 1.425079584121704,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_3_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.4259264469146729,
+      "result": {
+        "running_time": 1.4259264469146729,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_4_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.392526626586914,
+      "result": {
+        "running_time": 1.392526626586914,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_5_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.5095672607421875,
+      "result": {
+        "running_time": 1.5095672607421875,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_6_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 0.6347827911376953,
+      "result": {
+        "running_time": 0.6347827911376953,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_7_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 0.6561305522918701,
+      "result": {
+        "running_time": 0.6561305522918701,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_8_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.398007869720459,
+      "result": {
+        "running_time": 1.398007869720459,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_5_9_batch_2000.onnx|vnnlib/prop_4.vnnlib|116": {
+      "time": 1.3790020942687988,
+      "result": {
+        "running_time": 1.3790020942687988,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_1_batch_2000.onnx|vnnlib/prop_5.vnnlib|116": {
+      "time": 2.262632369995117,
+      "result": {
+        "running_time": 2.262632369995117,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_1_batch_2000.onnx|vnnlib/prop_6.vnnlib|116": {
+      "time": 2.461392402648926,
+      "result": {
+        "running_time": 2.461392402648926,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_1_9_batch_2000.onnx|vnnlib/prop_7.vnnlib|116": {
+      "time": 0.7649505138397217,
+      "result": {
+        "running_time": 0.7649505138397217,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_2_9_batch_2000.onnx|vnnlib/prop_8.vnnlib|116": {
+      "time": 0.7120332717895508,
+      "result": {
+        "running_time": 0.7120332717895508,
+        "result": "sat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_3_3_batch_2000.onnx|vnnlib/prop_9.vnnlib|116": {
+      "time": 2.024184226989746,
+      "result": {
+        "running_time": 2.024184226989746,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    },
+    "onnx/ACASXU_run2a_4_5_batch_2000.onnx|vnnlib/prop_10.vnnlib|116": {
+      "time": 1.7596514225006104,
+      "result": {
+        "running_time": 1.7596514225006104,
+        "result": "unsat",
+        "config_hash": -6678415074660855969
+      }
+    }
+  }
+}

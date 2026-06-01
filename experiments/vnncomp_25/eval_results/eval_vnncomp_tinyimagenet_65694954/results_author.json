@@ -1,0 +1,1808 @@
+{
+  "instances": [
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1126_sidx_4974_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6827_sidx_2613_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7943_sidx_6299_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9558_sidx_6082_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2341_sidx_4149_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5478_sidx_174_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9262_sidx_880_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6252_sidx_9972_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2146_sidx_298_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_538_sidx_2467_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5134_sidx_3767_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9535_sidx_6151_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_253_sidx_4834_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5673_sidx_6615_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1459_sidx_443_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_551_sidx_6748_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4526_sidx_9254_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2063_sidx_8156_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_879_sidx_6242_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_247_sidx_1124_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2582_sidx_5386_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2936_sidx_7810_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1175_sidx_7775_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7365_sidx_3284_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8684_sidx_9001_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1706_sidx_4932_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2755_sidx_193_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9584_sidx_3691_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9079_sidx_5823_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1135_sidx_1928_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1359_sidx_7221_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5683_sidx_1212_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1615_sidx_1065_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_288_sidx_5531_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6546_sidx_3168_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2475_sidx_523_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9476_sidx_5602_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3782_sidx_1103_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4463_sidx_4146_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8257_sidx_5574_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4438_sidx_6486_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_484_sidx_161_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9611_sidx_7725_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3429_sidx_4578_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5685_sidx_8755_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5257_sidx_5727_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9437_sidx_5480_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4500_sidx_6717_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4871_sidx_7562_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2210_sidx_992_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1651_sidx_3548_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7183_sidx_4731_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_647_sidx_9608_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9992_sidx_5063_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3543_sidx_5527_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2045_sidx_7367_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7542_sidx_9873_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5743_sidx_6569_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5427_sidx_8226_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1496_sidx_9465_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_600_sidx_4087_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6618_sidx_5022_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6036_sidx_4672_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3375_sidx_5824_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4327_sidx_7050_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4171_sidx_705_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3677_sidx_3123_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1093_sidx_4490_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7473_sidx_6046_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6049_sidx_4719_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7525_sidx_3725_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9729_sidx_1662_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6412_sidx_6140_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1024_sidx_5112_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5634_sidx_9441_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4004_sidx_9594_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6628_sidx_8822_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9025_sidx_9203_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2798_sidx_4910_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4776_sidx_19_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7152_sidx_4185_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9656_sidx_451_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4244_sidx_8624_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4599_sidx_738_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7749_sidx_8253_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8310_sidx_4525_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3328_sidx_278_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6228_sidx_7979_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7847_sidx_9927_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8756_sidx_3958_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2511_sidx_5059_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2575_sidx_1066_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3574_sidx_9710_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3437_sidx_2708_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4024_sidx_4810_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8698_sidx_4012_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4674_sidx_6718_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9569_sidx_8561_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3533_sidx_4891_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5129_sidx_3656_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4686_sidx_8792_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4869_sidx_6523_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8651_sidx_6574_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4225_sidx_3038_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1718_sidx_4924_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6957_sidx_1178_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7209_sidx_9753_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4867_sidx_5259_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_140_sidx_7259_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8042_sidx_9227_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_216_sidx_6006_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_580_sidx_8894_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6458_sidx_4978_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_291_sidx_2370_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_62_sidx_313_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9875_sidx_1510_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4944_sidx_932_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4528_sidx_911_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7689_sidx_3205_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3558_sidx_7280_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7277_sidx_8835_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7946_sidx_1068_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7889_sidx_4249_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7600_sidx_1132_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_259_sidx_1412_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_683_sidx_2348_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9940_sidx_5174_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_164_sidx_1090_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8372_sidx_8419_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7403_sidx_8686_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9600_sidx_3536_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7390_sidx_2694_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3115_sidx_671_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4472_sidx_9477_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7575_sidx_6502_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8472_sidx_7499_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7883_sidx_4184_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6679_sidx_8279_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7762_sidx_3616_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7538_sidx_5076_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4513_sidx_5588_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3110_sidx_1017_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6863_sidx_8059_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3553_sidx_3392_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5232_sidx_8001_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9840_sidx_3444_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8887_sidx_8800_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4260_sidx_5004_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3416_sidx_7951_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3098_sidx_9528_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9271_sidx_575_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4330_sidx_3504_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9215_sidx_4878_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2493_sidx_4209_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5701_sidx_7560_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6773_sidx_7001_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_670_sidx_7171_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9419_sidx_9984_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5442_sidx_6087_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9825_sidx_6883_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5676_sidx_9851_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3452_sidx_862_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1142_sidx_9106_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_526_sidx_7843_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2310_sidx_1923_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9586_sidx_1970_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1759_sidx_3135_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_974_sidx_2976_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3891_sidx_62_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5185_sidx_142_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6996_sidx_1363_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1821_sidx_9700_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4709_sidx_8110_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8444_sidx_2478_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5451_sidx_5891_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5382_sidx_4518_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3139_sidx_2973_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8101_sidx_2821_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1806_sidx_3542_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_233_sidx_127_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8176_sidx_2705_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6311_sidx_8892_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5443_sidx_7316_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8173_sidx_1641_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2594_sidx_7029_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7231_sidx_415_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1435_sidx_655_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8005_sidx_2582_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4057_sidx_8514_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8288_sidx_307_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6362_sidx_7345_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6700_sidx_2455_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3054_sidx_7502_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5922_sidx_1989_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9330_sidx_2275_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_723_sidx_7730_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2647_sidx_2518_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3015_sidx_2719_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6564_sidx_5832_eps_0.0039.vnnlib|100",
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9458_sidx_2592_eps_0.0039.vnnlib|100"
+  ],
+  "std_config": {},
+  "hpo_config": {},
+  "author_config": {
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1126_sidx_4974_eps_0.0039.vnnlib|100": {
+      "time": 8.312270641326904,
+      "result": {
+        "running_time": 8.312270641326904,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6827_sidx_2613_eps_0.0039.vnnlib|100": {
+      "time": 1.6493034362792969,
+      "result": {
+        "running_time": 1.6493034362792969,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7943_sidx_6299_eps_0.0039.vnnlib|100": {
+      "time": 14.00736665725708,
+      "result": {
+        "running_time": 14.00736665725708,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9558_sidx_6082_eps_0.0039.vnnlib|100": {
+      "time": 2.126404285430908,
+      "result": {
+        "running_time": 2.126404285430908,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2341_sidx_4149_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5478_sidx_174_eps_0.0039.vnnlib|100": {
+      "time": 10.268958568572998,
+      "result": {
+        "running_time": 10.268958568572998,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9262_sidx_880_eps_0.0039.vnnlib|100": {
+      "time": 1.916855812072754,
+      "result": {
+        "running_time": 1.916855812072754,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6252_sidx_9972_eps_0.0039.vnnlib|100": {
+      "time": 1.902498483657837,
+      "result": {
+        "running_time": 1.902498483657837,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2146_sidx_298_eps_0.0039.vnnlib|100": {
+      "time": 10.296774864196777,
+      "result": {
+        "running_time": 10.296774864196777,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_538_sidx_2467_eps_0.0039.vnnlib|100": {
+      "time": 4.141761541366577,
+      "result": {
+        "running_time": 4.141761541366577,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5134_sidx_3767_eps_0.0039.vnnlib|100": {
+      "time": 2.4143104553222656,
+      "result": {
+        "running_time": 2.4143104553222656,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9535_sidx_6151_eps_0.0039.vnnlib|100": {
+      "time": 7.314745664596558,
+      "result": {
+        "running_time": 7.314745664596558,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_253_sidx_4834_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5673_sidx_6615_eps_0.0039.vnnlib|100": {
+      "time": 3.5021860599517822,
+      "result": {
+        "running_time": 3.5021860599517822,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1459_sidx_443_eps_0.0039.vnnlib|100": {
+      "time": 4.5910303592681885,
+      "result": {
+        "running_time": 4.5910303592681885,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_551_sidx_6748_eps_0.0039.vnnlib|100": {
+      "time": 7.764986753463745,
+      "result": {
+        "running_time": 7.764986753463745,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4526_sidx_9254_eps_0.0039.vnnlib|100": {
+      "time": 8.966588973999023,
+      "result": {
+        "running_time": 8.966588973999023,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2063_sidx_8156_eps_0.0039.vnnlib|100": {
+      "time": 7.006211757659912,
+      "result": {
+        "running_time": 7.006211757659912,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_879_sidx_6242_eps_0.0039.vnnlib|100": {
+      "time": 6.255262136459351,
+      "result": {
+        "running_time": 6.255262136459351,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_247_sidx_1124_eps_0.0039.vnnlib|100": {
+      "time": 8.857274770736694,
+      "result": {
+        "running_time": 8.857274770736694,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2582_sidx_5386_eps_0.0039.vnnlib|100": {
+      "time": 11.294733047485352,
+      "result": {
+        "running_time": 11.294733047485352,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2936_sidx_7810_eps_0.0039.vnnlib|100": {
+      "time": 16.940775871276855,
+      "result": {
+        "running_time": 16.940775871276855,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1175_sidx_7775_eps_0.0039.vnnlib|100": {
+      "time": 20.475083827972412,
+      "result": {
+        "running_time": 20.475083827972412,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7365_sidx_3284_eps_0.0039.vnnlib|100": {
+      "time": 2.2494726181030273,
+      "result": {
+        "running_time": 2.2494726181030273,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8684_sidx_9001_eps_0.0039.vnnlib|100": {
+      "time": 8.778599262237549,
+      "result": {
+        "running_time": 8.778599262237549,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1706_sidx_4932_eps_0.0039.vnnlib|100": {
+      "time": 11.451054811477661,
+      "result": {
+        "running_time": 11.451054811477661,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2755_sidx_193_eps_0.0039.vnnlib|100": {
+      "time": 16.828284978866577,
+      "result": {
+        "running_time": 16.828284978866577,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9584_sidx_3691_eps_0.0039.vnnlib|100": {
+      "time": 3.9256534576416016,
+      "result": {
+        "running_time": 3.9256534576416016,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9079_sidx_5823_eps_0.0039.vnnlib|100": {
+      "time": 10.837308168411255,
+      "result": {
+        "running_time": 10.837308168411255,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1135_sidx_1928_eps_0.0039.vnnlib|100": {
+      "time": 1.9535882472991943,
+      "result": {
+        "running_time": 1.9535882472991943,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1359_sidx_7221_eps_0.0039.vnnlib|100": {
+      "time": 6.80627179145813,
+      "result": {
+        "running_time": 6.80627179145813,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5683_sidx_1212_eps_0.0039.vnnlib|100": {
+      "time": 8.390899181365967,
+      "result": {
+        "running_time": 8.390899181365967,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1615_sidx_1065_eps_0.0039.vnnlib|100": {
+      "time": 2.0148308277130127,
+      "result": {
+        "running_time": 2.0148308277130127,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_288_sidx_5531_eps_0.0039.vnnlib|100": {
+      "time": 4.032086610794067,
+      "result": {
+        "running_time": 4.032086610794067,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6546_sidx_3168_eps_0.0039.vnnlib|100": {
+      "time": 31.68163299560547,
+      "result": {
+        "running_time": 31.68163299560547,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2475_sidx_523_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9476_sidx_5602_eps_0.0039.vnnlib|100": {
+      "time": 4.3967320919036865,
+      "result": {
+        "running_time": 4.3967320919036865,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3782_sidx_1103_eps_0.0039.vnnlib|100": {
+      "time": 10.737467765808105,
+      "result": {
+        "running_time": 10.737467765808105,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4463_sidx_4146_eps_0.0039.vnnlib|100": {
+      "time": 1.9524188041687012,
+      "result": {
+        "running_time": 1.9524188041687012,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8257_sidx_5574_eps_0.0039.vnnlib|100": {
+      "time": 9.964541912078857,
+      "result": {
+        "running_time": 9.964541912078857,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4438_sidx_6486_eps_0.0039.vnnlib|100": {
+      "time": 3.8519065380096436,
+      "result": {
+        "running_time": 3.8519065380096436,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_484_sidx_161_eps_0.0039.vnnlib|100": {
+      "time": 12.34276556968689,
+      "result": {
+        "running_time": 12.34276556968689,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9611_sidx_7725_eps_0.0039.vnnlib|100": {
+      "time": 6.630014657974243,
+      "result": {
+        "running_time": 6.630014657974243,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3429_sidx_4578_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5685_sidx_8755_eps_0.0039.vnnlib|100": {
+      "time": 3.7072017192840576,
+      "result": {
+        "running_time": 3.7072017192840576,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5257_sidx_5727_eps_0.0039.vnnlib|100": {
+      "time": 12.472423315048218,
+      "result": {
+        "running_time": 12.472423315048218,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9437_sidx_5480_eps_0.0039.vnnlib|100": {
+      "time": 2.321937084197998,
+      "result": {
+        "running_time": 2.321937084197998,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4500_sidx_6717_eps_0.0039.vnnlib|100": {
+      "time": 7.0261735916137695,
+      "result": {
+        "running_time": 7.0261735916137695,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4871_sidx_7562_eps_0.0039.vnnlib|100": {
+      "time": 8.38467812538147,
+      "result": {
+        "running_time": 8.38467812538147,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2210_sidx_992_eps_0.0039.vnnlib|100": {
+      "time": 3.335444927215576,
+      "result": {
+        "running_time": 3.335444927215576,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1651_sidx_3548_eps_0.0039.vnnlib|100": {
+      "time": 76.84604072570801,
+      "result": {
+        "running_time": 76.84604072570801,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7183_sidx_4731_eps_0.0039.vnnlib|100": {
+      "time": 7.721087217330933,
+      "result": {
+        "running_time": 7.721087217330933,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_647_sidx_9608_eps_0.0039.vnnlib|100": {
+      "time": 4.26269793510437,
+      "result": {
+        "running_time": 4.26269793510437,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9992_sidx_5063_eps_0.0039.vnnlib|100": {
+      "time": 1.9872808456420898,
+      "result": {
+        "running_time": 1.9872808456420898,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3543_sidx_5527_eps_0.0039.vnnlib|100": {
+      "time": 1.8246679306030273,
+      "result": {
+        "running_time": 1.8246679306030273,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2045_sidx_7367_eps_0.0039.vnnlib|100": {
+      "time": 8.203068494796753,
+      "result": {
+        "running_time": 8.203068494796753,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7542_sidx_9873_eps_0.0039.vnnlib|100": {
+      "time": 47.248738527297974,
+      "result": {
+        "running_time": 47.248738527297974,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5743_sidx_6569_eps_0.0039.vnnlib|100": {
+      "time": 6.565022230148315,
+      "result": {
+        "running_time": 6.565022230148315,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5427_sidx_8226_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1496_sidx_9465_eps_0.0039.vnnlib|100": {
+      "time": 6.819684028625488,
+      "result": {
+        "running_time": 6.819684028625488,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_600_sidx_4087_eps_0.0039.vnnlib|100": {
+      "time": 2.065399408340454,
+      "result": {
+        "running_time": 2.065399408340454,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6618_sidx_5022_eps_0.0039.vnnlib|100": {
+      "time": 4.3180859088897705,
+      "result": {
+        "running_time": 4.3180859088897705,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6036_sidx_4672_eps_0.0039.vnnlib|100": {
+      "time": 1.9190356731414795,
+      "result": {
+        "running_time": 1.9190356731414795,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3375_sidx_5824_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4327_sidx_7050_eps_0.0039.vnnlib|100": {
+      "time": 7.021016359329224,
+      "result": {
+        "running_time": 7.021016359329224,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4171_sidx_705_eps_0.0039.vnnlib|100": {
+      "time": 2.33622407913208,
+      "result": {
+        "running_time": 2.33622407913208,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3677_sidx_3123_eps_0.0039.vnnlib|100": {
+      "time": 7.114886522293091,
+      "result": {
+        "running_time": 7.114886522293091,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1093_sidx_4490_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7473_sidx_6046_eps_0.0039.vnnlib|100": {
+      "time": 8.810543298721313,
+      "result": {
+        "running_time": 8.810543298721313,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6049_sidx_4719_eps_0.0039.vnnlib|100": {
+      "time": 2.4778571128845215,
+      "result": {
+        "running_time": 2.4778571128845215,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7525_sidx_3725_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9729_sidx_1662_eps_0.0039.vnnlib|100": {
+      "time": 4.149740934371948,
+      "result": {
+        "running_time": 4.149740934371948,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6412_sidx_6140_eps_0.0039.vnnlib|100": {
+      "time": 13.926654577255249,
+      "result": {
+        "running_time": 13.926654577255249,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1024_sidx_5112_eps_0.0039.vnnlib|100": {
+      "time": 1.7316136360168457,
+      "result": {
+        "running_time": 1.7316136360168457,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5634_sidx_9441_eps_0.0039.vnnlib|100": {
+      "time": 4.244900465011597,
+      "result": {
+        "running_time": 4.244900465011597,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4004_sidx_9594_eps_0.0039.vnnlib|100": {
+      "time": 6.888287305831909,
+      "result": {
+        "running_time": 6.888287305831909,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6628_sidx_8822_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9025_sidx_9203_eps_0.0039.vnnlib|100": {
+      "time": 1.6436617374420166,
+      "result": {
+        "running_time": 1.6436617374420166,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2798_sidx_4910_eps_0.0039.vnnlib|100": {
+      "time": 8.889785289764404,
+      "result": {
+        "running_time": 8.889785289764404,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4776_sidx_19_eps_0.0039.vnnlib|100": {
+      "time": 3.9480416774749756,
+      "result": {
+        "running_time": 3.9480416774749756,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7152_sidx_4185_eps_0.0039.vnnlib|100": {
+      "time": 13.139206171035767,
+      "result": {
+        "running_time": 13.139206171035767,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9656_sidx_451_eps_0.0039.vnnlib|100": {
+      "time": 3.872724771499634,
+      "result": {
+        "running_time": 3.872724771499634,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4244_sidx_8624_eps_0.0039.vnnlib|100": {
+      "time": 7.149396657943726,
+      "result": {
+        "running_time": 7.149396657943726,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4599_sidx_738_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7749_sidx_8253_eps_0.0039.vnnlib|100": {
+      "time": 3.8302175998687744,
+      "result": {
+        "running_time": 3.8302175998687744,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8310_sidx_4525_eps_0.0039.vnnlib|100": {
+      "time": 1.9634530544281006,
+      "result": {
+        "running_time": 1.9634530544281006,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3328_sidx_278_eps_0.0039.vnnlib|100": {
+      "time": 6.3820414543151855,
+      "result": {
+        "running_time": 6.3820414543151855,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6228_sidx_7979_eps_0.0039.vnnlib|100": {
+      "time": 1.81612229347229,
+      "result": {
+        "running_time": 1.81612229347229,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7847_sidx_9927_eps_0.0039.vnnlib|100": {
+      "time": 7.922133684158325,
+      "result": {
+        "running_time": 7.922133684158325,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8756_sidx_3958_eps_0.0039.vnnlib|100": {
+      "time": 7.877046823501587,
+      "result": {
+        "running_time": 7.877046823501587,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2511_sidx_5059_eps_0.0039.vnnlib|100": {
+      "time": 2.011082887649536,
+      "result": {
+        "running_time": 2.011082887649536,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2575_sidx_1066_eps_0.0039.vnnlib|100": {
+      "time": 8.288109540939331,
+      "result": {
+        "running_time": 8.288109540939331,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3574_sidx_9710_eps_0.0039.vnnlib|100": {
+      "time": 33.316532373428345,
+      "result": {
+        "running_time": 33.316532373428345,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3437_sidx_2708_eps_0.0039.vnnlib|100": {
+      "time": 2.3926286697387695,
+      "result": {
+        "running_time": 2.3926286697387695,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4024_sidx_4810_eps_0.0039.vnnlib|100": {
+      "time": 11.018012046813965,
+      "result": {
+        "running_time": 11.018012046813965,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8698_sidx_4012_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4674_sidx_6718_eps_0.0039.vnnlib|100": {
+      "time": 6.770794153213501,
+      "result": {
+        "running_time": 6.770794153213501,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9569_sidx_8561_eps_0.0039.vnnlib|100": {
+      "time": 88.87425327301025,
+      "result": {
+        "running_time": 88.87425327301025,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3533_sidx_4891_eps_0.0039.vnnlib|100": {
+      "time": 12.634061574935913,
+      "result": {
+        "running_time": 12.634061574935913,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5129_sidx_3656_eps_0.0039.vnnlib|100": {
+      "time": 3.5698678493499756,
+      "result": {
+        "running_time": 3.5698678493499756,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4686_sidx_8792_eps_0.0039.vnnlib|100": {
+      "time": 8.90313458442688,
+      "result": {
+        "running_time": 8.90313458442688,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4869_sidx_6523_eps_0.0039.vnnlib|100": {
+      "time": 11.272023916244507,
+      "result": {
+        "running_time": 11.272023916244507,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8651_sidx_6574_eps_0.0039.vnnlib|100": {
+      "time": 7.796178579330444,
+      "result": {
+        "running_time": 7.796178579330444,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4225_sidx_3038_eps_0.0039.vnnlib|100": {
+      "time": 1.9640834331512451,
+      "result": {
+        "running_time": 1.9640834331512451,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1718_sidx_4924_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6957_sidx_1178_eps_0.0039.vnnlib|100": {
+      "time": 20.15228533744812,
+      "result": {
+        "running_time": 20.15228533744812,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7209_sidx_9753_eps_0.0039.vnnlib|100": {
+      "time": 6.800466299057007,
+      "result": {
+        "running_time": 6.800466299057007,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4867_sidx_5259_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_140_sidx_7259_eps_0.0039.vnnlib|100": {
+      "time": 5.922832012176514,
+      "result": {
+        "running_time": 5.922832012176514,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8042_sidx_9227_eps_0.0039.vnnlib|100": {
+      "time": 12.512903213500977,
+      "result": {
+        "running_time": 12.512903213500977,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_216_sidx_6006_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_580_sidx_8894_eps_0.0039.vnnlib|100": {
+      "time": 4.379706621170044,
+      "result": {
+        "running_time": 4.379706621170044,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6458_sidx_4978_eps_0.0039.vnnlib|100": {
+      "time": 7.640408039093018,
+      "result": {
+        "running_time": 7.640408039093018,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_291_sidx_2370_eps_0.0039.vnnlib|100": {
+      "time": 7.177168369293213,
+      "result": {
+        "running_time": 7.177168369293213,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_62_sidx_313_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9875_sidx_1510_eps_0.0039.vnnlib|100": {
+      "time": 8.122859001159668,
+      "result": {
+        "running_time": 8.122859001159668,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4944_sidx_932_eps_0.0039.vnnlib|100": {
+      "time": 2.498765468597412,
+      "result": {
+        "running_time": 2.498765468597412,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4528_sidx_911_eps_0.0039.vnnlib|100": {
+      "time": 7.7728307247161865,
+      "result": {
+        "running_time": 7.7728307247161865,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7689_sidx_3205_eps_0.0039.vnnlib|100": {
+      "time": 6.451539993286133,
+      "result": {
+        "running_time": 6.451539993286133,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3558_sidx_7280_eps_0.0039.vnnlib|100": {
+      "time": 7.757307052612305,
+      "result": {
+        "running_time": 7.757307052612305,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7277_sidx_8835_eps_0.0039.vnnlib|100": {
+      "time": 2.642369508743286,
+      "result": {
+        "running_time": 2.642369508743286,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7946_sidx_1068_eps_0.0039.vnnlib|100": {
+      "time": 5.395607948303223,
+      "result": {
+        "running_time": 5.395607948303223,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7889_sidx_4249_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7600_sidx_1132_eps_0.0039.vnnlib|100": {
+      "time": 7.094263076782227,
+      "result": {
+        "running_time": 7.094263076782227,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_259_sidx_1412_eps_0.0039.vnnlib|100": {
+      "time": 4.084836483001709,
+      "result": {
+        "running_time": 4.084836483001709,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_683_sidx_2348_eps_0.0039.vnnlib|100": {
+      "time": 2.2604172229766846,
+      "result": {
+        "running_time": 2.2604172229766846,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9940_sidx_5174_eps_0.0039.vnnlib|100": {
+      "time": 7.631909370422363,
+      "result": {
+        "running_time": 7.631909370422363,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_164_sidx_1090_eps_0.0039.vnnlib|100": {
+      "time": 9.363073587417603,
+      "result": {
+        "running_time": 9.363073587417603,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8372_sidx_8419_eps_0.0039.vnnlib|100": {
+      "time": 9.365413904190063,
+      "result": {
+        "running_time": 9.365413904190063,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7403_sidx_8686_eps_0.0039.vnnlib|100": {
+      "time": 8.383422613143921,
+      "result": {
+        "running_time": 8.383422613143921,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9600_sidx_3536_eps_0.0039.vnnlib|100": {
+      "time": 7.7034502029418945,
+      "result": {
+        "running_time": 7.7034502029418945,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7390_sidx_2694_eps_0.0039.vnnlib|100": {
+      "time": 40.22549843788147,
+      "result": {
+        "running_time": 40.22549843788147,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3115_sidx_671_eps_0.0039.vnnlib|100": {
+      "time": 6.9734437465667725,
+      "result": {
+        "running_time": 6.9734437465667725,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4472_sidx_9477_eps_0.0039.vnnlib|100": {
+      "time": 11.40045976638794,
+      "result": {
+        "running_time": 11.40045976638794,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7575_sidx_6502_eps_0.0039.vnnlib|100": {
+      "time": 10.50934648513794,
+      "result": {
+        "running_time": 10.50934648513794,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8472_sidx_7499_eps_0.0039.vnnlib|100": {
+      "time": 6.8923797607421875,
+      "result": {
+        "running_time": 6.8923797607421875,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7883_sidx_4184_eps_0.0039.vnnlib|100": {
+      "time": 6.885766506195068,
+      "result": {
+        "running_time": 6.885766506195068,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6679_sidx_8279_eps_0.0039.vnnlib|100": {
+      "time": 6.707447290420532,
+      "result": {
+        "running_time": 6.707447290420532,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7762_sidx_3616_eps_0.0039.vnnlib|100": {
+      "time": 9.57771372795105,
+      "result": {
+        "running_time": 9.57771372795105,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7538_sidx_5076_eps_0.0039.vnnlib|100": {
+      "time": 9.237017631530762,
+      "result": {
+        "running_time": 9.237017631530762,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4513_sidx_5588_eps_0.0039.vnnlib|100": {
+      "time": 7.071620464324951,
+      "result": {
+        "running_time": 7.071620464324951,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3110_sidx_1017_eps_0.0039.vnnlib|100": {
+      "time": 9.809193134307861,
+      "result": {
+        "running_time": 9.809193134307861,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6863_sidx_8059_eps_0.0039.vnnlib|100": {
+      "time": 9.809184551239014,
+      "result": {
+        "running_time": 9.809184551239014,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3553_sidx_3392_eps_0.0039.vnnlib|100": {
+      "time": 2.1531271934509277,
+      "result": {
+        "running_time": 2.1531271934509277,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5232_sidx_8001_eps_0.0039.vnnlib|100": {
+      "time": 8.262709617614746,
+      "result": {
+        "running_time": 8.262709617614746,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9840_sidx_3444_eps_0.0039.vnnlib|100": {
+      "time": 16.177069902420044,
+      "result": {
+        "running_time": 16.177069902420044,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8887_sidx_8800_eps_0.0039.vnnlib|100": {
+      "time": 1.6693003177642822,
+      "result": {
+        "running_time": 1.6693003177642822,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4260_sidx_5004_eps_0.0039.vnnlib|100": {
+      "time": 13.114482879638672,
+      "result": {
+        "running_time": 13.114482879638672,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3416_sidx_7951_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3098_sidx_9528_eps_0.0039.vnnlib|100": {
+      "time": 13.390788793563843,
+      "result": {
+        "running_time": 13.390788793563843,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9271_sidx_575_eps_0.0039.vnnlib|100": {
+      "time": 2.113802909851074,
+      "result": {
+        "running_time": 2.113802909851074,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4330_sidx_3504_eps_0.0039.vnnlib|100": {
+      "time": 6.958802938461304,
+      "result": {
+        "running_time": 6.958802938461304,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9215_sidx_4878_eps_0.0039.vnnlib|100": {
+      "time": 18.051421880722046,
+      "result": {
+        "running_time": 18.051421880722046,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2493_sidx_4209_eps_0.0039.vnnlib|100": {
+      "time": 1.8693785667419434,
+      "result": {
+        "running_time": 1.8693785667419434,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5701_sidx_7560_eps_0.0039.vnnlib|100": {
+      "time": 7.9349188804626465,
+      "result": {
+        "running_time": 7.9349188804626465,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6773_sidx_7001_eps_0.0039.vnnlib|100": {
+      "time": 1.6330583095550537,
+      "result": {
+        "running_time": 1.6330583095550537,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_670_sidx_7171_eps_0.0039.vnnlib|100": {
+      "time": 9.880087852478027,
+      "result": {
+        "running_time": 9.880087852478027,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9419_sidx_9984_eps_0.0039.vnnlib|100": {
+      "time": 6.1100828647613525,
+      "result": {
+        "running_time": 6.1100828647613525,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5442_sidx_6087_eps_0.0039.vnnlib|100": {
+      "time": 10.714558124542236,
+      "result": {
+        "running_time": 10.714558124542236,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9825_sidx_6883_eps_0.0039.vnnlib|100": {
+      "time": 2.078643560409546,
+      "result": {
+        "running_time": 2.078643560409546,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5676_sidx_9851_eps_0.0039.vnnlib|100": {
+      "time": 3.9381561279296875,
+      "result": {
+        "running_time": 3.9381561279296875,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3452_sidx_862_eps_0.0039.vnnlib|100": {
+      "time": 2.0928313732147217,
+      "result": {
+        "running_time": 2.0928313732147217,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1142_sidx_9106_eps_0.0039.vnnlib|100": {
+      "time": 7.313209533691406,
+      "result": {
+        "running_time": 7.313209533691406,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_526_sidx_7843_eps_0.0039.vnnlib|100": {
+      "time": 4.5175395011901855,
+      "result": {
+        "running_time": 4.5175395011901855,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2310_sidx_1923_eps_0.0039.vnnlib|100": {
+      "time": 1.99666166305542,
+      "result": {
+        "running_time": 1.99666166305542,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9586_sidx_1970_eps_0.0039.vnnlib|100": {
+      "time": 7.473794221878052,
+      "result": {
+        "running_time": 7.473794221878052,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1759_sidx_3135_eps_0.0039.vnnlib|100": {
+      "time": 7.1697399616241455,
+      "result": {
+        "running_time": 7.1697399616241455,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_974_sidx_2976_eps_0.0039.vnnlib|100": {
+      "time": 15.88593077659607,
+      "result": {
+        "running_time": 15.88593077659607,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3891_sidx_62_eps_0.0039.vnnlib|100": {
+      "time": 6.488375663757324,
+      "result": {
+        "running_time": 6.488375663757324,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5185_sidx_142_eps_0.0039.vnnlib|100": {
+      "time": 7.994036912918091,
+      "result": {
+        "running_time": 7.994036912918091,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6996_sidx_1363_eps_0.0039.vnnlib|100": {
+      "time": 4.4818336963653564,
+      "result": {
+        "running_time": 4.4818336963653564,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1821_sidx_9700_eps_0.0039.vnnlib|100": {
+      "time": 10.552807092666626,
+      "result": {
+        "running_time": 10.552807092666626,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4709_sidx_8110_eps_0.0039.vnnlib|100": {
+      "time": 3.878720283508301,
+      "result": {
+        "running_time": 3.878720283508301,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8444_sidx_2478_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5451_sidx_5891_eps_0.0039.vnnlib|100": {
+      "time": 7.668481826782227,
+      "result": {
+        "running_time": 7.668481826782227,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5382_sidx_4518_eps_0.0039.vnnlib|100": {
+      "time": 12.431140661239624,
+      "result": {
+        "running_time": 12.431140661239624,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3139_sidx_2973_eps_0.0039.vnnlib|100": {
+      "time": 8.036073446273804,
+      "result": {
+        "running_time": 8.036073446273804,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8101_sidx_2821_eps_0.0039.vnnlib|100": {
+      "time": 4.641040325164795,
+      "result": {
+        "running_time": 4.641040325164795,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1806_sidx_3542_eps_0.0039.vnnlib|100": {
+      "time": 8.754639387130737,
+      "result": {
+        "running_time": 8.754639387130737,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_233_sidx_127_eps_0.0039.vnnlib|100": {
+      "time": 12.498709678649902,
+      "result": {
+        "running_time": 12.498709678649902,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8176_sidx_2705_eps_0.0039.vnnlib|100": {
+      "time": 10.702203512191772,
+      "result": {
+        "running_time": 10.702203512191772,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6311_sidx_8892_eps_0.0039.vnnlib|100": {
+      "time": 3.6639816761016846,
+      "result": {
+        "running_time": 3.6639816761016846,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5443_sidx_7316_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8173_sidx_1641_eps_0.0039.vnnlib|100": {
+      "time": 19.192827701568604,
+      "result": {
+        "running_time": 19.192827701568604,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2594_sidx_7029_eps_0.0039.vnnlib|100": {
+      "time": 10.699322700500488,
+      "result": {
+        "running_time": 10.699322700500488,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_7231_sidx_415_eps_0.0039.vnnlib|100": {
+      "time": 2.2715790271759033,
+      "result": {
+        "running_time": 2.2715790271759033,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_1435_sidx_655_eps_0.0039.vnnlib|100": {
+      "time": 7.083781003952026,
+      "result": {
+        "running_time": 7.083781003952026,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8005_sidx_2582_eps_0.0039.vnnlib|100": {
+      "time": 13.558021068572998,
+      "result": {
+        "running_time": 13.558021068572998,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_4057_sidx_8514_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_8288_sidx_307_eps_0.0039.vnnlib|100": {
+      "time": 2.8065712451934814,
+      "result": {
+        "running_time": 2.8065712451934814,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6362_sidx_7345_eps_0.0039.vnnlib|100": {
+      "time": 3.8614611625671387,
+      "result": {
+        "running_time": 3.8614611625671387,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6700_sidx_2455_eps_0.0039.vnnlib|100": {
+      "time": 9.250984907150269,
+      "result": {
+        "running_time": 9.250984907150269,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3054_sidx_7502_eps_0.0039.vnnlib|100": {
+      "time": 2.5275309085845947,
+      "result": {
+        "running_time": 2.5275309085845947,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_5922_sidx_1989_eps_0.0039.vnnlib|100": {
+      "time": 2.3509740829467773,
+      "result": {
+        "running_time": 2.3509740829467773,
+        "result": "sat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9330_sidx_2275_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_723_sidx_7730_eps_0.0039.vnnlib|100": {
+      "time": 13.602949142456055,
+      "result": {
+        "running_time": 13.602949142456055,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_2647_sidx_2518_eps_0.0039.vnnlib|100": {
+      "time": 6.1802637577056885,
+      "result": {
+        "running_time": 6.1802637577056885,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_3015_sidx_2719_eps_0.0039.vnnlib|100": {
+      "time": 1.9701151847839355,
+      "result": {
+        "running_time": 1.9701151847839355,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_6564_sidx_5832_eps_0.0039.vnnlib|100": {
+      "time": 1000.0,
+      "result": {
+        "running_time": 1000.0,
+        "result": "timeout",
+        "config_hash": 1250564277684988705
+      }
+    },
+    "onnx/TinyImageNet_resnet_medium.onnx|vnnlib/TinyImageNet_resnet_medium_prop_idx_9458_sidx_2592_eps_0.0039.vnnlib|100": {
+      "time": 95.70834875106812,
+      "result": {
+        "running_time": 95.70834875106812,
+        "result": "unsat",
+        "config_hash": 1250564277684988705
+      }
+    }
+  }
+}

@@ -1,0 +1,1628 @@
+{
+  "instances": [
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img0.vnnlib|30",
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img0.vnnlib|30",
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img0.vnnlib|30",
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img1.vnnlib|30",
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img1.vnnlib|30",
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img1.vnnlib|30",
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img2.vnnlib|30",
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img2.vnnlib|30",
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img2.vnnlib|30",
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img3.vnnlib|30",
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img3.vnnlib|30",
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img3.vnnlib|30",
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img4.vnnlib|30",
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img4.vnnlib|30",
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img4.vnnlib|30",
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img5.vnnlib|30",
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img5.vnnlib|30",
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img5.vnnlib|30",
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img6.vnnlib|30",
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img6.vnnlib|30",
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img6.vnnlib|30",
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img7.vnnlib|30",
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img7.vnnlib|30",
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img7.vnnlib|30",
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img8.vnnlib|30",
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img8.vnnlib|30",
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img8.vnnlib|30",
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img9.vnnlib|30",
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img9.vnnlib|30",
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img9.vnnlib|30",
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img10.vnnlib|30",
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img10.vnnlib|30",
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img10.vnnlib|30",
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img11.vnnlib|30",
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img11.vnnlib|30",
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img11.vnnlib|30",
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img13.vnnlib|30",
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img13.vnnlib|30",
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img13.vnnlib|30",
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img14.vnnlib|30",
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img14.vnnlib|30",
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img14.vnnlib|30",
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img15.vnnlib|30",
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img15.vnnlib|30",
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img15.vnnlib|30",
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img16.vnnlib|30",
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img16.vnnlib|30",
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img16.vnnlib|30",
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img17.vnnlib|30",
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img17.vnnlib|30",
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img17.vnnlib|30",
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img18.vnnlib|30",
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img18.vnnlib|30",
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img18.vnnlib|30",
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img19.vnnlib|30",
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img19.vnnlib|30",
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img19.vnnlib|30",
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img20.vnnlib|30",
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img20.vnnlib|30",
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img20.vnnlib|30",
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img14.vnnlib|30",
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img14.vnnlib|30",
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img14.vnnlib|30",
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img130.vnnlib|30",
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img130.vnnlib|30",
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img130.vnnlib|30",
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img137.vnnlib|30",
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img137.vnnlib|30",
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img137.vnnlib|30",
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img153.vnnlib|30",
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img153.vnnlib|30",
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img153.vnnlib|30",
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img164.vnnlib|30",
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img164.vnnlib|30",
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img164.vnnlib|30",
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img182.vnnlib|30",
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img182.vnnlib|30",
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img182.vnnlib|30",
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img225.vnnlib|30",
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img225.vnnlib|30",
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img225.vnnlib|30",
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img263.vnnlib|30",
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img263.vnnlib|30",
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img263.vnnlib|30",
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img279.vnnlib|30",
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img279.vnnlib|30",
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img279.vnnlib|30",
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img289.vnnlib|30",
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img289.vnnlib|30",
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img289.vnnlib|30",
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img337.vnnlib|30",
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img337.vnnlib|30",
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img337.vnnlib|30",
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img349.vnnlib|30",
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img349.vnnlib|30",
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img349.vnnlib|30",
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img530.vnnlib|30",
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img530.vnnlib|30",
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img530.vnnlib|30",
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img601.vnnlib|30",
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img601.vnnlib|30",
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img601.vnnlib|30",
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img637.vnnlib|30",
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img637.vnnlib|30",
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img637.vnnlib|30",
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img692.vnnlib|30",
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img692.vnnlib|30",
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img692.vnnlib|30",
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img718.vnnlib|30",
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img718.vnnlib|30",
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img718.vnnlib|30",
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img735.vnnlib|30",
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img735.vnnlib|30",
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img735.vnnlib|30",
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img745.vnnlib|30",
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img745.vnnlib|30",
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img745.vnnlib|30",
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img760.vnnlib|30",
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img760.vnnlib|30",
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img760.vnnlib|30",
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img66.vnnlib|30",
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img66.vnnlib|30",
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img66.vnnlib|30",
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img77.vnnlib|30",
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img77.vnnlib|30",
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img77.vnnlib|30",
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img96.vnnlib|30",
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img96.vnnlib|30",
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img96.vnnlib|30",
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img100.vnnlib|30",
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img100.vnnlib|30",
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img100.vnnlib|30",
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img126.vnnlib|30",
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img126.vnnlib|30",
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img126.vnnlib|30",
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img135.vnnlib|30",
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img135.vnnlib|30",
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img135.vnnlib|30",
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img160.vnnlib|30",
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img160.vnnlib|30",
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img160.vnnlib|30",
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img166.vnnlib|30",
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img166.vnnlib|30",
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img166.vnnlib|30",
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img206.vnnlib|30",
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img206.vnnlib|30",
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img206.vnnlib|30",
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img207.vnnlib|30",
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img207.vnnlib|30",
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img207.vnnlib|30",
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img244.vnnlib|30",
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img244.vnnlib|30",
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img244.vnnlib|30",
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img292.vnnlib|30",
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img292.vnnlib|30",
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img292.vnnlib|30",
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img328.vnnlib|30",
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img328.vnnlib|30",
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img328.vnnlib|30",
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img332.vnnlib|30",
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img332.vnnlib|30",
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img332.vnnlib|30",
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img339.vnnlib|30",
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img339.vnnlib|30",
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img339.vnnlib|30",
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img340.vnnlib|30",
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img340.vnnlib|30",
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img340.vnnlib|30",
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img386.vnnlib|30",
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img386.vnnlib|30",
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img386.vnnlib|30",
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img398.vnnlib|30",
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img398.vnnlib|30",
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img398.vnnlib|30",
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img440.vnnlib|30",
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img440.vnnlib|30",
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img440.vnnlib|30",
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img479.vnnlib|30",
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img479.vnnlib|30",
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img479.vnnlib|30"
+  ],
+  "std_config": {
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img0.vnnlib|30": {
+      "time": 1.4647972583770752,
+      "result": {
+        "running_time": 1.4647972583770752,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img0.vnnlib|30": {
+      "time": 0.7422628402709961,
+      "result": {
+        "running_time": 0.7422628402709961,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img0.vnnlib|30": {
+      "time": 3.116537094116211,
+      "result": {
+        "running_time": 3.116537094116211,
+        "result": "unsat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img1.vnnlib|30": {
+      "time": 2.4092695713043213,
+      "result": {
+        "running_time": 2.4092695713043213,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img1.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img1.vnnlib|30": {
+      "time": 1.955674171447754,
+      "result": {
+        "running_time": 1.955674171447754,
+        "result": "unsat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img2.vnnlib|30": {
+      "time": 0.6111621856689453,
+      "result": {
+        "running_time": 0.6111621856689453,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img2.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img2.vnnlib|30": {
+      "time": 1.5614399909973145,
+      "result": {
+        "running_time": 1.5614399909973145,
+        "result": "unsat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img3.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img3.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img3.vnnlib|30": {
+      "time": 1.7108259201049805,
+      "result": {
+        "running_time": 1.7108259201049805,
+        "result": "unsat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img4.vnnlib|30": {
+      "time": 1.33864164352417,
+      "result": {
+        "running_time": 1.33864164352417,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img4.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img4.vnnlib|30": {
+      "time": 1.2454404830932617,
+      "result": {
+        "running_time": 1.2454404830932617,
+        "result": "unsat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img5.vnnlib|30": {
+      "time": 0.5884580612182617,
+      "result": {
+        "running_time": 0.5884580612182617,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img5.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img5.vnnlib|30": {
+      "time": 1.1745562553405762,
+      "result": {
+        "running_time": 1.1745562553405762,
+        "result": "unsat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img6.vnnlib|30": {
+      "time": 0.7840847969055176,
+      "result": {
+        "running_time": 0.7840847969055176,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img6.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img6.vnnlib|30": {
+      "time": 2.3614437580108643,
+      "result": {
+        "running_time": 2.3614437580108643,
+        "result": "unsat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img7.vnnlib|30": {
+      "time": 1.4758577346801758,
+      "result": {
+        "running_time": 1.4758577346801758,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img7.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img7.vnnlib|30": {
+      "time": 1.5569255352020264,
+      "result": {
+        "running_time": 1.5569255352020264,
+        "result": "unsat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img8.vnnlib|30": {
+      "time": 1.00091552734375,
+      "result": {
+        "running_time": 1.00091552734375,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img8.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img8.vnnlib|30": {
+      "time": 1.2904155254364014,
+      "result": {
+        "running_time": 1.2904155254364014,
+        "result": "unsat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img9.vnnlib|30": {
+      "time": 0.9255108833312988,
+      "result": {
+        "running_time": 0.9255108833312988,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img9.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img9.vnnlib|30": {
+      "time": 1.8222007751464844,
+      "result": {
+        "running_time": 1.8222007751464844,
+        "result": "unsat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img10.vnnlib|30": {
+      "time": 0.5990686416625977,
+      "result": {
+        "running_time": 0.5990686416625977,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img10.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img10.vnnlib|30": {
+      "time": 1.8102974891662598,
+      "result": {
+        "running_time": 1.8102974891662598,
+        "result": "unsat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img11.vnnlib|30": {
+      "time": 0.6131985187530518,
+      "result": {
+        "running_time": 0.6131985187530518,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img11.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img11.vnnlib|30": {
+      "time": 1.2015149593353271,
+      "result": {
+        "running_time": 1.2015149593353271,
+        "result": "unsat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img13.vnnlib|30": {
+      "time": 0.5524477958679199,
+      "result": {
+        "running_time": 0.5524477958679199,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img13.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img13.vnnlib|30": {
+      "time": 1.2576751708984375,
+      "result": {
+        "running_time": 1.2576751708984375,
+        "result": "unsat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img14.vnnlib|30": {
+      "time": 0.5490572452545166,
+      "result": {
+        "running_time": 0.5490572452545166,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img14.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img14.vnnlib|30": {
+      "time": 1.2620975971221924,
+      "result": {
+        "running_time": 1.2620975971221924,
+        "result": "unsat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img15.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img15.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img15.vnnlib|30": {
+      "time": 1.2165329456329346,
+      "result": {
+        "running_time": 1.2165329456329346,
+        "result": "unsat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img16.vnnlib|30": {
+      "time": 0.6496944427490234,
+      "result": {
+        "running_time": 0.6496944427490234,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img16.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img16.vnnlib|30": {
+      "time": 0.6013121604919434,
+      "result": {
+        "running_time": 0.6013121604919434,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img17.vnnlib|30": {
+      "time": 0.5567352771759033,
+      "result": {
+        "running_time": 0.5567352771759033,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img17.vnnlib|30": {
+      "time": 0.6795790195465088,
+      "result": {
+        "running_time": 0.6795790195465088,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img17.vnnlib|30": {
+      "time": 1.299558162689209,
+      "result": {
+        "running_time": 1.299558162689209,
+        "result": "unsat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img18.vnnlib|30": {
+      "time": 0.6170611381530762,
+      "result": {
+        "running_time": 0.6170611381530762,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img18.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img18.vnnlib|30": {
+      "time": 1.2801995277404785,
+      "result": {
+        "running_time": 1.2801995277404785,
+        "result": "unsat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img19.vnnlib|30": {
+      "time": 0.6155455112457275,
+      "result": {
+        "running_time": 0.6155455112457275,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img19.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img19.vnnlib|30": {
+      "time": 1.2432959079742432,
+      "result": {
+        "running_time": 1.2432959079742432,
+        "result": "unsat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-point.onnx|vnnlib/mnist-img20.vnnlib|30": {
+      "time": 0.5449581146240234,
+      "result": {
+        "running_time": 0.5449581146240234,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-trades.onnx|vnnlib/mnist-img20.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/mnist-set.onnx|vnnlib/mnist-img20.vnnlib|30": {
+      "time": 1.2785542011260986,
+      "result": {
+        "running_time": 1.2785542011260986,
+        "result": "unsat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img14.vnnlib|30": {
+      "time": 0.6820001602172852,
+      "result": {
+        "running_time": 0.6820001602172852,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img14.vnnlib|30": {
+      "time": 0.6613647937774658,
+      "result": {
+        "running_time": 0.6613647937774658,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img14.vnnlib|30": {
+      "time": 0.5762968063354492,
+      "result": {
+        "running_time": 0.5762968063354492,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img130.vnnlib|30": {
+      "time": 1.0324244499206543,
+      "result": {
+        "running_time": 1.0324244499206543,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img130.vnnlib|30": {
+      "time": 0.556114912033081,
+      "result": {
+        "running_time": 0.556114912033081,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img130.vnnlib|30": {
+      "time": 0.9748971462249756,
+      "result": {
+        "running_time": 0.9748971462249756,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img137.vnnlib|30": {
+      "time": 0.5366082191467285,
+      "result": {
+        "running_time": 0.5366082191467285,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img137.vnnlib|30": {
+      "time": 0.8353977203369141,
+      "result": {
+        "running_time": 0.8353977203369141,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img137.vnnlib|30": {
+      "time": 0.5528502464294434,
+      "result": {
+        "running_time": 0.5528502464294434,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img153.vnnlib|30": {
+      "time": 0.5839805603027344,
+      "result": {
+        "running_time": 0.5839805603027344,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img153.vnnlib|30": {
+      "time": 0.5575494766235352,
+      "result": {
+        "running_time": 0.5575494766235352,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img153.vnnlib|30": {
+      "time": 0.5737385749816895,
+      "result": {
+        "running_time": 0.5737385749816895,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img164.vnnlib|30": {
+      "time": 0.5368368625640869,
+      "result": {
+        "running_time": 0.5368368625640869,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img164.vnnlib|30": {
+      "time": 0.6190135478973389,
+      "result": {
+        "running_time": 0.6190135478973389,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img164.vnnlib|30": {
+      "time": 0.6684398651123047,
+      "result": {
+        "running_time": 0.6684398651123047,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img182.vnnlib|30": {
+      "time": 0.5821311473846436,
+      "result": {
+        "running_time": 0.5821311473846436,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img182.vnnlib|30": {
+      "time": 0.5340995788574219,
+      "result": {
+        "running_time": 0.5340995788574219,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img182.vnnlib|30": {
+      "time": 0.5430660247802734,
+      "result": {
+        "running_time": 0.5430660247802734,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img225.vnnlib|30": {
+      "time": 0.5487408638000488,
+      "result": {
+        "running_time": 0.5487408638000488,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img225.vnnlib|30": {
+      "time": 0.5891728401184082,
+      "result": {
+        "running_time": 0.5891728401184082,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img225.vnnlib|30": {
+      "time": 0.587139368057251,
+      "result": {
+        "running_time": 0.587139368057251,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img263.vnnlib|30": {
+      "time": 0.5494310855865479,
+      "result": {
+        "running_time": 0.5494310855865479,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img263.vnnlib|30": {
+      "time": 1.2792000770568848,
+      "result": {
+        "running_time": 1.2792000770568848,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img263.vnnlib|30": {
+      "time": 1.1134371757507324,
+      "result": {
+        "running_time": 1.1134371757507324,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img279.vnnlib|30": {
+      "time": 1.288362741470337,
+      "result": {
+        "running_time": 1.288362741470337,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img279.vnnlib|30": {
+      "time": 1.938751220703125,
+      "result": {
+        "running_time": 1.938751220703125,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img279.vnnlib|30": {
+      "time": 1.5063269138336182,
+      "result": {
+        "running_time": 1.5063269138336182,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img289.vnnlib|30": {
+      "time": 1.5143938064575195,
+      "result": {
+        "running_time": 1.5143938064575195,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img289.vnnlib|30": {
+      "time": 1.840843915939331,
+      "result": {
+        "running_time": 1.840843915939331,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img289.vnnlib|30": {
+      "time": 1.9916512966156006,
+      "result": {
+        "running_time": 1.9916512966156006,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img337.vnnlib|30": {
+      "time": 2.0229883193969727,
+      "result": {
+        "running_time": 2.0229883193969727,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img337.vnnlib|30": {
+      "time": 0.7046046257019043,
+      "result": {
+        "running_time": 0.7046046257019043,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img337.vnnlib|30": {
+      "time": 1.2951836585998535,
+      "result": {
+        "running_time": 1.2951836585998535,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img349.vnnlib|30": {
+      "time": 1.8782908916473389,
+      "result": {
+        "running_time": 1.8782908916473389,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img349.vnnlib|30": {
+      "time": 1.8640177249908447,
+      "result": {
+        "running_time": 1.8640177249908447,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img349.vnnlib|30": {
+      "time": 1.633497953414917,
+      "result": {
+        "running_time": 1.633497953414917,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img530.vnnlib|30": {
+      "time": 2.3738784790039062,
+      "result": {
+        "running_time": 2.3738784790039062,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img530.vnnlib|30": {
+      "time": 1.291839838027954,
+      "result": {
+        "running_time": 1.291839838027954,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img530.vnnlib|30": {
+      "time": 1.3178398609161377,
+      "result": {
+        "running_time": 1.3178398609161377,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img601.vnnlib|30": {
+      "time": 1.491480827331543,
+      "result": {
+        "running_time": 1.491480827331543,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img601.vnnlib|30": {
+      "time": 1.3424835205078125,
+      "result": {
+        "running_time": 1.3424835205078125,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img601.vnnlib|30": {
+      "time": 2.1051156520843506,
+      "result": {
+        "running_time": 2.1051156520843506,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img637.vnnlib|30": {
+      "time": 2.0270888805389404,
+      "result": {
+        "running_time": 2.0270888805389404,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img637.vnnlib|30": {
+      "time": 1.5194568634033203,
+      "result": {
+        "running_time": 1.5194568634033203,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img637.vnnlib|30": {
+      "time": 1.6295623779296875,
+      "result": {
+        "running_time": 1.6295623779296875,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img692.vnnlib|30": {
+      "time": 0.6223649978637695,
+      "result": {
+        "running_time": 0.6223649978637695,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img692.vnnlib|30": {
+      "time": 0.6824977397918701,
+      "result": {
+        "running_time": 0.6824977397918701,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img692.vnnlib|30": {
+      "time": 1.526196002960205,
+      "result": {
+        "running_time": 1.526196002960205,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img718.vnnlib|30": {
+      "time": 1.3367691040039062,
+      "result": {
+        "running_time": 1.3367691040039062,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img718.vnnlib|30": {
+      "time": 1.8803491592407227,
+      "result": {
+        "running_time": 1.8803491592407227,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img718.vnnlib|30": {
+      "time": 1.9144823551177979,
+      "result": {
+        "running_time": 1.9144823551177979,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img735.vnnlib|30": {
+      "time": 1.9562749862670898,
+      "result": {
+        "running_time": 1.9562749862670898,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img735.vnnlib|30": {
+      "time": 1.9313180446624756,
+      "result": {
+        "running_time": 1.9313180446624756,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img735.vnnlib|30": {
+      "time": 2.8968873023986816,
+      "result": {
+        "running_time": 2.8968873023986816,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img745.vnnlib|30": {
+      "time": 2.067720413208008,
+      "result": {
+        "running_time": 2.067720413208008,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img745.vnnlib|30": {
+      "time": 1.9229493141174316,
+      "result": {
+        "running_time": 1.9229493141174316,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img745.vnnlib|30": {
+      "time": 2.106510877609253,
+      "result": {
+        "running_time": 2.106510877609253,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-point.onnx|vnnlib/svhn-img760.vnnlib|30": {
+      "time": 1.9494438171386719,
+      "result": {
+        "running_time": 1.9494438171386719,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-trades.onnx|vnnlib/svhn-img760.vnnlib|30": {
+      "time": 1.922710657119751,
+      "result": {
+        "running_time": 1.922710657119751,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/svhn-set.onnx|vnnlib/svhn-img760.vnnlib|30": {
+      "time": 1.3241348266601562,
+      "result": {
+        "running_time": 1.3241348266601562,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img66.vnnlib|30": {
+      "time": 1.9331798553466797,
+      "result": {
+        "running_time": 1.9331798553466797,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img66.vnnlib|30": {
+      "time": 1.8760638236999512,
+      "result": {
+        "running_time": 1.8760638236999512,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img66.vnnlib|30": {
+      "time": 1.967256784439087,
+      "result": {
+        "running_time": 1.967256784439087,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img77.vnnlib|30": {
+      "time": 1.9612243175506592,
+      "result": {
+        "running_time": 1.9612243175506592,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img77.vnnlib|30": {
+      "time": 2.2002604007720947,
+      "result": {
+        "running_time": 2.2002604007720947,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img77.vnnlib|30": {
+      "time": 2.101196527481079,
+      "result": {
+        "running_time": 2.101196527481079,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img96.vnnlib|30": {
+      "time": 1.9414892196655273,
+      "result": {
+        "running_time": 1.9414892196655273,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img96.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img96.vnnlib|30": {
+      "time": 16.70684552192688,
+      "result": {
+        "running_time": 16.70684552192688,
+        "result": "unsat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img100.vnnlib|30": {
+      "time": 0.7221038341522217,
+      "result": {
+        "running_time": 0.7221038341522217,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img100.vnnlib|30": {
+      "time": 0.5534214973449707,
+      "result": {
+        "running_time": 0.5534214973449707,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img100.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img126.vnnlib|30": {
+      "time": 0.5573844909667969,
+      "result": {
+        "running_time": 0.5573844909667969,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img126.vnnlib|30": {
+      "time": 0.6348304748535156,
+      "result": {
+        "running_time": 0.6348304748535156,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img126.vnnlib|30": {
+      "time": 1.2959027290344238,
+      "result": {
+        "running_time": 1.2959027290344238,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img135.vnnlib|30": {
+      "time": 0.5488753318786621,
+      "result": {
+        "running_time": 0.5488753318786621,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img135.vnnlib|30": {
+      "time": 0.5491397380828857,
+      "result": {
+        "running_time": 0.5491397380828857,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img135.vnnlib|30": {
+      "time": 0.5976862907409668,
+      "result": {
+        "running_time": 0.5976862907409668,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img160.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img160.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img160.vnnlib|30": {
+      "time": 0.9215881824493408,
+      "result": {
+        "running_time": 0.9215881824493408,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img166.vnnlib|30": {
+      "time": 0.5524945259094238,
+      "result": {
+        "running_time": 0.5524945259094238,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img166.vnnlib|30": {
+      "time": 0.6814813613891602,
+      "result": {
+        "running_time": 0.6814813613891602,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img166.vnnlib|30": {
+      "time": 0.556767463684082,
+      "result": {
+        "running_time": 0.556767463684082,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img206.vnnlib|30": {
+      "time": 0.5716023445129395,
+      "result": {
+        "running_time": 0.5716023445129395,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img206.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img206.vnnlib|30": {
+      "time": 0.5727882385253906,
+      "result": {
+        "running_time": 0.5727882385253906,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img207.vnnlib|30": {
+      "time": 0.6443886756896973,
+      "result": {
+        "running_time": 0.6443886756896973,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img207.vnnlib|30": {
+      "time": 0.6225576400756836,
+      "result": {
+        "running_time": 0.6225576400756836,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img207.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img244.vnnlib|30": {
+      "time": 0.5619652271270752,
+      "result": {
+        "running_time": 0.5619652271270752,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img244.vnnlib|30": {
+      "time": 1.383277177810669,
+      "result": {
+        "running_time": 1.383277177810669,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img244.vnnlib|30": {
+      "time": 1.3626391887664795,
+      "result": {
+        "running_time": 1.3626391887664795,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img292.vnnlib|30": {
+      "time": 1.981809377670288,
+      "result": {
+        "running_time": 1.981809377670288,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img292.vnnlib|30": {
+      "time": 2.1697616577148438,
+      "result": {
+        "running_time": 2.1697616577148438,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img292.vnnlib|30": {
+      "time": 0.6367061138153076,
+      "result": {
+        "running_time": 0.6367061138153076,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img328.vnnlib|30": {
+      "time": 0.737520694732666,
+      "result": {
+        "running_time": 0.737520694732666,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img328.vnnlib|30": {
+      "time": 0.7138333320617676,
+      "result": {
+        "running_time": 0.7138333320617676,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img328.vnnlib|30": {
+      "time": 1.157966136932373,
+      "result": {
+        "running_time": 1.157966136932373,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img332.vnnlib|30": {
+      "time": 1.2543487548828125,
+      "result": {
+        "running_time": 1.2543487548828125,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img332.vnnlib|30": {
+      "time": 1.17934250831604,
+      "result": {
+        "running_time": 1.17934250831604,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img332.vnnlib|30": {
+      "time": 2.0292532444000244,
+      "result": {
+        "running_time": 2.0292532444000244,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img339.vnnlib|30": {
+      "time": 0.6459100246429443,
+      "result": {
+        "running_time": 0.6459100246429443,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img339.vnnlib|30": {
+      "time": 0.5662178993225098,
+      "result": {
+        "running_time": 0.5662178993225098,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img339.vnnlib|30": {
+      "time": 0.5816488265991211,
+      "result": {
+        "running_time": 0.5816488265991211,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img340.vnnlib|30": {
+      "time": 1.0592286586761475,
+      "result": {
+        "running_time": 1.0592286586761475,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img340.vnnlib|30": {
+      "time": 0.5708339214324951,
+      "result": {
+        "running_time": 0.5708339214324951,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img340.vnnlib|30": {
+      "time": 0.5872597694396973,
+      "result": {
+        "running_time": 0.5872597694396973,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img386.vnnlib|30": {
+      "time": 0.5604081153869629,
+      "result": {
+        "running_time": 0.5604081153869629,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img386.vnnlib|30": {
+      "time": 0.5609498023986816,
+      "result": {
+        "running_time": 0.5609498023986816,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img386.vnnlib|30": {
+      "time": 0.5574169158935547,
+      "result": {
+        "running_time": 0.5574169158935547,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img398.vnnlib|30": {
+      "time": 0.5012099742889404,
+      "result": {
+        "running_time": 0.5012099742889404,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img398.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img398.vnnlib|30": {
+      "time": 1.4670281410217285,
+      "result": {
+        "running_time": 1.4670281410217285,
+        "result": "unsat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img440.vnnlib|30": {
+      "time": 0.5655865669250488,
+      "result": {
+        "running_time": 0.5655865669250488,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img440.vnnlib|30": {
+      "time": 0.480210542678833,
+      "result": {
+        "running_time": 0.480210542678833,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img440.vnnlib|30": {
+      "time": 300.0,
+      "result": {
+        "running_time": 300.0,
+        "result": "timeout",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-point.onnx|vnnlib/cifar10-img479.vnnlib|30": {
+      "time": 0.9119436740875244,
+      "result": {
+        "running_time": 0.9119436740875244,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-trades.onnx|vnnlib/cifar10-img479.vnnlib|30": {
+      "time": 1.0110089778900146,
+      "result": {
+        "running_time": 1.0110089778900146,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    },
+    "./onnx/cifar10-set.onnx|vnnlib/cifar10-img479.vnnlib|30": {
+      "time": 0.6281952857971191,
+      "result": {
+        "running_time": 0.6281952857971191,
+        "result": "sat",
+        "config_hash": 6199451659197338714
+      }
+    }
+  },
+  "hpo_config": {},
+  "author_config": {}
+}

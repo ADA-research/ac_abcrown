@@ -1,0 +1,17 @@
+{
+    "experiment_name": "eval_vnncomp_nn4sys",
+    "benchmark_dir": "/hpcwork/ck934405/vnncomp2025_benchmarks/benchmarks/nn4sys",
+    "train_instances": "instances.csv",
+    "test_instances": "instances.csv",
+    "hpo_config_path": "experiments/vnncomp_25/results/vnncomp_nn4sys_65887029/vnncomp_hpo_conf.json",
+    "author_config_path": "./abCROWN/complete_verifier/exp_configs/vnncomp23/nn4sys.yaml",
+    "results_path": "experiments/vnncomp_25/eval_results",
+    "no_cores": 28,
+    "no_eval_instances": null,
+    "tune_on_test": true,
+    "seed": 42,
+    "fixed_config_keys": {
+        "model:onnx_quirks": "{'Reshape': {'fix_batch_size': True}}",
+        "model:cache_onnx_conversion": true
+    }
+}

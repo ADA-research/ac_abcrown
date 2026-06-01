@@ -1,0 +1,566 @@
+{
+  "instances": [
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_2perturbations_delta5_epsilon10_w20.vnnlib|30",
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_2perturbations_delta10_epsilon10_w20.vnnlib|30",
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_2perturbations_delta20_epsilon10_w20.vnnlib|60",
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_2perturbations_delta40_epsilon10_w20.vnnlib|60",
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_4perturbations_delta5_epsilon10_w20.vnnlib|60",
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_4perturbations_delta10_epsilon10_w20.vnnlib|60",
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_4perturbations_delta20_epsilon10_w20.vnnlib|120",
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_4perturbations_delta40_epsilon10_w20.vnnlib|120",
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_8perturbations_delta5_epsilon10_w20.vnnlib|120",
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_8perturbations_delta10_epsilon10_w20.vnnlib|120",
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_8perturbations_delta20_epsilon10_w20.vnnlib|300",
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_8perturbations_delta40_epsilon10_w20.vnnlib|300",
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_16perturbations_delta5_epsilon10_w20.vnnlib|300",
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_16perturbations_delta10_epsilon10_w20.vnnlib|300",
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_16perturbations_delta20_epsilon10_w20.vnnlib|300",
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_16perturbations_delta40_epsilon10_w20.vnnlib|300",
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/monotonicity_CI_shift5_w20.vnnlib|30",
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/monotonicity_CI_shift10_w20.vnnlib|120",
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/monotonicity_CI_shift20_w20.vnnlib|300",
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/if_then_5levels_w20.vnnlib|1800",
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/if_then_7levels_w20.vnnlib|1800",
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/if_then_9levels_w20.vnnlib|1800",
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_2perturbations_delta5_epsilon10_w20.vnnlib|30",
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_2perturbations_delta10_epsilon10_w20.vnnlib|30",
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_2perturbations_delta20_epsilon10_w20.vnnlib|60",
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_2perturbations_delta40_epsilon10_w20.vnnlib|120",
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_4perturbations_delta5_epsilon10_w20.vnnlib|60",
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_4perturbations_delta10_epsilon10_w20.vnnlib|60",
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_4perturbations_delta20_epsilon10_w20.vnnlib|120",
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_4perturbations_delta40_epsilon10_w20.vnnlib|300",
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_8perturbations_delta5_epsilon10_w20.vnnlib|120",
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_8perturbations_delta10_epsilon10_w20.vnnlib|300",
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_8perturbations_delta20_epsilon10_w20.vnnlib|300",
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_8perturbations_delta40_epsilon10_w20.vnnlib|300",
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_16perturbations_delta5_epsilon10_w20.vnnlib|300",
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_16perturbations_delta10_epsilon10_w20.vnnlib|300",
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_16perturbations_delta20_epsilon10_w20.vnnlib|300",
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_16perturbations_delta40_epsilon10_w20.vnnlib|300",
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/monotonicity_CI_shift5_w20.vnnlib|60",
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/monotonicity_CI_shift10_w20.vnnlib|180",
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/monotonicity_CI_shift20_w20.vnnlib|360",
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/if_then_7levels_w20.vnnlib|1800",
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/if_then_9levels_w20.vnnlib|1800",
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_2perturbations_delta5_epsilon10_w40.vnnlib|60",
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_2perturbations_delta10_epsilon10_w40.vnnlib|90",
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_2perturbations_delta20_epsilon10_w40.vnnlib|120",
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_2perturbations_delta40_epsilon10_w40.vnnlib|300",
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_4perturbations_delta5_epsilon10_w40.vnnlib|120",
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_4perturbations_delta10_epsilon10_w40.vnnlib|120",
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_4perturbations_delta20_epsilon10_w40.vnnlib|120",
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_4perturbations_delta40_epsilon10_w40.vnnlib|300",
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_8perturbations_delta5_epsilon10_w40.vnnlib|120",
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_8perturbations_delta10_epsilon10_w40.vnnlib|300",
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_8perturbations_delta20_epsilon10_w40.vnnlib|300",
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_8perturbations_delta40_epsilon10_w40.vnnlib|600",
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_16perturbations_delta5_epsilon10_w40.vnnlib|300",
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_16perturbations_delta10_epsilon10_w40.vnnlib|300",
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_16perturbations_delta20_epsilon10_w40.vnnlib|600",
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_16perturbations_delta40_epsilon10_w40.vnnlib|1200",
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/monotonicity_CI_shift5_w40.vnnlib|120",
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/monotonicity_CI_shift10_w40.vnnlib|300",
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/monotonicity_CI_shift20_w40.vnnlib|600"
+  ],
+  "std_config": {
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_2perturbations_delta5_epsilon10_w20.vnnlib|30": {
+      "time": 0.8094837665557861,
+      "result": {
+        "running_time": 0.8094837665557861,
+        "result": "sat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_2perturbations_delta10_epsilon10_w20.vnnlib|30": {
+      "time": 1.2515859603881836,
+      "result": {
+        "running_time": 1.2515859603881836,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_2perturbations_delta20_epsilon10_w20.vnnlib|60": {
+      "time": 2.5281686782836914,
+      "result": {
+        "running_time": 2.5281686782836914,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_2perturbations_delta40_epsilon10_w20.vnnlib|60": {
+      "time": 1.2580645084381104,
+      "result": {
+        "running_time": 1.2580645084381104,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_4perturbations_delta5_epsilon10_w20.vnnlib|60": {
+      "time": 0.601294994354248,
+      "result": {
+        "running_time": 0.601294994354248,
+        "result": "sat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_4perturbations_delta10_epsilon10_w20.vnnlib|60": {
+      "time": 0.626727819442749,
+      "result": {
+        "running_time": 0.626727819442749,
+        "result": "sat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_4perturbations_delta20_epsilon10_w20.vnnlib|120": {
+      "time": 1.443211555480957,
+      "result": {
+        "running_time": 1.443211555480957,
+        "result": "sat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_4perturbations_delta40_epsilon10_w20.vnnlib|120": {
+      "time": 1.1874127388000488,
+      "result": {
+        "running_time": 1.1874127388000488,
+        "result": "sat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_8perturbations_delta5_epsilon10_w20.vnnlib|120": {
+      "time": 1.8624663352966309,
+      "result": {
+        "running_time": 1.8624663352966309,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_8perturbations_delta10_epsilon10_w20.vnnlib|120": {
+      "time": 1.556185245513916,
+      "result": {
+        "running_time": 1.556185245513916,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_8perturbations_delta20_epsilon10_w20.vnnlib|300": {
+      "time": 1.8591489791870117,
+      "result": {
+        "running_time": 1.8591489791870117,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_8perturbations_delta40_epsilon10_w20.vnnlib|300": {
+      "time": 1.2486469745635986,
+      "result": {
+        "running_time": 1.2486469745635986,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_16perturbations_delta5_epsilon10_w20.vnnlib|300": {
+      "time": 1.635932445526123,
+      "result": {
+        "running_time": 1.635932445526123,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_16perturbations_delta10_epsilon10_w20.vnnlib|300": {
+      "time": 0.6924662590026855,
+      "result": {
+        "running_time": 0.6924662590026855,
+        "result": "sat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_16perturbations_delta20_epsilon10_w20.vnnlib|300": {
+      "time": 1.3024742603302002,
+      "result": {
+        "running_time": 1.3024742603302002,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/robustness_16perturbations_delta40_epsilon10_w20.vnnlib|300": {
+      "time": 0.6859664916992188,
+      "result": {
+        "running_time": 0.6859664916992188,
+        "result": "sat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/monotonicity_CI_shift5_w20.vnnlib|30": {
+      "time": 1.2732789516448975,
+      "result": {
+        "running_time": 1.2732789516448975,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/monotonicity_CI_shift10_w20.vnnlib|120": {
+      "time": 1.6932945251464844,
+      "result": {
+        "running_time": 1.6932945251464844,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/monotonicity_CI_shift20_w20.vnnlib|300": {
+      "time": 1.7769827842712402,
+      "result": {
+        "running_time": 1.7769827842712402,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/if_then_5levels_w20.vnnlib|1800": {
+      "time": 1.2395927906036377,
+      "result": {
+        "running_time": 1.2395927906036377,
+        "result": "sat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/if_then_7levels_w20.vnnlib|1800": {
+      "time": 1.9464116096496582,
+      "result": {
+        "running_time": 1.9464116096496582,
+        "result": "sat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_small_window_20.onnx|vnnlib/if_then_9levels_w20.vnnlib|1800": {
+      "time": 0.6121575832366943,
+      "result": {
+        "running_time": 0.6121575832366943,
+        "result": "sat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_2perturbations_delta5_epsilon10_w20.vnnlib|30": {
+      "time": 1.2410202026367188,
+      "result": {
+        "running_time": 1.2410202026367188,
+        "result": "sat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_2perturbations_delta10_epsilon10_w20.vnnlib|30": {
+      "time": 1.881403923034668,
+      "result": {
+        "running_time": 1.881403923034668,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_2perturbations_delta20_epsilon10_w20.vnnlib|60": {
+      "time": 1.8813302516937256,
+      "result": {
+        "running_time": 1.8813302516937256,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_2perturbations_delta40_epsilon10_w20.vnnlib|120": {
+      "time": 1.2261042594909668,
+      "result": {
+        "running_time": 1.2261042594909668,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_4perturbations_delta5_epsilon10_w20.vnnlib|60": {
+      "time": 0.595210075378418,
+      "result": {
+        "running_time": 0.595210075378418,
+        "result": "sat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_4perturbations_delta10_epsilon10_w20.vnnlib|60": {
+      "time": 1.590562105178833,
+      "result": {
+        "running_time": 1.590562105178833,
+        "result": "sat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_4perturbations_delta20_epsilon10_w20.vnnlib|120": {
+      "time": 1.2572720050811768,
+      "result": {
+        "running_time": 1.2572720050811768,
+        "result": "sat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_4perturbations_delta40_epsilon10_w20.vnnlib|300": {
+      "time": 0.625267744064331,
+      "result": {
+        "running_time": 0.625267744064331,
+        "result": "sat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_8perturbations_delta5_epsilon10_w20.vnnlib|120": {
+      "time": 1.2757294178009033,
+      "result": {
+        "running_time": 1.2757294178009033,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_8perturbations_delta10_epsilon10_w20.vnnlib|300": {
+      "time": 1.8924193382263184,
+      "result": {
+        "running_time": 1.8924193382263184,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_8perturbations_delta20_epsilon10_w20.vnnlib|300": {
+      "time": 1.309673547744751,
+      "result": {
+        "running_time": 1.309673547744751,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_8perturbations_delta40_epsilon10_w20.vnnlib|300": {
+      "time": 1.8170671463012695,
+      "result": {
+        "running_time": 1.8170671463012695,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_16perturbations_delta5_epsilon10_w20.vnnlib|300": {
+      "time": 2.8117432594299316,
+      "result": {
+        "running_time": 2.8117432594299316,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_16perturbations_delta10_epsilon10_w20.vnnlib|300": {
+      "time": 1.5977623462677002,
+      "result": {
+        "running_time": 1.5977623462677002,
+        "result": "sat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_16perturbations_delta20_epsilon10_w20.vnnlib|300": {
+      "time": 1.8817155361175537,
+      "result": {
+        "running_time": 1.8817155361175537,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/robustness_16perturbations_delta40_epsilon10_w20.vnnlib|300": {
+      "time": 1.218104600906372,
+      "result": {
+        "running_time": 1.218104600906372,
+        "result": "sat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/monotonicity_CI_shift5_w20.vnnlib|60": {
+      "time": 1.3208239078521729,
+      "result": {
+        "running_time": 1.3208239078521729,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/monotonicity_CI_shift10_w20.vnnlib|180": {
+      "time": 1.8581650257110596,
+      "result": {
+        "running_time": 1.8581650257110596,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/monotonicity_CI_shift20_w20.vnnlib|360": {
+      "time": 1.2328174114227295,
+      "result": {
+        "running_time": 1.2328174114227295,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/if_then_7levels_w20.vnnlib|1800": {
+      "time": 2.2975754737854004,
+      "result": {
+        "running_time": 2.2975754737854004,
+        "result": "sat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_20.onnx|vnnlib/if_then_9levels_w20.vnnlib|1800": {
+      "time": 0.6105263233184814,
+      "result": {
+        "running_time": 0.6105263233184814,
+        "result": "sat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_2perturbations_delta5_epsilon10_w40.vnnlib|60": {
+      "time": 1.8430378437042236,
+      "result": {
+        "running_time": 1.8430378437042236,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_2perturbations_delta10_epsilon10_w40.vnnlib|90": {
+      "time": 2.1481945514678955,
+      "result": {
+        "running_time": 2.1481945514678955,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_2perturbations_delta20_epsilon10_w40.vnnlib|120": {
+      "time": 1.1887383460998535,
+      "result": {
+        "running_time": 1.1887383460998535,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_2perturbations_delta40_epsilon10_w40.vnnlib|300": {
+      "time": 1.2873942852020264,
+      "result": {
+        "running_time": 1.2873942852020264,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_4perturbations_delta5_epsilon10_w40.vnnlib|120": {
+      "time": 0.6553294658660889,
+      "result": {
+        "running_time": 0.6553294658660889,
+        "result": "sat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_4perturbations_delta10_epsilon10_w40.vnnlib|120": {
+      "time": 1.5932319164276123,
+      "result": {
+        "running_time": 1.5932319164276123,
+        "result": "sat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_4perturbations_delta20_epsilon10_w40.vnnlib|120": {
+      "time": 2.0739283561706543,
+      "result": {
+        "running_time": 2.0739283561706543,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_4perturbations_delta40_epsilon10_w40.vnnlib|300": {
+      "time": 0.6342806816101074,
+      "result": {
+        "running_time": 0.6342806816101074,
+        "result": "sat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_8perturbations_delta5_epsilon10_w40.vnnlib|120": {
+      "time": 1.3327093124389648,
+      "result": {
+        "running_time": 1.3327093124389648,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_8perturbations_delta10_epsilon10_w40.vnnlib|300": {
+      "time": 1.9295587539672852,
+      "result": {
+        "running_time": 1.9295587539672852,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_8perturbations_delta20_epsilon10_w40.vnnlib|300": {
+      "time": 1.76912522315979,
+      "result": {
+        "running_time": 1.76912522315979,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_8perturbations_delta40_epsilon10_w40.vnnlib|600": {
+      "time": 0.6451859474182129,
+      "result": {
+        "running_time": 0.6451859474182129,
+        "result": "sat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_16perturbations_delta5_epsilon10_w40.vnnlib|300": {
+      "time": 1.7671070098876953,
+      "result": {
+        "running_time": 1.7671070098876953,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_16perturbations_delta10_epsilon10_w40.vnnlib|300": {
+      "time": 1.9272420406341553,
+      "result": {
+        "running_time": 1.9272420406341553,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_16perturbations_delta20_epsilon10_w40.vnnlib|600": {
+      "time": 1.4044694900512695,
+      "result": {
+        "running_time": 1.4044694900512695,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/robustness_16perturbations_delta40_epsilon10_w40.vnnlib|1200": {
+      "time": 1.3164355754852295,
+      "result": {
+        "running_time": 1.3164355754852295,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/monotonicity_CI_shift5_w40.vnnlib|120": {
+      "time": 2.0197699069976807,
+      "result": {
+        "running_time": 2.0197699069976807,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/monotonicity_CI_shift10_w40.vnnlib|300": {
+      "time": 2.309495449066162,
+      "result": {
+        "running_time": 2.309495449066162,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    },
+    "onnx/NN_rul_full_window_40.onnx|vnnlib/monotonicity_CI_shift20_w40.vnnlib|600": {
+      "time": 1.869248390197754,
+      "result": {
+        "running_time": 1.869248390197754,
+        "result": "unsat",
+        "config_hash": 6577538157187083644
+      }
+    }
+  },
+  "hpo_config": {},
+  "author_config": {}
+}

@@ -1,0 +1,892 @@
+{
+  "instances": [
+    "onnx/sat_v30_c38.onnx|vnnlib/sat_v30_c38.vnnlib|100",
+    "onnx/unsat_v30_c38.onnx|vnnlib/unsat_v30_c38.vnnlib|100",
+    "onnx/sat_v65_c187.onnx|vnnlib/sat_v65_c187.vnnlib|100",
+    "onnx/unsat_v65_c187.onnx|vnnlib/unsat_v65_c187.vnnlib|100",
+    "onnx/sat_v91_c217.onnx|vnnlib/sat_v91_c217.vnnlib|100",
+    "onnx/unsat_v91_c217.onnx|vnnlib/unsat_v91_c217.vnnlib|100",
+    "onnx/sat_v14_c57.onnx|vnnlib/sat_v14_c57.vnnlib|100",
+    "onnx/unsat_v14_c57.onnx|vnnlib/unsat_v14_c57.vnnlib|100",
+    "onnx/sat_v95_c275.onnx|vnnlib/sat_v95_c275.vnnlib|100",
+    "onnx/unsat_v95_c275.onnx|vnnlib/unsat_v95_c275.vnnlib|100",
+    "onnx/sat_v6_c27.onnx|vnnlib/sat_v6_c27.vnnlib|100",
+    "onnx/unsat_v6_c30.onnx|vnnlib/unsat_v6_c30.vnnlib|100",
+    "onnx/sat_v6_c27.onnx|vnnlib/sat_v6_c27.vnnlib|100",
+    "onnx/unsat_v6_c30.onnx|vnnlib/unsat_v6_c30.vnnlib|100",
+    "onnx/sat_v100_c373.onnx|vnnlib/sat_v100_c373.vnnlib|100",
+    "onnx/unsat_v100_c373.onnx|vnnlib/unsat_v100_c373.vnnlib|100",
+    "onnx/sat_v51_c255.onnx|vnnlib/sat_v51_c255.vnnlib|100",
+    "onnx/unsat_v51_c255.onnx|vnnlib/unsat_v51_c255.vnnlib|100",
+    "onnx/sat_v25_c45.onnx|vnnlib/sat_v25_c45.vnnlib|100",
+    "onnx/unsat_v25_c45.onnx|vnnlib/unsat_v25_c45.vnnlib|100",
+    "onnx/sat_v90_c111.onnx|vnnlib/sat_v90_c111.vnnlib|100",
+    "onnx/unsat_v90_c111.onnx|vnnlib/unsat_v90_c111.vnnlib|100",
+    "onnx/sat_v63_c267.onnx|vnnlib/sat_v63_c267.vnnlib|100",
+    "onnx/unsat_v63_c267.onnx|vnnlib/unsat_v63_c267.vnnlib|100",
+    "onnx/sat_v18_c87.onnx|vnnlib/sat_v18_c87.vnnlib|100",
+    "onnx/unsat_v18_c88.onnx|vnnlib/unsat_v18_c88.vnnlib|100",
+    "onnx/sat_v92_c117.onnx|vnnlib/sat_v92_c117.vnnlib|100",
+    "onnx/unsat_v92_c117.onnx|vnnlib/unsat_v92_c117.vnnlib|100",
+    "onnx/sat_v94_c313.onnx|vnnlib/sat_v94_c313.vnnlib|100",
+    "onnx/unsat_v94_c313.onnx|vnnlib/unsat_v94_c313.vnnlib|100",
+    "onnx/sat_v24_c66.onnx|vnnlib/sat_v24_c66.vnnlib|100",
+    "onnx/unsat_v24_c66.onnx|vnnlib/unsat_v24_c66.vnnlib|100",
+    "onnx/sat_v67_c154.onnx|vnnlib/sat_v67_c154.vnnlib|100",
+    "onnx/unsat_v67_c154.onnx|vnnlib/unsat_v67_c154.vnnlib|100",
+    "onnx/sat_v58_c75.onnx|vnnlib/sat_v58_c75.vnnlib|100",
+    "onnx/unsat_v58_c75.onnx|vnnlib/unsat_v58_c75.vnnlib|100",
+    "onnx/sat_v40_c142.onnx|vnnlib/sat_v40_c142.vnnlib|100",
+    "onnx/unsat_v40_c142.onnx|vnnlib/unsat_v40_c142.vnnlib|100",
+    "onnx/sat_v26_c84.onnx|vnnlib/sat_v26_c84.vnnlib|100",
+    "onnx/unsat_v26_c84.onnx|vnnlib/unsat_v26_c84.vnnlib|100",
+    "onnx/sat_v46_c142.onnx|vnnlib/sat_v46_c142.vnnlib|100",
+    "onnx/unsat_v46_c142.onnx|vnnlib/unsat_v46_c142.vnnlib|100",
+    "onnx/sat_v56_c239.onnx|vnnlib/sat_v56_c239.vnnlib|100",
+    "onnx/unsat_v56_c239.onnx|vnnlib/unsat_v56_c239.vnnlib|100",
+    "onnx/sat_v10_c26.onnx|vnnlib/sat_v10_c26.vnnlib|100",
+    "onnx/unsat_v10_c26.onnx|vnnlib/unsat_v10_c26.vnnlib|100",
+    "onnx/sat_v73_c156.onnx|vnnlib/sat_v73_c156.vnnlib|100",
+    "onnx/unsat_v73_c156.onnx|vnnlib/unsat_v73_c156.vnnlib|100",
+    "onnx/sat_v85_c186.onnx|vnnlib/sat_v85_c186.vnnlib|100",
+    "onnx/unsat_v85_c186.onnx|vnnlib/unsat_v85_c186.vnnlib|100",
+    "onnx/sat_v54_c125.onnx|vnnlib/sat_v54_c125.vnnlib|100",
+    "onnx/unsat_v54_c125.onnx|vnnlib/unsat_v54_c125.vnnlib|100",
+    "onnx/sat_v9_c9.onnx|vnnlib/sat_v9_c9.vnnlib|100",
+    "onnx/unsat_v9_c9.onnx|vnnlib/unsat_v9_c9.vnnlib|100",
+    "onnx/sat_v9_c14.onnx|vnnlib/sat_v9_c14.vnnlib|100",
+    "onnx/unsat_v9_c14.onnx|vnnlib/unsat_v9_c14.vnnlib|100",
+    "onnx/sat_v92_c180.onnx|vnnlib/sat_v92_c180.vnnlib|100",
+    "onnx/unsat_v92_c180.onnx|vnnlib/unsat_v92_c180.vnnlib|100",
+    "onnx/sat_v83_c328.onnx|vnnlib/sat_v83_c328.vnnlib|100",
+    "onnx/unsat_v83_c328.onnx|vnnlib/unsat_v83_c328.vnnlib|100",
+    "onnx/sat_v37_c63.onnx|vnnlib/sat_v37_c63.vnnlib|100",
+    "onnx/unsat_v37_c63.onnx|vnnlib/unsat_v37_c63.vnnlib|100",
+    "onnx/sat_v99_c485.onnx|vnnlib/sat_v99_c485.vnnlib|100",
+    "onnx/unsat_v99_c485.onnx|vnnlib/unsat_v99_c485.vnnlib|100",
+    "onnx/sat_v94_c377.onnx|vnnlib/sat_v94_c377.vnnlib|100",
+    "onnx/unsat_v94_c377.onnx|vnnlib/unsat_v94_c377.vnnlib|100",
+    "onnx/sat_v87_c243.onnx|vnnlib/sat_v87_c243.vnnlib|100",
+    "onnx/unsat_v87_c243.onnx|vnnlib/unsat_v87_c243.vnnlib|100",
+    "onnx/sat_v25_c40.onnx|vnnlib/sat_v25_c40.vnnlib|100",
+    "onnx/unsat_v25_c40.onnx|vnnlib/unsat_v25_c40.vnnlib|100",
+    "onnx/sat_v34_c98.onnx|vnnlib/sat_v34_c98.vnnlib|100",
+    "onnx/unsat_v34_c98.onnx|vnnlib/unsat_v34_c98.vnnlib|100",
+    "onnx/sat_v70_c178.onnx|vnnlib/sat_v70_c178.vnnlib|100",
+    "onnx/unsat_v70_c178.onnx|vnnlib/unsat_v70_c178.vnnlib|100",
+    "onnx/sat_v20_c40.onnx|vnnlib/sat_v20_c40.vnnlib|100",
+    "onnx/unsat_v20_c40.onnx|vnnlib/unsat_v20_c40.vnnlib|100",
+    "onnx/sat_v30_c44.onnx|vnnlib/sat_v30_c44.vnnlib|100",
+    "onnx/unsat_v30_c44.onnx|vnnlib/unsat_v30_c44.vnnlib|100",
+    "onnx/sat_v63_c286.onnx|vnnlib/sat_v63_c286.vnnlib|100",
+    "onnx/unsat_v63_c286.onnx|vnnlib/unsat_v63_c286.vnnlib|100",
+    "onnx/sat_v38_c132.onnx|vnnlib/sat_v38_c132.vnnlib|100",
+    "onnx/unsat_v38_c132.onnx|vnnlib/unsat_v38_c132.vnnlib|100",
+    "onnx/sat_v33_c140.onnx|vnnlib/sat_v33_c140.vnnlib|100",
+    "onnx/unsat_v33_c140.onnx|vnnlib/unsat_v33_c140.vnnlib|100",
+    "onnx/sat_v90_c449.onnx|vnnlib/sat_v90_c449.vnnlib|100",
+    "onnx/unsat_v90_c449.onnx|vnnlib/unsat_v90_c449.vnnlib|100",
+    "onnx/sat_v75_c99.onnx|vnnlib/sat_v75_c99.vnnlib|100",
+    "onnx/unsat_v75_c99.onnx|vnnlib/unsat_v75_c99.vnnlib|100",
+    "onnx/sat_v82_c130.onnx|vnnlib/sat_v82_c130.vnnlib|100",
+    "onnx/unsat_v82_c130.onnx|vnnlib/unsat_v82_c130.vnnlib|100",
+    "onnx/sat_v64_c234.onnx|vnnlib/sat_v64_c234.vnnlib|100",
+    "onnx/unsat_v64_c234.onnx|vnnlib/unsat_v64_c234.vnnlib|100",
+    "onnx/sat_v39_c77.onnx|vnnlib/sat_v39_c77.vnnlib|100",
+    "onnx/unsat_v39_c77.onnx|vnnlib/unsat_v39_c77.vnnlib|100",
+    "onnx/sat_v16_c39.onnx|vnnlib/sat_v16_c39.vnnlib|100",
+    "onnx/unsat_v16_c39.onnx|vnnlib/unsat_v16_c39.vnnlib|100",
+    "onnx/sat_v85_c207.onnx|vnnlib/sat_v85_c207.vnnlib|100",
+    "onnx/unsat_v85_c207.onnx|vnnlib/unsat_v85_c207.vnnlib|100",
+    "onnx/sat_v44_c52.onnx|vnnlib/sat_v44_c52.vnnlib|100",
+    "onnx/unsat_v44_c52.onnx|vnnlib/unsat_v44_c52.vnnlib|100"
+  ],
+  "std_config": {},
+  "hpo_config": {},
+  "author_config": {
+    "onnx/sat_v30_c38.onnx|vnnlib/sat_v30_c38.vnnlib|100": {
+      "time": 0.4937317371368408,
+      "result": {
+        "running_time": 0.4937317371368408,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v30_c38.onnx|vnnlib/unsat_v30_c38.vnnlib|100": {
+      "time": 1.5632076263427734,
+      "result": {
+        "running_time": 1.5632076263427734,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v65_c187.onnx|vnnlib/sat_v65_c187.vnnlib|100": {
+      "time": 0.5309832096099854,
+      "result": {
+        "running_time": 0.5309832096099854,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v65_c187.onnx|vnnlib/unsat_v65_c187.vnnlib|100": {
+      "time": 1.2616355419158936,
+      "result": {
+        "running_time": 1.2616355419158936,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v91_c217.onnx|vnnlib/sat_v91_c217.vnnlib|100": {
+      "time": 0.5773594379425049,
+      "result": {
+        "running_time": 0.5773594379425049,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v91_c217.onnx|vnnlib/unsat_v91_c217.vnnlib|100": {
+      "time": 2.0411298274993896,
+      "result": {
+        "running_time": 2.0411298274993896,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v14_c57.onnx|vnnlib/sat_v14_c57.vnnlib|100": {
+      "time": 0.4073452949523926,
+      "result": {
+        "running_time": 0.4073452949523926,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v14_c57.onnx|vnnlib/unsat_v14_c57.vnnlib|100": {
+      "time": 1.1497418880462646,
+      "result": {
+        "running_time": 1.1497418880462646,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v95_c275.onnx|vnnlib/sat_v95_c275.vnnlib|100": {
+      "time": 0.8217055797576904,
+      "result": {
+        "running_time": 0.8217055797576904,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v95_c275.onnx|vnnlib/unsat_v95_c275.vnnlib|100": {
+      "time": 1.3821876049041748,
+      "result": {
+        "running_time": 1.3821876049041748,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v6_c27.onnx|vnnlib/sat_v6_c27.vnnlib|100": {
+      "time": 0.5101268291473389,
+      "result": {
+        "running_time": 0.5101268291473389,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v6_c30.onnx|vnnlib/unsat_v6_c30.vnnlib|100": {
+      "time": 1.1867589950561523,
+      "result": {
+        "running_time": 1.1867589950561523,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v100_c373.onnx|vnnlib/sat_v100_c373.vnnlib|100": {
+      "time": 0.5603995323181152,
+      "result": {
+        "running_time": 0.5603995323181152,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v100_c373.onnx|vnnlib/unsat_v100_c373.vnnlib|100": {
+      "time": 1.6871109008789062,
+      "result": {
+        "running_time": 1.6871109008789062,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v51_c255.onnx|vnnlib/sat_v51_c255.vnnlib|100": {
+      "time": 0.5063843727111816,
+      "result": {
+        "running_time": 0.5063843727111816,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v51_c255.onnx|vnnlib/unsat_v51_c255.vnnlib|100": {
+      "time": 1.5224003791809082,
+      "result": {
+        "running_time": 1.5224003791809082,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v25_c45.onnx|vnnlib/sat_v25_c45.vnnlib|100": {
+      "time": 0.42315006256103516,
+      "result": {
+        "running_time": 0.42315006256103516,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v25_c45.onnx|vnnlib/unsat_v25_c45.vnnlib|100": {
+      "time": 1.3170137405395508,
+      "result": {
+        "running_time": 1.3170137405395508,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v90_c111.onnx|vnnlib/sat_v90_c111.vnnlib|100": {
+      "time": 0.4698784351348877,
+      "result": {
+        "running_time": 0.4698784351348877,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v90_c111.onnx|vnnlib/unsat_v90_c111.vnnlib|100": {
+      "time": 1.508260726928711,
+      "result": {
+        "running_time": 1.508260726928711,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v63_c267.onnx|vnnlib/sat_v63_c267.vnnlib|100": {
+      "time": 0.5189929008483887,
+      "result": {
+        "running_time": 0.5189929008483887,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v63_c267.onnx|vnnlib/unsat_v63_c267.vnnlib|100": {
+      "time": 1.5305442810058594,
+      "result": {
+        "running_time": 1.5305442810058594,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v18_c87.onnx|vnnlib/sat_v18_c87.vnnlib|100": {
+      "time": 0.5155487060546875,
+      "result": {
+        "running_time": 0.5155487060546875,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v18_c88.onnx|vnnlib/unsat_v18_c88.vnnlib|100": {
+      "time": 1.2294669151306152,
+      "result": {
+        "running_time": 1.2294669151306152,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v92_c117.onnx|vnnlib/sat_v92_c117.vnnlib|100": {
+      "time": 0.5177106857299805,
+      "result": {
+        "running_time": 0.5177106857299805,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v92_c117.onnx|vnnlib/unsat_v92_c117.vnnlib|100": {
+      "time": 1.4790043830871582,
+      "result": {
+        "running_time": 1.4790043830871582,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v94_c313.onnx|vnnlib/sat_v94_c313.vnnlib|100": {
+      "time": 0.5698471069335938,
+      "result": {
+        "running_time": 0.5698471069335938,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v94_c313.onnx|vnnlib/unsat_v94_c313.vnnlib|100": {
+      "time": 1.5189905166625977,
+      "result": {
+        "running_time": 1.5189905166625977,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v24_c66.onnx|vnnlib/sat_v24_c66.vnnlib|100": {
+      "time": 0.4208962917327881,
+      "result": {
+        "running_time": 0.4208962917327881,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v24_c66.onnx|vnnlib/unsat_v24_c66.vnnlib|100": {
+      "time": 1.1849861145019531,
+      "result": {
+        "running_time": 1.1849861145019531,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v67_c154.onnx|vnnlib/sat_v67_c154.vnnlib|100": {
+      "time": 0.5198512077331543,
+      "result": {
+        "running_time": 0.5198512077331543,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v67_c154.onnx|vnnlib/unsat_v67_c154.vnnlib|100": {
+      "time": 1.4187841415405273,
+      "result": {
+        "running_time": 1.4187841415405273,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v58_c75.onnx|vnnlib/sat_v58_c75.vnnlib|100": {
+      "time": 0.5235981941223145,
+      "result": {
+        "running_time": 0.5235981941223145,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v58_c75.onnx|vnnlib/unsat_v58_c75.vnnlib|100": {
+      "time": 1.5434856414794922,
+      "result": {
+        "running_time": 1.5434856414794922,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v40_c142.onnx|vnnlib/sat_v40_c142.vnnlib|100": {
+      "time": 0.5289838314056396,
+      "result": {
+        "running_time": 0.5289838314056396,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v40_c142.onnx|vnnlib/unsat_v40_c142.vnnlib|100": {
+      "time": 1.88189697265625,
+      "result": {
+        "running_time": 1.88189697265625,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v26_c84.onnx|vnnlib/sat_v26_c84.vnnlib|100": {
+      "time": 0.42180728912353516,
+      "result": {
+        "running_time": 0.42180728912353516,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v26_c84.onnx|vnnlib/unsat_v26_c84.vnnlib|100": {
+      "time": 1.5221326351165771,
+      "result": {
+        "running_time": 1.5221326351165771,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v46_c142.onnx|vnnlib/sat_v46_c142.vnnlib|100": {
+      "time": 0.523878812789917,
+      "result": {
+        "running_time": 0.523878812789917,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v46_c142.onnx|vnnlib/unsat_v46_c142.vnnlib|100": {
+      "time": 1.3099932670593262,
+      "result": {
+        "running_time": 1.3099932670593262,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v56_c239.onnx|vnnlib/sat_v56_c239.vnnlib|100": {
+      "time": 0.5223877429962158,
+      "result": {
+        "running_time": 0.5223877429962158,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v56_c239.onnx|vnnlib/unsat_v56_c239.vnnlib|100": {
+      "time": 1.4999024868011475,
+      "result": {
+        "running_time": 1.4999024868011475,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v10_c26.onnx|vnnlib/sat_v10_c26.vnnlib|100": {
+      "time": 0.49547815322875977,
+      "result": {
+        "running_time": 0.49547815322875977,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v10_c26.onnx|vnnlib/unsat_v10_c26.vnnlib|100": {
+      "time": 1.053861379623413,
+      "result": {
+        "running_time": 1.053861379623413,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v73_c156.onnx|vnnlib/sat_v73_c156.vnnlib|100": {
+      "time": 0.4981346130371094,
+      "result": {
+        "running_time": 0.4981346130371094,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v73_c156.onnx|vnnlib/unsat_v73_c156.vnnlib|100": {
+      "time": 1.431746244430542,
+      "result": {
+        "running_time": 1.431746244430542,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v85_c186.onnx|vnnlib/sat_v85_c186.vnnlib|100": {
+      "time": 0.4359588623046875,
+      "result": {
+        "running_time": 0.4359588623046875,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v85_c186.onnx|vnnlib/unsat_v85_c186.vnnlib|100": {
+      "time": 1.4198248386383057,
+      "result": {
+        "running_time": 1.4198248386383057,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v54_c125.onnx|vnnlib/sat_v54_c125.vnnlib|100": {
+      "time": 0.5174291133880615,
+      "result": {
+        "running_time": 0.5174291133880615,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v54_c125.onnx|vnnlib/unsat_v54_c125.vnnlib|100": {
+      "time": 1.3831462860107422,
+      "result": {
+        "running_time": 1.3831462860107422,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v9_c9.onnx|vnnlib/sat_v9_c9.vnnlib|100": {
+      "time": 0.4891927242279053,
+      "result": {
+        "running_time": 0.4891927242279053,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v9_c9.onnx|vnnlib/unsat_v9_c9.vnnlib|100": {
+      "time": 1.0494744777679443,
+      "result": {
+        "running_time": 1.0494744777679443,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v9_c14.onnx|vnnlib/sat_v9_c14.vnnlib|100": {
+      "time": 0.5057919025421143,
+      "result": {
+        "running_time": 0.5057919025421143,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v9_c14.onnx|vnnlib/unsat_v9_c14.vnnlib|100": {
+      "time": 1.0452296733856201,
+      "result": {
+        "running_time": 1.0452296733856201,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v92_c180.onnx|vnnlib/sat_v92_c180.vnnlib|100": {
+      "time": 0.4762892723083496,
+      "result": {
+        "running_time": 0.4762892723083496,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v92_c180.onnx|vnnlib/unsat_v92_c180.vnnlib|100": {
+      "time": 1.4576287269592285,
+      "result": {
+        "running_time": 1.4576287269592285,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v83_c328.onnx|vnnlib/sat_v83_c328.vnnlib|100": {
+      "time": 0.5439422130584717,
+      "result": {
+        "running_time": 0.5439422130584717,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v83_c328.onnx|vnnlib/unsat_v83_c328.vnnlib|100": {
+      "time": 1.6059811115264893,
+      "result": {
+        "running_time": 1.6059811115264893,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v37_c63.onnx|vnnlib/sat_v37_c63.vnnlib|100": {
+      "time": 0.5057132244110107,
+      "result": {
+        "running_time": 0.5057132244110107,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v37_c63.onnx|vnnlib/unsat_v37_c63.vnnlib|100": {
+      "time": 1.6038239002227783,
+      "result": {
+        "running_time": 1.6038239002227783,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v99_c485.onnx|vnnlib/sat_v99_c485.vnnlib|100": {
+      "time": 0.5819940567016602,
+      "result": {
+        "running_time": 0.5819940567016602,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v99_c485.onnx|vnnlib/unsat_v99_c485.vnnlib|100": {
+      "time": 1.5290040969848633,
+      "result": {
+        "running_time": 1.5290040969848633,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v94_c377.onnx|vnnlib/sat_v94_c377.vnnlib|100": {
+      "time": 0.5812714099884033,
+      "result": {
+        "running_time": 0.5812714099884033,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v94_c377.onnx|vnnlib/unsat_v94_c377.vnnlib|100": {
+      "time": 1.4956374168395996,
+      "result": {
+        "running_time": 1.4956374168395996,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v87_c243.onnx|vnnlib/sat_v87_c243.vnnlib|100": {
+      "time": 0.5936753749847412,
+      "result": {
+        "running_time": 0.5936753749847412,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v87_c243.onnx|vnnlib/unsat_v87_c243.vnnlib|100": {
+      "time": 1.4879553318023682,
+      "result": {
+        "running_time": 1.4879553318023682,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v25_c40.onnx|vnnlib/sat_v25_c40.vnnlib|100": {
+      "time": 0.5077617168426514,
+      "result": {
+        "running_time": 0.5077617168426514,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v25_c40.onnx|vnnlib/unsat_v25_c40.vnnlib|100": {
+      "time": 1.2068922519683838,
+      "result": {
+        "running_time": 1.2068922519683838,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v34_c98.onnx|vnnlib/sat_v34_c98.vnnlib|100": {
+      "time": 0.492046594619751,
+      "result": {
+        "running_time": 0.492046594619751,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v34_c98.onnx|vnnlib/unsat_v34_c98.vnnlib|100": {
+      "time": 1.4982919692993164,
+      "result": {
+        "running_time": 1.4982919692993164,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v70_c178.onnx|vnnlib/sat_v70_c178.vnnlib|100": {
+      "time": 0.5049784183502197,
+      "result": {
+        "running_time": 0.5049784183502197,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v70_c178.onnx|vnnlib/unsat_v70_c178.vnnlib|100": {
+      "time": 1.3860385417938232,
+      "result": {
+        "running_time": 1.3860385417938232,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v20_c40.onnx|vnnlib/sat_v20_c40.vnnlib|100": {
+      "time": 0.5112111568450928,
+      "result": {
+        "running_time": 0.5112111568450928,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v20_c40.onnx|vnnlib/unsat_v20_c40.vnnlib|100": {
+      "time": 1.2942728996276855,
+      "result": {
+        "running_time": 1.2942728996276855,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v30_c44.onnx|vnnlib/sat_v30_c44.vnnlib|100": {
+      "time": 0.5035724639892578,
+      "result": {
+        "running_time": 0.5035724639892578,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v30_c44.onnx|vnnlib/unsat_v30_c44.vnnlib|100": {
+      "time": 1.4620592594146729,
+      "result": {
+        "running_time": 1.4620592594146729,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v63_c286.onnx|vnnlib/sat_v63_c286.vnnlib|100": {
+      "time": 0.5096487998962402,
+      "result": {
+        "running_time": 0.5096487998962402,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v63_c286.onnx|vnnlib/unsat_v63_c286.vnnlib|100": {
+      "time": 1.9260425567626953,
+      "result": {
+        "running_time": 1.9260425567626953,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v38_c132.onnx|vnnlib/sat_v38_c132.vnnlib|100": {
+      "time": 0.501802921295166,
+      "result": {
+        "running_time": 0.501802921295166,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v38_c132.onnx|vnnlib/unsat_v38_c132.vnnlib|100": {
+      "time": 1.337364673614502,
+      "result": {
+        "running_time": 1.337364673614502,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v33_c140.onnx|vnnlib/sat_v33_c140.vnnlib|100": {
+      "time": 0.4790153503417969,
+      "result": {
+        "running_time": 0.4790153503417969,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v33_c140.onnx|vnnlib/unsat_v33_c140.vnnlib|100": {
+      "time": 1.769193410873413,
+      "result": {
+        "running_time": 1.769193410873413,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v90_c449.onnx|vnnlib/sat_v90_c449.vnnlib|100": {
+      "time": 0.5476415157318115,
+      "result": {
+        "running_time": 0.5476415157318115,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v90_c449.onnx|vnnlib/unsat_v90_c449.vnnlib|100": {
+      "time": 1.4638335704803467,
+      "result": {
+        "running_time": 1.4638335704803467,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v75_c99.onnx|vnnlib/sat_v75_c99.vnnlib|100": {
+      "time": 0.5044500827789307,
+      "result": {
+        "running_time": 0.5044500827789307,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v75_c99.onnx|vnnlib/unsat_v75_c99.vnnlib|100": {
+      "time": 1.4310131072998047,
+      "result": {
+        "running_time": 1.4310131072998047,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v82_c130.onnx|vnnlib/sat_v82_c130.vnnlib|100": {
+      "time": 0.42868638038635254,
+      "result": {
+        "running_time": 0.42868638038635254,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v82_c130.onnx|vnnlib/unsat_v82_c130.vnnlib|100": {
+      "time": 1.3939056396484375,
+      "result": {
+        "running_time": 1.3939056396484375,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v64_c234.onnx|vnnlib/sat_v64_c234.vnnlib|100": {
+      "time": 0.5358028411865234,
+      "result": {
+        "running_time": 0.5358028411865234,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v64_c234.onnx|vnnlib/unsat_v64_c234.vnnlib|100": {
+      "time": 1.5346095561981201,
+      "result": {
+        "running_time": 1.5346095561981201,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v39_c77.onnx|vnnlib/sat_v39_c77.vnnlib|100": {
+      "time": 0.495938777923584,
+      "result": {
+        "running_time": 0.495938777923584,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v39_c77.onnx|vnnlib/unsat_v39_c77.vnnlib|100": {
+      "time": 1.4315509796142578,
+      "result": {
+        "running_time": 1.4315509796142578,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v16_c39.onnx|vnnlib/sat_v16_c39.vnnlib|100": {
+      "time": 0.5069200992584229,
+      "result": {
+        "running_time": 0.5069200992584229,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v16_c39.onnx|vnnlib/unsat_v16_c39.vnnlib|100": {
+      "time": 1.1239080429077148,
+      "result": {
+        "running_time": 1.1239080429077148,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v85_c207.onnx|vnnlib/sat_v85_c207.vnnlib|100": {
+      "time": 0.4366326332092285,
+      "result": {
+        "running_time": 0.4366326332092285,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v85_c207.onnx|vnnlib/unsat_v85_c207.vnnlib|100": {
+      "time": 1.501157522201538,
+      "result": {
+        "running_time": 1.501157522201538,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/sat_v44_c52.onnx|vnnlib/sat_v44_c52.vnnlib|100": {
+      "time": 0.4164886474609375,
+      "result": {
+        "running_time": 0.4164886474609375,
+        "result": "sat",
+        "config_hash": 969723069996272962
+      }
+    },
+    "onnx/unsat_v44_c52.onnx|vnnlib/unsat_v44_c52.vnnlib|100": {
+      "time": 1.6336994171142578,
+      "result": {
+        "running_time": 1.6336994171142578,
+        "result": "unsat",
+        "config_hash": 969723069996272962
+      }
+    }
+  }
+}

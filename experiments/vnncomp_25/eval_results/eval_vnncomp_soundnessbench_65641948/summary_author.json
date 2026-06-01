@@ -1,0 +1,10 @@
+{
+  "author_config": {
+    "num_verified": 0,
+    "num_timeout": 0,
+    "num_unknown": 50,
+    "total_time": 322.19589138031006,
+    "avg_time": 6.443917827606201,
+    "median_time": 6.651827692985535
+  }
+}

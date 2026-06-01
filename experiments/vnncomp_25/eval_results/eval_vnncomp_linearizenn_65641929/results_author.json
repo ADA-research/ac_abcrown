@@ -1,0 +1,548 @@
+{
+  "instances": [
+    "onnx/AllInOne_10_10.onnx|vnnlib/prop_10_10.vnnlib|900",
+    "onnx/AllInOne_10_10.onnx|vnnlib/prop_10_10_0.vnnlib|900",
+    "onnx/AllInOne_10_10.onnx|vnnlib/prop_10_10_1.vnnlib|900",
+    "onnx/AllInOne_10_10.onnx|vnnlib/prop_10_10_2.vnnlib|900",
+    "onnx/AllInOne_10_10.onnx|vnnlib/prop_10_10_3.vnnlib|900",
+    "onnx/AllInOne_10_10.onnx|vnnlib/prop_10_10_4.vnnlib|900",
+    "onnx/AllInOne_30_30.onnx|vnnlib/prop_30_30.vnnlib|900",
+    "onnx/AllInOne_30_30.onnx|vnnlib/prop_30_30_0.vnnlib|900",
+    "onnx/AllInOne_30_30.onnx|vnnlib/prop_30_30_1.vnnlib|900",
+    "onnx/AllInOne_30_30.onnx|vnnlib/prop_30_30_2.vnnlib|900",
+    "onnx/AllInOne_30_30.onnx|vnnlib/prop_30_30_3.vnnlib|900",
+    "onnx/AllInOne_30_30.onnx|vnnlib/prop_30_30_4.vnnlib|900",
+    "onnx/AllInOne_30_80.onnx|vnnlib/prop_30_80.vnnlib|900",
+    "onnx/AllInOne_30_80.onnx|vnnlib/prop_30_80_0.vnnlib|900",
+    "onnx/AllInOne_30_80.onnx|vnnlib/prop_30_80_1.vnnlib|900",
+    "onnx/AllInOne_30_80.onnx|vnnlib/prop_30_80_2.vnnlib|900",
+    "onnx/AllInOne_30_80.onnx|vnnlib/prop_30_80_3.vnnlib|900",
+    "onnx/AllInOne_30_80.onnx|vnnlib/prop_30_80_4.vnnlib|900",
+    "onnx/AllInOne_50_50.onnx|vnnlib/prop_50_50.vnnlib|900",
+    "onnx/AllInOne_50_50.onnx|vnnlib/prop_50_50_0.vnnlib|900",
+    "onnx/AllInOne_50_50.onnx|vnnlib/prop_50_50_1.vnnlib|900",
+    "onnx/AllInOne_50_50.onnx|vnnlib/prop_50_50_2.vnnlib|900",
+    "onnx/AllInOne_50_50.onnx|vnnlib/prop_50_50_3.vnnlib|900",
+    "onnx/AllInOne_50_50.onnx|vnnlib/prop_50_50_4.vnnlib|900",
+    "onnx/AllInOne_50_120.onnx|vnnlib/prop_50_120.vnnlib|900",
+    "onnx/AllInOne_50_120.onnx|vnnlib/prop_50_120_0.vnnlib|900",
+    "onnx/AllInOne_50_120.onnx|vnnlib/prop_50_120_1.vnnlib|900",
+    "onnx/AllInOne_50_120.onnx|vnnlib/prop_50_120_2.vnnlib|900",
+    "onnx/AllInOne_50_120.onnx|vnnlib/prop_50_120_3.vnnlib|900",
+    "onnx/AllInOne_50_120.onnx|vnnlib/prop_50_120_4.vnnlib|900",
+    "onnx/AllInOne_80_30.onnx|vnnlib/prop_80_30.vnnlib|900",
+    "onnx/AllInOne_80_30.onnx|vnnlib/prop_80_30_0.vnnlib|900",
+    "onnx/AllInOne_80_30.onnx|vnnlib/prop_80_30_1.vnnlib|900",
+    "onnx/AllInOne_80_30.onnx|vnnlib/prop_80_30_2.vnnlib|900",
+    "onnx/AllInOne_80_30.onnx|vnnlib/prop_80_30_3.vnnlib|900",
+    "onnx/AllInOne_80_30.onnx|vnnlib/prop_80_30_4.vnnlib|900",
+    "onnx/AllInOne_80_80.onnx|vnnlib/prop_80_80.vnnlib|900",
+    "onnx/AllInOne_80_80.onnx|vnnlib/prop_80_80_0.vnnlib|900",
+    "onnx/AllInOne_80_80.onnx|vnnlib/prop_80_80_1.vnnlib|900",
+    "onnx/AllInOne_80_80.onnx|vnnlib/prop_80_80_2.vnnlib|900",
+    "onnx/AllInOne_80_80.onnx|vnnlib/prop_80_80_3.vnnlib|900",
+    "onnx/AllInOne_80_80.onnx|vnnlib/prop_80_80_4.vnnlib|900",
+    "onnx/AllInOne_120_30.onnx|vnnlib/prop_120_30.vnnlib|900",
+    "onnx/AllInOne_120_30.onnx|vnnlib/prop_120_30_0.vnnlib|900",
+    "onnx/AllInOne_120_30.onnx|vnnlib/prop_120_30_1.vnnlib|900",
+    "onnx/AllInOne_120_30.onnx|vnnlib/prop_120_30_2.vnnlib|900",
+    "onnx/AllInOne_120_30.onnx|vnnlib/prop_120_30_3.vnnlib|900",
+    "onnx/AllInOne_120_30.onnx|vnnlib/prop_120_30_4.vnnlib|900",
+    "onnx/AllInOne_120_50.onnx|vnnlib/prop_120_50.vnnlib|900",
+    "onnx/AllInOne_120_50.onnx|vnnlib/prop_120_50_0.vnnlib|900",
+    "onnx/AllInOne_120_50.onnx|vnnlib/prop_120_50_1.vnnlib|900",
+    "onnx/AllInOne_120_50.onnx|vnnlib/prop_120_50_2.vnnlib|900",
+    "onnx/AllInOne_120_50.onnx|vnnlib/prop_120_50_3.vnnlib|900",
+    "onnx/AllInOne_120_50.onnx|vnnlib/prop_120_50_4.vnnlib|900",
+    "onnx/AllInOne_120_120.onnx|vnnlib/prop_120_120.vnnlib|900",
+    "onnx/AllInOne_120_120.onnx|vnnlib/prop_120_120_0.vnnlib|900",
+    "onnx/AllInOne_120_120.onnx|vnnlib/prop_120_120_1.vnnlib|900",
+    "onnx/AllInOne_120_120.onnx|vnnlib/prop_120_120_2.vnnlib|900",
+    "onnx/AllInOne_120_120.onnx|vnnlib/prop_120_120_3.vnnlib|900",
+    "onnx/AllInOne_120_120.onnx|vnnlib/prop_120_120_4.vnnlib|900"
+  ],
+  "std_config": {},
+  "hpo_config": {},
+  "author_config": {
+    "onnx/AllInOne_10_10.onnx|vnnlib/prop_10_10.vnnlib|900": {
+      "time": 2.215413808822632,
+      "result": {
+        "running_time": 2.215413808822632,
+        "result": "sat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_10_10.onnx|vnnlib/prop_10_10_0.vnnlib|900": {
+      "time": 1.6413335800170898,
+      "result": {
+        "running_time": 1.6413335800170898,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_10_10.onnx|vnnlib/prop_10_10_1.vnnlib|900": {
+      "time": 2.2460014820098877,
+      "result": {
+        "running_time": 2.2460014820098877,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_10_10.onnx|vnnlib/prop_10_10_2.vnnlib|900": {
+      "time": 2.44292950630188,
+      "result": {
+        "running_time": 2.44292950630188,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_10_10.onnx|vnnlib/prop_10_10_3.vnnlib|900": {
+      "time": 2.204669713973999,
+      "result": {
+        "running_time": 2.204669713973999,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_10_10.onnx|vnnlib/prop_10_10_4.vnnlib|900": {
+      "time": 2.1729578971862793,
+      "result": {
+        "running_time": 2.1729578971862793,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_30_30.onnx|vnnlib/prop_30_30.vnnlib|900": {
+      "time": 3.4618794918060303,
+      "result": {
+        "running_time": 3.4618794918060303,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_30_30.onnx|vnnlib/prop_30_30_0.vnnlib|900": {
+      "time": 2.2536721229553223,
+      "result": {
+        "running_time": 2.2536721229553223,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_30_30.onnx|vnnlib/prop_30_30_1.vnnlib|900": {
+      "time": 2.2417783737182617,
+      "result": {
+        "running_time": 2.2417783737182617,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_30_30.onnx|vnnlib/prop_30_30_2.vnnlib|900": {
+      "time": 1.6477775573730469,
+      "result": {
+        "running_time": 1.6477775573730469,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_30_30.onnx|vnnlib/prop_30_30_3.vnnlib|900": {
+      "time": 2.363219976425171,
+      "result": {
+        "running_time": 2.363219976425171,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_30_30.onnx|vnnlib/prop_30_30_4.vnnlib|900": {
+      "time": 2.946078300476074,
+      "result": {
+        "running_time": 2.946078300476074,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_30_80.onnx|vnnlib/prop_30_80.vnnlib|900": {
+      "time": 2.8189730644226074,
+      "result": {
+        "running_time": 2.8189730644226074,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_30_80.onnx|vnnlib/prop_30_80_0.vnnlib|900": {
+      "time": 2.3462255001068115,
+      "result": {
+        "running_time": 2.3462255001068115,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_30_80.onnx|vnnlib/prop_30_80_1.vnnlib|900": {
+      "time": 2.6194348335266113,
+      "result": {
+        "running_time": 2.6194348335266113,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_30_80.onnx|vnnlib/prop_30_80_2.vnnlib|900": {
+      "time": 3.1730639934539795,
+      "result": {
+        "running_time": 3.1730639934539795,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_30_80.onnx|vnnlib/prop_30_80_3.vnnlib|900": {
+      "time": 2.150519609451294,
+      "result": {
+        "running_time": 2.150519609451294,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_30_80.onnx|vnnlib/prop_30_80_4.vnnlib|900": {
+      "time": 1.9845929145812988,
+      "result": {
+        "running_time": 1.9845929145812988,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_50_50.onnx|vnnlib/prop_50_50.vnnlib|900": {
+      "time": 2.3355085849761963,
+      "result": {
+        "running_time": 2.3355085849761963,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_50_50.onnx|vnnlib/prop_50_50_0.vnnlib|900": {
+      "time": 2.06648850440979,
+      "result": {
+        "running_time": 2.06648850440979,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_50_50.onnx|vnnlib/prop_50_50_1.vnnlib|900": {
+      "time": 2.168088436126709,
+      "result": {
+        "running_time": 2.168088436126709,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_50_50.onnx|vnnlib/prop_50_50_2.vnnlib|900": {
+      "time": 2.212796449661255,
+      "result": {
+        "running_time": 2.212796449661255,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_50_50.onnx|vnnlib/prop_50_50_3.vnnlib|900": {
+      "time": 1.9939470291137695,
+      "result": {
+        "running_time": 1.9939470291137695,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_50_50.onnx|vnnlib/prop_50_50_4.vnnlib|900": {
+      "time": 2.4139418601989746,
+      "result": {
+        "running_time": 2.4139418601989746,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_50_120.onnx|vnnlib/prop_50_120.vnnlib|900": {
+      "time": 3.768991708755493,
+      "result": {
+        "running_time": 3.768991708755493,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_50_120.onnx|vnnlib/prop_50_120_0.vnnlib|900": {
+      "time": 3.0421106815338135,
+      "result": {
+        "running_time": 3.0421106815338135,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_50_120.onnx|vnnlib/prop_50_120_1.vnnlib|900": {
+      "time": 2.162282705307007,
+      "result": {
+        "running_time": 2.162282705307007,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_50_120.onnx|vnnlib/prop_50_120_2.vnnlib|900": {
+      "time": 2.2042152881622314,
+      "result": {
+        "running_time": 2.2042152881622314,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_50_120.onnx|vnnlib/prop_50_120_3.vnnlib|900": {
+      "time": 2.214594602584839,
+      "result": {
+        "running_time": 2.214594602584839,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_50_120.onnx|vnnlib/prop_50_120_4.vnnlib|900": {
+      "time": 2.1409971714019775,
+      "result": {
+        "running_time": 2.1409971714019775,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_80_30.onnx|vnnlib/prop_80_30.vnnlib|900": {
+      "time": 2.2141377925872803,
+      "result": {
+        "running_time": 2.2141377925872803,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_80_30.onnx|vnnlib/prop_80_30_0.vnnlib|900": {
+      "time": 2.169079065322876,
+      "result": {
+        "running_time": 2.169079065322876,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_80_30.onnx|vnnlib/prop_80_30_1.vnnlib|900": {
+      "time": 2.0821878910064697,
+      "result": {
+        "running_time": 2.0821878910064697,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_80_30.onnx|vnnlib/prop_80_30_2.vnnlib|900": {
+      "time": 2.188854694366455,
+      "result": {
+        "running_time": 2.188854694366455,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_80_30.onnx|vnnlib/prop_80_30_3.vnnlib|900": {
+      "time": 2.366044282913208,
+      "result": {
+        "running_time": 2.366044282913208,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_80_30.onnx|vnnlib/prop_80_30_4.vnnlib|900": {
+      "time": 2.021315813064575,
+      "result": {
+        "running_time": 2.021315813064575,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_80_80.onnx|vnnlib/prop_80_80.vnnlib|900": {
+      "time": 2.1806845664978027,
+      "result": {
+        "running_time": 2.1806845664978027,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_80_80.onnx|vnnlib/prop_80_80_0.vnnlib|900": {
+      "time": 2.730295181274414,
+      "result": {
+        "running_time": 2.730295181274414,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_80_80.onnx|vnnlib/prop_80_80_1.vnnlib|900": {
+      "time": 2.610553503036499,
+      "result": {
+        "running_time": 2.610553503036499,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_80_80.onnx|vnnlib/prop_80_80_2.vnnlib|900": {
+      "time": 2.028963327407837,
+      "result": {
+        "running_time": 2.028963327407837,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_80_80.onnx|vnnlib/prop_80_80_3.vnnlib|900": {
+      "time": 2.084576368331909,
+      "result": {
+        "running_time": 2.084576368331909,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_80_80.onnx|vnnlib/prop_80_80_4.vnnlib|900": {
+      "time": 2.159848690032959,
+      "result": {
+        "running_time": 2.159848690032959,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_120_30.onnx|vnnlib/prop_120_30.vnnlib|900": {
+      "time": 2.263925790786743,
+      "result": {
+        "running_time": 2.263925790786743,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_120_30.onnx|vnnlib/prop_120_30_0.vnnlib|900": {
+      "time": 2.089569091796875,
+      "result": {
+        "running_time": 2.089569091796875,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_120_30.onnx|vnnlib/prop_120_30_1.vnnlib|900": {
+      "time": 3.1384053230285645,
+      "result": {
+        "running_time": 3.1384053230285645,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_120_30.onnx|vnnlib/prop_120_30_2.vnnlib|900": {
+      "time": 2.5137557983398438,
+      "result": {
+        "running_time": 2.5137557983398438,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_120_30.onnx|vnnlib/prop_120_30_3.vnnlib|900": {
+      "time": 2.807602643966675,
+      "result": {
+        "running_time": 2.807602643966675,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_120_30.onnx|vnnlib/prop_120_30_4.vnnlib|900": {
+      "time": 2.227454900741577,
+      "result": {
+        "running_time": 2.227454900741577,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_120_50.onnx|vnnlib/prop_120_50.vnnlib|900": {
+      "time": 2.09100604057312,
+      "result": {
+        "running_time": 2.09100604057312,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_120_50.onnx|vnnlib/prop_120_50_0.vnnlib|900": {
+      "time": 1.980600357055664,
+      "result": {
+        "running_time": 1.980600357055664,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_120_50.onnx|vnnlib/prop_120_50_1.vnnlib|900": {
+      "time": 2.0754451751708984,
+      "result": {
+        "running_time": 2.0754451751708984,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_120_50.onnx|vnnlib/prop_120_50_2.vnnlib|900": {
+      "time": 2.027405023574829,
+      "result": {
+        "running_time": 2.027405023574829,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_120_50.onnx|vnnlib/prop_120_50_3.vnnlib|900": {
+      "time": 2.1564369201660156,
+      "result": {
+        "running_time": 2.1564369201660156,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_120_50.onnx|vnnlib/prop_120_50_4.vnnlib|900": {
+      "time": 2.184786319732666,
+      "result": {
+        "running_time": 2.184786319732666,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_120_120.onnx|vnnlib/prop_120_120.vnnlib|900": {
+      "time": 1.9041030406951904,
+      "result": {
+        "running_time": 1.9041030406951904,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_120_120.onnx|vnnlib/prop_120_120_0.vnnlib|900": {
+      "time": 2.0067739486694336,
+      "result": {
+        "running_time": 2.0067739486694336,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_120_120.onnx|vnnlib/prop_120_120_1.vnnlib|900": {
+      "time": 1.9683599472045898,
+      "result": {
+        "running_time": 1.9683599472045898,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_120_120.onnx|vnnlib/prop_120_120_2.vnnlib|900": {
+      "time": 1.8949100971221924,
+      "result": {
+        "running_time": 1.8949100971221924,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_120_120.onnx|vnnlib/prop_120_120_3.vnnlib|900": {
+      "time": 1.9063591957092285,
+      "result": {
+        "running_time": 1.9063591957092285,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    },
+    "onnx/AllInOne_120_120.onnx|vnnlib/prop_120_120_4.vnnlib|900": {
+      "time": 1.9603099822998047,
+      "result": {
+        "running_time": 1.9603099822998047,
+        "result": "unsat",
+        "config_hash": 2520045034263608591
+      }
+    }
+  }
+}

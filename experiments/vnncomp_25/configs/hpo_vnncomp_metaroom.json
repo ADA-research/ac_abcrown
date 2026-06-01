@@ -1,0 +1,21 @@
+{
+    "experiment_name": "vnncomp_metaroom",
+    "benchmark_dir": "/hpcwork/ck934405/vnncomp2025_benchmarks_train/benchmarks/metaroom_2023",
+    "train_instances": "instances.csv",
+    "test_instances": "instances.csv",
+    "walltime_limit": 86400,
+    "trial_limit": 10000000000,
+    "no_cores": 28,
+    "results_path": "experiments/vnncomp_25/results",
+    "tune_on_test": true,
+    "seed": 42,
+    "include_bab": true,
+    "include_mip": false,
+    "include_bab_refine": false,
+    "include_input_split": false,
+    "include_attack": true,
+    "tune_attack_extensive": false,
+    "fixed_config_keys": {
+        "model:onnx_quirks": "{'Reshape': {'fix_batch_size': True}}"
+    }
+}

@@ -1,0 +1,17 @@
+{
+  "attack:attack_preset": "weak",
+  "attack:pgd_order": "after",
+  "bab:cut:bab_cut": true,
+  "bab:cut:cplex_cuts": false,
+  "general:complete_verifier": "mip",
+  "general:device": "cuda",
+  "general:enable_incomplete_verification": true,
+  "solver:bound_prop_method": "alpha-crown",
+  "solver:alpha-crown:alpha": true,
+  "solver:alpha-crown:full_conv_alpha": false,
+  "solver:alpha-crown:iteration": 15,
+  "solver:alpha-crown:lr_alpha": 0.004902426712827716,
+  "solver:alpha-crown:lr_decay": 0.8186680274411496,
+  "solver:alpha-crown:matmul_share_alphas": false,
+  "solver:alpha-crown:share_alphas": true
+}

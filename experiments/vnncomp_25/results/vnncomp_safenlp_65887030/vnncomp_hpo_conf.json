@@ -1,0 +1,10 @@
+{
+      "attack:attack_preset": "weak",
+      "attack:pgd_order": "before",
+      "bab:cut:bab_cut": true,
+      "bab:cut:cplex_cuts": false,
+      "general:complete_verifier": "mip",
+      "general:device": "cuda",
+      "general:enable_incomplete_verification": true,
+      "solver:bound_prop_method": "forward+crown"
+}
