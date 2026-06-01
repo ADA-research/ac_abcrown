@@ -1,7 +1,8 @@
-# VNN-COMP Algorithm Configuration Appendix
+# Automated Algorithm Configuration of $\alpha\beta$-CROWN
 
 This directory contains the code, configurations, selected results, and plotting
-artifacts for the VNN-COMP algorithm-configuration evaluation.
+artifacts for the paper "Automated Algorithm Configuration of $\alpha\beta$-CROWN to appear at SAIV 2026.
+
 
 ## Contents
 
@@ -34,7 +35,9 @@ running on another machine.
 Install dependencies from:
 
 ```bash
+pip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu128
 pip install -r requirements.txt
+pip3 install git+https://github.com/Verified-Intelligence/auto_LiRPA.git@9d100ec070868440b48d34e2f1dd21b97aab9172
 ```
 
 For cluster runs, abCROWN also expects the usual solver/GPU environment used for
