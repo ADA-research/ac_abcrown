@@ -645,8 +645,7 @@ def create_vnncomp_score_plot(scores_df, output_dir='./eval_plots'):
                 f'{val:.1f}', ha='center', va='bottom', fontsize=10)
 
     plt.tight_layout()
-    plt.savefig(os.path.join(output_dir, 'vnncomp_scores.pdf'),
-                dpi=150, bbox_inches='tight')
+    save_plot(output_dir, 'vnncomp_scores')
     plt.close()
     print("Saved VNN-COMP score plot")
 
@@ -672,8 +671,7 @@ def create_vnncomp_score_heatmap(scores_df, output_dir='./eval_plots'):
     ax.set_ylabel('Benchmark', fontsize=12)
 
     plt.tight_layout()
-    plt.savefig(os.path.join(output_dir, 'vnncomp_score_heatmap.pdf'),
-                dpi=150, bbox_inches='tight')
+    save_plot(output_dir, 'vnncomp_score_heatmap')
     plt.close()
     print("Saved VNN-COMP score heatmap")
 
@@ -701,6 +699,15 @@ def display_config_name(config_type):
     if config_type == 'hpo':
         return 'SMAC (ours)'
     return config_type
+
+
+def save_plot(output_dir, filename_base, dpi=150):
+    """Save the current matplotlib figure as both PDF and PNG."""
+    pdf_path = os.path.join(output_dir, f'{filename_base}.pdf')
+    png_path = os.path.join(output_dir, f'{filename_base}.png')
+    plt.savefig(pdf_path, dpi=dpi, bbox_inches='tight')
+    plt.savefig(png_path, dpi=dpi, bbox_inches='tight')
+    return pdf_path, png_path
 
 
 # ---------------------------------------------------------------------------
@@ -812,8 +819,7 @@ def create_scatter_plots(results, output_dir='./eval_plots'):
             ax.set_visible(False)
 
         plt.tight_layout()
-        plt.savefig(os.path.join(output_dir, f'scatter_{benchmark}.pdf'),
-                    dpi=150, bbox_inches='tight')
+        save_plot(output_dir, f'scatter_{benchmark}')
         plt.close()
         print(f"Saved scatter plot for {benchmark}")
 
@@ -868,8 +874,7 @@ def create_boxplots(results, output_dir='./eval_plots'):
         ax.grid(True, alpha=0.3, axis='y', which='both')
 
         plt.tight_layout()
-        plt.savefig(os.path.join(output_dir, f'boxplot_{benchmark}.pdf'),
-                    dpi=150, bbox_inches='tight')
+        save_plot(output_dir, f'boxplot_{benchmark}')
         plt.close()
         print(f"Saved boxplot for {benchmark}")
 
@@ -908,8 +913,7 @@ def create_config_comparison_plot(stats_df, output_dir='./eval_plots'):
         plt.setp(ax.xaxis.get_majorticklabels(), rotation=45, ha='right', fontsize=9)
 
     plt.tight_layout()
-    plt.savefig(os.path.join(output_dir, 'config_comparison.pdf'),
-                dpi=150, bbox_inches='tight')
+    save_plot(output_dir, 'config_comparison')
     plt.close()
     print("Saved config comparison plot")
 
@@ -957,10 +961,9 @@ def create_config_comparison_plots(stats_df, output_dir='./eval_plots'):
             .replace('/', '_')
         )
         plt.tight_layout()
-        plt.savefig(os.path.join(output_dir, f'{plot_filename}.pdf'),
-                    dpi=150, bbox_inches='tight')
+        save_plot(output_dir, plot_filename)
         plt.close()
-        print(f"Saved plot: {plot_filename}.pdf")
+        print(f"Saved plot: {plot_filename}.pdf/.png")
 
 
 def create_heatmap(stats_df, output_dir='./eval_plots'):
@@ -977,8 +980,7 @@ def create_heatmap(stats_df, output_dir='./eval_plots'):
     ax.set_ylabel('Benchmark', fontsize=12)
 
     plt.tight_layout()
-    plt.savefig(os.path.join(output_dir, 'heatmap_par10.pdf'),
-                dpi=150, bbox_inches='tight')
+    save_plot(output_dir, 'heatmap_par10')
     plt.close()
     print("Saved heatmap")
 
